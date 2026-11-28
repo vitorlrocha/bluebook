@@ -54,3 +54,12 @@ Onde nenhuma fonte trazia a dose da indicação, o texto diz "ver a ficha X dest
 | Rubaltelli et al., Pediatrics 1994 | Síndrome de Crigler-Najjar (Ref. internacional) | https://research.unipd.it/bitstream/11577/2472370/1/Rubaltelli%20et%20al%20Pediatrics%201994.pdf |
 | Série de casos, World J Gastroenterol 2014 (PMC4064099) | Síndrome de Cronkhite-Canada (Ref. internacional) | https://wjgnet.com/1007-9327/full/v20/i23/7518.htm |
 | Rótulos FDA (DailyMed): Vonjo 4b5ab444, Ojjaara 4a672fd1, Inluriyo 5bc172e4, tiotepa b3b21d90, Yondelis 472bd78e, Byfavo 4e1838f2, Veozah cae9f798, Bylvay 0935cd31, Livmarli 64000394, Qfitlia 6dd2f8ac, estavudina 7501de1e, Fruzaqla 186d786e, Columvi 3516e753 | fichas originais oncológicas e raras | https://dailymed.nlm.nih.gov/ |
+
+## Base brasileira em prescrições originais (28/11/2026)
+
+| Fonte | Usada em | Endereço |
+|---|---|---|
+| Manual de Atendimento da Criança com Desnutrição Grave em Nível Hospitalar (MS, 2005) | Desnutrição grave (SAM) | https://bvsms.saude.gov.br/bvs/publicacoes/manual_desnutricao_criancas.pdf |
+| Manual de Gestação de Alto Risco (MS, 2022) | Pré-eclâmpsia/eclâmpsia; gravidez ectópica | https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf |
+| IFF/Fiocruz, Portal de Boas Práticas — Hemorragia pós-parto (revisão 2025), com OPAS/MS 2018 | Hemorragia pós-parto | https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/12/HEMORRAGIA_POSPARTO_-REVISADO_2025-2.pdf |
+| Cadernos de Atenção Básica nº 28, v. II (2013), Quadro 62 | Conjuntivite aguda | https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_queixas_comuns_cab28v2.pdf |

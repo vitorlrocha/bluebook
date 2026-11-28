@@ -20,10 +20,10 @@ const MODOS = {
 // v72: a sigla entre parênteses do próprio registro sobe na relevância ("Ácido acetilsalicílico (AAS)" em 1º).
 const MUDANCAS_INTENCIONAIS = new Set(['meds:AAS', 'meds:aas']);
 
-async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos) {
+async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos, docCorrigidas) {
   await page.goto(url);
   await expect(page.locator('#sidebar .med-item').first()).toBeAttached();
-  return page.evaluate(([MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos]) => {
+  return page.evaluate(([MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos, docCorrigidas]) => {
     const inp = document.getElementById('search-input');
     /* Retrato da barra lateral: { html, quadro }.
        - html: a lista da aba, SEM o quadro da busca em todo o app e sem as doenças novas dos lotes (índice >= nº de
@@ -48,6 +48,8 @@ async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigi
       // fichas originais corrigidas com aprovação do autor (CORRECOES.SEED_MEDS de ferramentas/testar_build.js): o texto novo
       // entra na busca e pode mudar a posição delas; saem da comparação (o resto da lista tem de continuar igual)
       sb.querySelectorAll('.med-item[data-id]').forEach((b) => { const m = b.querySelector('.med-item-main'); const n = m && m.firstChild ? m.firstChild.textContent.trim() : ''; if (medsCorrigidos.includes(n)) b.remove(); });
+      // idem para as doenças originais corrigidas com aprovação do autor (CORRECOES.DISEASES)
+      sb.querySelectorAll('.med-item[data-idx]').forEach((b) => { const m = b.querySelector('.med-item-main'); const n = m && m.firstChild ? m.firstChild.textContent.trim() : ''; if (docCorrigidas.includes(n)) b.remove(); });
       let ant = null;
       [...sb.children].forEach((el) => {
         if (!el.classList.contains('letter-group-label')) { ant = null; return; }
@@ -66,7 +68,7 @@ async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigi
       out[modo + ':(vazio)'] = retrato();
     }
     return out;
-  }, [MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos]);
+  }, [MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos, docCorrigidas]);
 }
 
 test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, info) => {
@@ -87,8 +89,11 @@ test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, in
   const bloco = (tb.match(/SEED_MEDS: \{ chave: \(m\) => m\.nome, itens: \[([\s\S]*?)\] \}/) || [])[1] || '';
   const medsCorrigidos = [...bloco.matchAll(/'([^']+)'/g)].map((x) => x[1]);
   expect(medsCorrigidos.length).toBeGreaterThan(10);
-  const antes = await coletar(page, '/v71-original.html', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos);
-  const depois = await coletar(page, '/', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos);
+  const blocoD = (tb.match(/DISEASES: \{ chave: \(d\) => d\.nome, itens: \[([\s\S]*?)\] \}/) || [])[1] || '';
+  const docCorrigidas = [...blocoD.matchAll(/'([^']+)'/g)].map((x) => x[1]);
+  expect(docCorrigidas.length).toBeGreaterThan(3);
+  const antes = await coletar(page, '/v71-original.html', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos, docCorrigidas);
+  const depois = await coletar(page, '/', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos, docCorrigidas);
   // Lista da aba: idêntica à v71 (fora as mudanças intencionais).
   // Aba CID-10: o texto de busca de cada categoria inclui as doenças do app com aquele código, então as doenças novas
   // podem ACRESCENTAR categorias à lista (nunca tirar). Ali vale: todos os itens da v71 continuam, na mesma ordem.

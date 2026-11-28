@@ -11,7 +11,7 @@ Gerado por `node ferramentas/inconsistencias.js` a partir de `dados/*.json`. **N
 | 3. Associações sem calculadora pediátrica (informativo) | 34 |
 | 4. Plantão × calculadora pediátrica | 5 |
 | 5. Prescrição das doenças pediátricas × calculadora pediátrica | 7 |
-| 6. Prescrições sem linha "Base:" | 16 |
+| 6. Prescrições sem linha "Base:" | 11 |
 | 7. Detalhes (MEDX) sem ficha de mesmo nome | 0 |
 | 8. Calculadora pediátrica sem ficha correspondente | 2 |
 
@@ -111,7 +111,6 @@ Regra do projeto (CLAUDE.md): toda prescrição deve ter a linha "Base: ..." com
 
 | Doença | Área |
 |---|---|
-| Desnutrição grave (SAM) | Pediatria |
 | Apendicite aguda | Cirurgia Geral |
 | Colecistite aguda | Cirurgia Geral |
 | Obstrução intestinal | Cirurgia Geral |
@@ -119,13 +118,9 @@ Regra do projeto (CLAUDE.md): toda prescrição deve ter a linha "Base: ..." com
 | Abdome agudo perfurativo | Cirurgia Geral |
 | Pancreatite aguda | Cirurgia Geral |
 | Diverticulite aguda | Cirurgia Geral |
-| Pré-eclâmpsia/eclâmpsia | Ginecologia e Obstetrícia |
-| Gravidez ectópica | Ginecologia e Obstetrícia |
-| Hemorragia pós-parto | Ginecologia e Obstetrícia |
 | Descolamento prematuro de placenta | Ginecologia e Obstetrícia |
 | Mola hidatiforme | Ginecologia e Obstetrícia |
 | Politrauma (avaliação inicial) | Urgência e Emergência |
-| Conjuntivite aguda | Pediatria |
 | Impetigo | Pediatria |
 
 ## 7. Detalhes (MEDX) sem ficha de mesmo nome
