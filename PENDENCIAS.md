@@ -4,13 +4,12 @@ Gerado por `node ferramentas/pendencias.js` a partir de `dados/*.json`. **Não e
 
 Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo = duas linhas). Regra do projeto: **nada é preenchido sem fonte citada** (preferir SBP, Ministério da Saúde/PCDT, bula Anvisa; citar fonte e ano).
 
-**Total: 79 registro(s), 103 trecho(s).**
+**Total: 74 registro(s), 98 trecho(s).**
 
 | Seção | Registros | Trechos |
 |---|---:|---:|
 | Medicamentos | 21 | 29 |
-| Doenças | 44 | 57 |
-| Plantão | 1 | 1 |
+| Doenças | 40 | 53 |
 | Calculadora pediátrica | 13 | 16 |
 
 ## Medicamentos (`dados/seed_meds.json`)
@@ -92,12 +91,8 @@ Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo 
 | Queimadura ocular por radiação ultravioleta (fotoceratite) | Prescrição | …ótica, seguida de oclusão do olho (o exemplo da fonte é associação de acetato de retinol, aminoácidos, metionina e cloranfenicol; posologia PENDENTE DE VERIFICAÇÃO). 3) Atropina 1% colírio, 1 gota, se dor muito intensa, antes da oclusão. Base: Ministério da Saúde… |
 | Resfriado comum (nasofaringite aguda) | Prescrição | …na ficha Dipirona sódica (Metamizol) deste app. 3) Descongestionante nasal tópico: no máximo 3 dias; não usar em lactentes. Fármaco e dose: PENDENTE DE VERIFICAÇÃO. 4) NÃO prescrever antibiótico, corticoide sistêmico, mucolítico ou vitamina C. Base: Ministério da… |
 | Sepse na gestação (sepse materna) | Prescrição | …2) Pneumonia bacteriana (esquema citado pelo MS no capítulo de covid-19): ceftriaxona 2 g IV 1 vez ao dia (duração não informada na fonte: PENDENTE DE VERIFICAÇÃO) + azitromicina 500 mg IV ou VO 1 vez ao dia por 5 dias. 3) Influenza suspeita ou confirmada: oselt… |
-| Síndrome de Cogan | Prescrição | 1) Prednisona 1 mg/kg/dia, com desmame. Base: ACR; revisões (PENDENTE DE VERIFICAÇÃO). |
 | Síndrome de Costen (disfunção temporomandibular com sintomas otológicos) | Prescrição | 1) AINE por curto período. 2) Placa oclusal noturna. Base: revisões; consenso odontológico (PENDENTE DE VERIFICAÇÃO). |
-| Síndrome de Crigler-Najjar | Prescrição | 1) Fototerapia 10-12 h/dia (tipo I). 2) Fenobarbital 3-5 mg/kg/dia (tipo II). Base: EASL; sociedades de pediatria (PENDENTE DE VERIFICAÇÃO). |
-| Síndrome de Cronkhite-Canada | Prescrição | 1) Prednisona 0,5-1 mg/kg/dia com desmame lento. 2) Suporte nutricional e correção eletrolítica. Base: relatos e séries de casos (PENDENTE DE VERIFICAÇÃO). |
 | Síndrome de Eagle (estiloide alongado) | Prescrição | 1) Paracetamol ou AINE. 2) Estiloidectomia (intra-oral ou externa). Base: revisões em otorrinolaringologia (PENDENTE DE VERIFICAÇÃO). |
-| Síndrome de Liddle | Prescrição | 1) Amilorida 5-10 mg/dia. Base: Endocrine Society; SBN (PENDENTE DE VERIFICAÇÃO). |
 | Síndrome de Peutz-Jeghers | Prescrição | 1) Polipectomia endoscópica periódica. 2) Rastreio de neoplasias associadas. Base: NCCN; ESGE/ACG; consenso brasileiro (PENDENTE DE VERIFICAÇÃO do ano). |
 | Síndrome de Usher | Prescrição | Sem medicação específica. Base: revisões; SBO (PENDENTE DE VERIFICAÇÃO). |
 | Síndrome de Wilkie (compressão duodenal pela artéria mesentérica superior) | Prescrição | …dial em decúbito lateral esquerdo. 2) Nutrição enteral por sonda pós-pilórica. Base: revisões em cirurgia digestiva; CBC; consenso clínico (PENDENTE DE VERIFICAÇÃO de diretriz formal). |
@@ -108,12 +103,6 @@ Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo 
 | Urgências odontológicas na APS: pulpite, abscesso periapical e abscesso periodontal | Conduta | …B 28 (2013) associa antimicrobiano à pulpotomia na pulpite irreversível; a indicação de antibiótico sem sinais de infecção disseminada está PENDENTE DE VERIFICAÇÃO em fonte mais recente. |
 | Urgências odontológicas na APS: pulpite, abscesso periapical e abscesso periodontal | Prescrição | …stolato de eritromicina 1 a 2 g/dia, em tomadas a cada 6 ou 12 h (Quadro 61; conferir em bula Anvisa) (criança 20 a 30 mg/kg/dia). Duração: PENDENTE DE VERIFICAÇÃO (não informada na fonte). 4) Clorexidina 0,12% em bochechos na doença periodontal necrosante e na p… |
 | Urgências odontológicas na APS: pulpite, abscesso periapical e abscesso periodontal | Prescrição | …mL em bochecho de 30 s, 2 vezes ao dia, após escovação, sem diluir nem engolir — Formulário Terapêutico Nacional 2010, MS/Rename; duração: PENDENTE DE VERIFICAÇÃO). 5) Encaminhar à equipe de saúde bucal para o procedimento definitivo. Base: Ministério da Saúde,… |
-
-## Plantão (`dados/plantao.json`)
-
-| Registro | Campo | Trecho |
-|---|---|---|
-| Sepse e choque séptico | itens | Dose de estresse: PENDENTE DE VERIFICAÇÃO em fonte brasileira (a diretriz pediátrica da Surviving Sepsis Campaign não define dose). Considera… |
 
 ## Calculadora pediátrica (`dados/ped_db.json`)
 

@@ -43,3 +43,13 @@ Onde nenhuma fonte trazia a dose da indicação, o texto diz "ver a ficha X dest
 | Lista Nacional de Notificação Compulsória (Portaria GM/MS nº 11.211, de 13/05/2026, Anexo I) | notificação no tifo epidêmico e na febre por mordedura de rato | https://www.in.gov.br/web/dou/-/portaria-gm/ms-n-11.211-de-13-de-maio-de-2026-705371404 |
 | Guia para o Uso de Hemocomponentes, 2ª ed. (MS, 2015) | plasma, plaquetas, crioprecipitado e transfusão maciça | https://bvsms.saude.gov.br/bvs/publicacoes/guia_uso_hemocomponentes_2ed.pdf |
 | Formulário Terapêutico Nacional 2010 | permetrina, hidrocortisona 1%, minipílula, injetável mensal IM, lidocaína gel | https://bvsms.saude.gov.br/bvs/publicacoes/formulario_terapeutico_nacional_2010.pdf |
+
+## Originais da v71 (28/11/2026)
+
+| Fonte | Usada em | Endereço |
+|---|---|---|
+| Protocolos SAMU 192 SAV, 2ª ed. (2016), APed17 | hidrocortisona do Plantão na sepse | (mesmo PDF da tabela acima) |
+| MSD Manual Profissional, Cogan syndrome (revisão 06/2026) | Síndrome de Cogan (Ref. internacional) | https://www.msdmanuals.com/professional/eye-disorders/corneal-disorders/cogan-syndrome |
+| MSD Manual Profissional, Liddle syndrome (revisão 03/2026) | Síndrome de Liddle (Ref. internacional) | https://www.msdmanuals.com/professional/genitourinary-disorders/renal-transport-abnormalities/liddle-syndrome |
+| Rubaltelli et al., Pediatrics 1994 | Síndrome de Crigler-Najjar (Ref. internacional) | https://research.unipd.it/bitstream/11577/2472370/1/Rubaltelli%20et%20al%20Pediatrics%201994.pdf |
+| Série de casos, World J Gastroenterol 2014 (PMC4064099) | Síndrome de Cronkhite-Canada (Ref. internacional) | https://wjgnet.com/1007-9327/full/v20/i23/7518.htm |

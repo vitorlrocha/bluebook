@@ -7,9 +7,9 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 | Prioridade | Itens |
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
-| Prioridade 2 — faixas divergentes e doses a confirmar | 72 |
-| Prioridade 3 — completar informação (sem risco de dose) | 49 |
-| **Total** | **121** |
+| Prioridade 2 — faixas divergentes e doses a confirmar | 68 |
+| Prioridade 3 — completar informação (sem risco de dose) | 48 |
+| **Total** | **116** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
@@ -17,7 +17,7 @@ Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por d
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
 
-### PENDENTE DE VERIFICAÇÃO em dose/conduta (72)
+### PENDENTE DE VERIFICAÇÃO em dose/conduta (68)
 
 Conferir em: bula Anvisa (Bulário Eletrônico) e lista CMED vigente; PCDT/Conitec se for medicamento de alto custo.
 Arquivo: `dados/seed_meds.json`
@@ -41,10 +41,6 @@ Arquivo: `dados/seed_meds.json`
 | ☐ | Glofitamabe — Posologia | PENDENTE DE VERIFICAÇÃO — esquema de pré-tratamento (obinutuzumabe), escalonamento de dose e pré-medicação conforme bula na… |
 | ☐ | Síndrome de Wilkie (compressão duodenal pela artéria mesentérica superior) — Prescrição | …dial em decúbito lateral esquerdo. 2) Nutrição enteral por sonda pós-pilórica. Base: revisões em cirurgia digestiva; CBC; consenso clínico (PENDENTE DE VERIFICAÇÃO de diretriz formal). |
 | ☐ | Síndrome de Peutz-Jeghers — Prescrição | 1) Polipectomia endoscópica periódica. 2) Rastreio de neoplasias associadas. Base: NCCN; ESGE/ACG; consenso brasileiro (PENDENTE DE VERIFICAÇÃO do ano). |
-| ☐ | Síndrome de Cronkhite-Canada — Prescrição | 1) Prednisona 0,5-1 mg/kg/dia com desmame lento. 2) Suporte nutricional e correção eletrolítica. Base: relatos e séries de casos (PENDENTE DE VERIFICAÇÃO). |
-| ☐ | Síndrome de Crigler-Najjar — Prescrição | 1) Fototerapia 10-12 h/dia (tipo I). 2) Fenobarbital 3-5 mg/kg/dia (tipo II). Base: EASL; sociedades de pediatria (PENDENTE DE VERIFICAÇÃO). |
-| ☐ | Síndrome de Cogan — Prescrição | 1) Prednisona 1 mg/kg/dia, com desmame. Base: ACR; revisões (PENDENTE DE VERIFICAÇÃO). |
-| ☐ | Síndrome de Liddle — Prescrição | 1) Amilorida 5-10 mg/dia. Base: Endocrine Society; SBN (PENDENTE DE VERIFICAÇÃO). |
 | ☐ | Síndrome de Usher — Prescrição | Sem medicação específica. Base: revisões; SBO (PENDENTE DE VERIFICAÇÃO). |
 | ☐ | Síndrome de Eagle (estiloide alongado) — Prescrição | 1) Paracetamol ou AINE. 2) Estiloidectomia (intra-oral ou externa). Base: revisões em otorrinolaringologia (PENDENTE DE VERIFICAÇÃO). |
 | ☐ | Síndrome de Costen (disfunção temporomandibular com sintomas otológicos) — Prescrição | 1) AINE por curto período. 2) Placa oclusal noturna. Base: revisões; consenso odontológico (PENDENTE DE VERIFICAÇÃO). |
@@ -99,7 +95,7 @@ Arquivo: `dados/seed_meds.json`
 
 ## Prioridade 3 — completar informação (sem risco de dose)
 
-### PENDENTE DE VERIFICAÇÃO em apresentação/nome comercial/outros (31)
+### PENDENTE DE VERIFICAÇÃO em apresentação/nome comercial/outros (30)
 
 Conferir em: bula Anvisa (Bulário Eletrônico) e lista CMED vigente; PCDT/Conitec se for medicamento de alto custo.
 Arquivo: `dados/seed_meds.json`
@@ -120,7 +116,6 @@ Arquivo: `dados/seed_meds.json`
 | ☐ | Glofitamabe — Contraindicações | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
 | ☐ | Glofitamabe — Gestação | PENDENTE DE VERIFICAÇÃO — risco embriofetal esperado; contracepção durante o tratamento (ver bula). |
 | ☐ | Glofitamabe — Lactação | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
-| ☐ | Sepse e choque séptico — itens | Dose de estresse: PENDENTE DE VERIFICAÇÃO em fonte brasileira (a diretriz pediátrica da Surviving Sepsis Campaign não define dose). Considera… |
 | ☐ | Prednisona — Revisão — via VO (crise de asma, ≥ 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Prednisona — Revisão — via VO (crise de asma, < 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Prednisolona (solução oral) — Revisão — via VO (crise de asma, ≥ 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |

@@ -56,7 +56,9 @@ const CORRECOES = {
   SEED_MEDS: { chave: (m) => m.nome, itens: ['Secnidazol', 'Etossuximida', 'Rufinamida', 'Estiripentol', 'Felbamato', 'Sulfadiazina (oral)',
     'Oxcarbazepina', 'Nifurtimox', 'Benznidazol', 'Domperidona', 'Cetoprofeno', 'Clorpromazina', 'Lincomicina',
     'Hidrocortisona (injetável)'] },  // 27/11/2026: anafilaxia pelo SAMU APed26 (curadoria/revisao-p2-2711.js)
-  PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },                       // hidrocortisona: dose sem fonte → PENDENTE
+  PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },
+  // 28/11/2026 (curadoria/v71-originais-2811.js, decisão do autor): Base conferida e reescrita em doenças raras originais.
+  DISEASES: { chave: (d) => d.nome, itens: ['Síndrome de Cogan', 'Síndrome de Liddle', 'Síndrome de Crigler-Najjar', 'Síndrome de Cronkhite-Canada'] },                       // hidrocortisona: dose sem fonte → PENDENTE
 };
 for (const cfg of L.VARS) {
   let igual = true;
