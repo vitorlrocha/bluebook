@@ -7,9 +7,9 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 | Prioridade | Itens |
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
-| Prioridade 2 — faixas divergentes e doses a confirmar | 68 |
-| Prioridade 3 — completar informação (sem risco de dose) | 48 |
-| **Total** | **116** |
+| Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
+| Prioridade 3 — completar informação (sem risco de dose) | 38 |
+| **Total** | **97** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
@@ -17,7 +17,7 @@ Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por d
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
 
-### PENDENTE DE VERIFICAÇÃO em dose/conduta (68)
+### PENDENTE DE VERIFICAÇÃO em dose/conduta (59)
 
 Conferir em: bula Anvisa (Bulário Eletrônico) e lista CMED vigente; PCDT/Conitec se for medicamento de alto custo.
 Arquivo: `dados/seed_meds.json`
@@ -26,19 +26,10 @@ Arquivo: `dados/seed_meds.json`
 |:---:|---|---|
 | ☐ | Etossuximida — Pediatria | …11/2026): a dose ótima para a maioria das crianças é 20 mg/kg/dia, com início e aumento graduais conforme a bula. Número de tomadas e teto: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Felbamato — Pediatria | …kg/dia em 3 ou 4 tomadas, reduzindo os outros anticonvulsivantes em 20%, e aumento de 15 mg/kg/dia por semana até 45 mg/kg/dia. Teto em mg: PENDENTE DE VERIFICAÇÃO. |
-| ☐ | Pacritinibe — Posologia | 200 mg VO 2x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
-| ☐ | Momelotinibe — Posologia | 200 mg VO 1x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
-| ☐ | Inluntestrante — Posologia | 400 mg VO 1x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
-| ☐ | Tiotepa — Posologia | Dose conforme protocolo de condicionamento ou de tratamento (ex.: 5 mg/kg/dia EV em alguns esquemas de TCTH). PENDENTE DE VERIFICAÇÃO — individualizar pelo protocolo institucional. |
-| ☐ | Remimazolam — Posologia | …dose inicial EV titulada (ex.: 5 mg em 1 min em adultos, doses suplementares de 2,5 mg conforme resposta). Reduzir em idosos e ASA III-IV. PENDENTE DE VERIFICAÇÃO — seguir a bula vigente. |
-| ☐ | Odevixibate — Posologia | 40 mcg/kg VO 1x/dia pela manhã (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| ☐ | Maralixibate — Posologia | Dose por peso (microgramas/kg), com titulação — PENDENTE DE VERIFICAÇÃO conforme bula vigente. |
 | ☐ | Inotersena — Posologia | 284 mg SC 1x/semana (após dose de ataque conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | ☐ | Danicopana — Posologia | Dose fixa VO 3x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| ☐ | Fitusirana — Posologia | Esquema SC periódico fixo (ex.: a cada 2 meses) conforme bula. PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | ☐ | Benzoilmetronidazol — Posologia | …uivalente ao metronidazol: crianças 30-40 mg/kg/dia (como benzoilmetronidazol) VO divididos em 2-3 tomas por 5-7 dias; ver bula do produto. PENDENTE DE VERIFICAÇÃO do equivalente por mL. |
 | ☐ | Deslanosídeo (lanatosídeo C) — Posologia | Digitalização rápida: 0,8-1,2 mg EV em doses fracionadas; manutenção 0,2-0,4 mg/dia. PENDENTE DE VERIFICAÇÃO — individualizar por função renal e uso prévio de digital. |
-| ☐ | Glofitamabe — Posologia | PENDENTE DE VERIFICAÇÃO — esquema de pré-tratamento (obinutuzumabe), escalonamento de dose e pré-medicação conforme bula na… |
 | ☐ | Síndrome de Wilkie (compressão duodenal pela artéria mesentérica superior) — Prescrição | …dial em decúbito lateral esquerdo. 2) Nutrição enteral por sonda pós-pilórica. Base: revisões em cirurgia digestiva; CBC; consenso clínico (PENDENTE DE VERIFICAÇÃO de diretriz formal). |
 | ☐ | Síndrome de Peutz-Jeghers — Prescrição | 1) Polipectomia endoscópica periódica. 2) Rastreio de neoplasias associadas. Base: NCCN; ESGE/ACG; consenso brasileiro (PENDENTE DE VERIFICAÇÃO do ano). |
 | ☐ | Síndrome de Usher — Prescrição | Sem medicação específica. Base: revisões; SBO (PENDENTE DE VERIFICAÇÃO). |
@@ -95,27 +86,17 @@ Arquivo: `dados/seed_meds.json`
 
 ## Prioridade 3 — completar informação (sem risco de dose)
 
-### PENDENTE DE VERIFICAÇÃO em apresentação/nome comercial/outros (30)
+### PENDENTE DE VERIFICAÇÃO em apresentação/nome comercial/outros (20)
 
 Conferir em: bula Anvisa (Bulário Eletrônico) e lista CMED vigente; PCDT/Conitec se for medicamento de alto custo.
 Arquivo: `dados/seed_meds.json`
 
 | Feito | Onde | O que conferir |
 |:---:|---|---|
-| ☐ | Tiotepa — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| ☐ | Trabectedina — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| ☐ | Fezolinetante — Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
-| ☐ | Fezolinetante — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| ☐ | Estavudina — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | ☐ | Benzoilmetronidazol — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | ☐ | Metildigoxina — Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
 | ☐ | Metildigoxina — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | ☐ | Somatostatina — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| ☐ | Fruquintinibe — Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
-| ☐ | Fruquintinibe — Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| ☐ | Glofitamabe — Contraindicações | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
-| ☐ | Glofitamabe — Gestação | PENDENTE DE VERIFICAÇÃO — risco embriofetal esperado; contracepção durante o tratamento (ver bula). |
-| ☐ | Glofitamabe — Lactação | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
 | ☐ | Prednisona — Revisão — via VO (crise de asma, ≥ 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Prednisona — Revisão — via VO (crise de asma, < 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Prednisolona (solução oral) — Revisão — via VO (crise de asma, ≥ 2 anos) | ….com). Teto da GINA 2024 na crise de asma, igual ao Plantão (decisão do autor, 26/11/2026). Entre 2 e 5 anos a GINA pode trazer teto menor: PENDENTE DE VERIFICAÇÃO. |

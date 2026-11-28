@@ -55,7 +55,10 @@ const CORRECOES = {
   // Revisão P2 (26/11/2026, curadoria/revisao-p2-2611.js): mais 7 fichas com o campo Pediatria trocado pela bula/rótulo.
   SEED_MEDS: { chave: (m) => m.nome, itens: ['Secnidazol', 'Etossuximida', 'Rufinamida', 'Estiripentol', 'Felbamato', 'Sulfadiazina (oral)',
     'Oxcarbazepina', 'Nifurtimox', 'Benznidazol', 'Domperidona', 'Cetoprofeno', 'Clorpromazina', 'Lincomicina',
-    'Hidrocortisona (injetável)'] },  // 27/11/2026: anafilaxia pelo SAMU APed26 (curadoria/revisao-p2-2711.js)
+    'Hidrocortisona (injetável)',
+    // 28/11/2026 (curadoria/v71-fichas-2811.js, decisão do autor): oncológicos e raros conferidos no rótulo FDA.
+    'Pacritinibe', 'Momelotinibe', 'Inluntestrante', 'Tiotepa', 'Trabectedina', 'Remimazolam', 'Fezolinetante', 'Odevixibate',
+    'Maralixibate', 'Fitusirana', 'Estavudina', 'Fruquintinibe', 'Glofitamabe'] },  // 27/11/2026: anafilaxia pelo SAMU APed26 (curadoria/revisao-p2-2711.js)
   PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },
   // 28/11/2026 (curadoria/v71-originais-2811.js, decisão do autor): Base conferida e reescrita em doenças raras originais.
   DISEASES: { chave: (d) => d.nome, itens: ['Síndrome de Cogan', 'Síndrome de Liddle', 'Síndrome de Crigler-Najjar', 'Síndrome de Cronkhite-Canada'] },                       // hidrocortisona: dose sem fonte → PENDENTE

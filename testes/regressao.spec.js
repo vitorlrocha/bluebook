@@ -20,10 +20,10 @@ const MODOS = {
 // v72: a sigla entre parênteses do próprio registro sobe na relevância ("Ácido acetilsalicílico (AAS)" em 1º).
 const MUDANCAS_INTENCIONAIS = new Set(['meds:AAS', 'meds:aas']);
 
-async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas) {
+async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos) {
   await page.goto(url);
   await expect(page.locator('#sidebar .med-item').first()).toBeAttached();
-  return page.evaluate(([MODOS, nV71, mV71, medsNovos, calcsNovas]) => {
+  return page.evaluate(([MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos]) => {
     const inp = document.getElementById('search-input');
     /* Retrato da barra lateral: { html, quadro }.
        - html: a lista da aba, SEM o quadro da busca em todo o app e sem as doenças novas dos lotes (índice >= nº de
@@ -45,6 +45,9 @@ async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas) {
       // medicamentos novos dos lotes conferidos com bula (curadoria/meds-lote-*): entram no fim da biblioteca
       sb.querySelectorAll('.med-item[data-id]').forEach((b) => { const m = /^local-0-(\d+)-seed$/.exec(b.getAttribute('data-id') || ''); if (m && Number(m[1]) >= mV71) b.remove(); });
       sb.querySelectorAll('.med-item[data-rxadd]').forEach((b) => { if (medsNovos.includes(b.getAttribute('data-rxadd'))) b.remove(); });
+      // fichas originais corrigidas com aprovação do autor (CORRECOES.SEED_MEDS de ferramentas/testar_build.js): o texto novo
+      // entra na busca e pode mudar a posição delas; saem da comparação (o resto da lista tem de continuar igual)
+      sb.querySelectorAll('.med-item[data-id]').forEach((b) => { const m = b.querySelector('.med-item-main'); const n = m && m.firstChild ? m.firstChild.textContent.trim() : ''; if (medsCorrigidos.includes(n)) b.remove(); });
       let ant = null;
       [...sb.children].forEach((el) => {
         if (!el.classList.contains('letter-group-label')) { ant = null; return; }
@@ -63,7 +66,7 @@ async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas) {
       out[modo + ':(vazio)'] = retrato();
     }
     return out;
-  }, [MODOS, nV71, mV71, medsNovos, calcsNovas]);
+  }, [MODOS, nV71, mV71, medsNovos, calcsNovas, medsCorrigidos]);
 }
 
 test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, info) => {
@@ -79,8 +82,13 @@ test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, in
   await page.route('**/v71-original.html', (r) => r.fulfill({ path: ORIGINAL, contentType: 'text/html; charset=utf-8' }));
   // calculadoras e escores novos: as 16 primeiras de dados/calcs.json e os 40 primeiros de dados/scores.json são da v71
   const calcsNovas = require('../dados/calcs.json').slice(16).map((c) => c.id).concat(require('../dados/scores.json').slice(40).map((s) => s.id));
-  const antes = await coletar(page, '/v71-original.html', nV71, mV71, medsNovos, calcsNovas);
-  const depois = await coletar(page, '/', nV71, mV71, medsNovos, calcsNovas);
+  // nomes das fichas originais corrigidas com aprovação do autor, lidos da lista CORRECOES.SEED_MEDS do teste de build
+  const tb = require('fs').readFileSync(path.join(__dirname, '..', 'ferramentas', 'testar_build.js'), 'utf8');
+  const bloco = (tb.match(/SEED_MEDS: \{ chave: \(m\) => m\.nome, itens: \[([\s\S]*?)\] \}/) || [])[1] || '';
+  const medsCorrigidos = [...bloco.matchAll(/'([^']+)'/g)].map((x) => x[1]);
+  expect(medsCorrigidos.length).toBeGreaterThan(10);
+  const antes = await coletar(page, '/v71-original.html', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos);
+  const depois = await coletar(page, '/', nV71, mV71, medsNovos, calcsNovas, medsCorrigidos);
   // Lista da aba: idêntica à v71 (fora as mudanças intencionais).
   // Aba CID-10: o texto de busca de cada categoria inclui as doenças do app com aquele código, então as doenças novas
   // podem ACRESCENTAR categorias à lista (nunca tirar). Ali vale: todos os itens da v71 continuam, na mesma ordem.

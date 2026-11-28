@@ -4,11 +4,11 @@ Gerado por `node ferramentas/pendencias.js` a partir de `dados/*.json`. **Não e
 
 Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo = duas linhas). Regra do projeto: **nada é preenchido sem fonte citada** (preferir SBP, Ministério da Saúde/PCDT, bula Anvisa; citar fonte e ano).
 
-**Total: 74 registro(s), 98 trecho(s).**
+**Total: 61 registro(s), 79 trecho(s).**
 
 | Seção | Registros | Trechos |
 |---|---:|---:|
-| Medicamentos | 21 | 29 |
+| Medicamentos | 8 | 10 |
 | Doenças | 40 | 53 |
 | Calculadora pediátrica | 13 | 16 |
 
@@ -20,31 +20,12 @@ Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo 
 | Benzoilmetronidazol | Posologia | …uivalente ao metronidazol: crianças 30-40 mg/kg/dia (como benzoilmetronidazol) VO divididos em 2-3 tomas por 5-7 dias; ver bula do produto. PENDENTE DE VERIFICAÇÃO do equivalente por mL. |
 | Danicopana | Posologia | Dose fixa VO 3x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | Deslanosídeo (lanatosídeo C) | Posologia | Digitalização rápida: 0,8-1,2 mg EV em doses fracionadas; manutenção 0,2-0,4 mg/dia. PENDENTE DE VERIFICAÇÃO — individualizar por função renal e uso prévio de digital. |
-| Estavudina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | Etossuximida | Pediatria | …11/2026): a dose ótima para a maioria das crianças é 20 mg/kg/dia, com início e aumento graduais conforme a bula. Número de tomadas e teto: PENDENTE DE VERIFICAÇÃO. |
 | Felbamato | Pediatria | …kg/dia em 3 ou 4 tomadas, reduzindo os outros anticonvulsivantes em 20%, e aumento de 15 mg/kg/dia por semana até 45 mg/kg/dia. Teto em mg: PENDENTE DE VERIFICAÇÃO. |
-| Fezolinetante | Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
-| Fezolinetante | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| Fitusirana | Posologia | Esquema SC periódico fixo (ex.: a cada 2 meses) conforme bula. PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| Fruquintinibe | Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
-| Fruquintinibe | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| Glofitamabe | Posologia | PENDENTE DE VERIFICAÇÃO — esquema de pré-tratamento (obinutuzumabe), escalonamento de dose e pré-medicação conforme bula na… |
-| Glofitamabe | Contraindicações | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
-| Glofitamabe | Gestação | PENDENTE DE VERIFICAÇÃO — risco embriofetal esperado; contracepção durante o tratamento (ver bula). |
-| Glofitamabe | Lactação | PENDENTE DE VERIFICAÇÃO — consultar a bula. |
-| Inluntestrante | Posologia | 400 mg VO 1x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
 | Inotersena | Posologia | 284 mg SC 1x/semana (após dose de ataque conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| Maralixibate | Posologia | Dose por peso (microgramas/kg), com titulação — PENDENTE DE VERIFICAÇÃO conforme bula vigente. |
 | Metildigoxina | Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
 | Metildigoxina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| Momelotinibe | Posologia | 200 mg VO 1x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
-| Odevixibate | Posologia | 40 mcg/kg VO 1x/dia pela manhã (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| Pacritinibe | Posologia | 200 mg VO 2x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente no Brasil. |
-| Remimazolam | Posologia | …dose inicial EV titulada (ex.: 5 mg em 1 min em adultos, doses suplementares de 2,5 mg conforme resposta). Reduzir em idosos e ASA III-IV. PENDENTE DE VERIFICAÇÃO — seguir a bula vigente. |
 | Somatostatina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| Tiotepa | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
-| Tiotepa | Posologia | Dose conforme protocolo de condicionamento ou de tratamento (ex.: 5 mg/kg/dia EV em alguns esquemas de TCTH). PENDENTE DE VERIFICAÇÃO — individualizar pelo protocolo institucional. |
-| Trabectedina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 
 ## Doenças (`dados/diseases.json`)
 

@@ -58,7 +58,7 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Não usar agentes (subagentes) sem pedido do autor.
 
 ## Estado atual (18/11/2026)
-- No ar: versão 0.96.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
+- No ar: versão 0.97.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
   busca única em todo o app, acervo ampliado, doses pediátricas conferidas com bulas, política de privacidade.
 - Pendente do autor: revisão clínica (`REVISAO_CLINICA.md`, propostas em `docs/PROPOSTAS_P1.md`), teste num iPhone real.
 - Acervo ampliado (13/11/2026): +149 doenças dos lotes 01–17 revisados (campo `orig`), integradas por `ferramentas/integrar_lote.js`.
@@ -87,4 +87,5 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Aplicação em massa dos critérios (27/11/2026, curadoria/pendentes-presc-06.js): 59 campos ou trechos das doenças de lote — textos-padrão de exames, notificação (Portaria GM/MS 11.211/2026) e conduta de especialista; doses do Guia de Hemocomponentes (MS 2015) e do FTN 2010 (permetrina, hidrocortisona 1%, minipílula, injetável mensal IM, lidocaína gel); remissões a fichas e registros. Total de pendências: 221 → 163. Restam as exceções da seção 3 e os registros originais da v71 (decisão do autor).
 - Tetos da calculadora (28/11/2026, curadoria/ped-tetos-2811.js, decisão do autor): 41 vias com "Dose máxima/Teto: PENDENTE" ou "Número de tomadas: PENDENTE" passaram ao texto-padrão ("o rótulo não fixa teto pediátrico; não passar da dose usual do adulto"). Ficam 16 PENDENTES específicos (GINA 2-5 anos, captopril, metformina, durações, tabelas de peso, biológicos). Total 163 → 121.
 - Originais da v71 (28/11/2026, curadoria/v71-originais-2811.js, decisões do autor): hidrocortisona do Plantão na sepse cita o SAMU APed17 (1-2 mg/kg, máx. 100 mg; dose de 2 mg/kg mantida); Base conferida e reescrita em Cogan, Liddle, Crigler-Najjar e Cronkhite-Canada (CORRECOES.DISEASES). Ainda a fazer, já aprovado pelo autor: as outras 8 doenças raras (fontes NCBI bloqueadas por verificação de navegador; SMX-TMP da melioidose parece abaixo do esquema internacional → decisão do autor), os 30 campos de fichas oncológicas/raras (rótulo + CMED) e as 16 prescrições sem Base (conferir com fonte brasileira).
+- Fichas originais da v71 (28/11/2026, curadoria/v71-fichas-2811.js, decisão do autor): 20 campos de 13 fichas oncológicas e raras conferidos no rótulo FDA (DailyMed), com a nota "bula brasileira não consultada" (CORRECOES.SEED_MEDS). Ficam pendentes danicopana, inotersena, benzoilmetronidazol, metildigoxina, deslanosídeo e somatostatina (precisam da bula Anvisa ou de rótulo completo). Total 116 → 97.
 - Contagens: 3.375 doenças (3.226 originais + 149 novas) · 1.856 medicamentos (1.851 originais + 5 novos) · CID-10 com 2.045 categorias e 12.451 subcategorias.
