@@ -2865,14 +2865,14 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "ob": "Dose total única de 0,3-0,5 mg/kg com aplicador plástico na seringa (completar com água até 10 mL se o volume for pequeno); não repetir. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (a bula não traz).",
+        "ob": "Dose total única de 0,3-0,5 mg/kg com aplicador plástico na seringa (completar com água até 10 mL se o volume for pequeno); não repetir. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Solução da ampola 5 mg/mL",
             "c": 5
           }
         ],
-        "rev": "Conferida em 11/2026 com a bula profissional do Dormonid injetável: retal > 6 meses 0,3-0,5 mg/kg em dose única"
+        "rev": "Conferida em 11/2026 com a bula profissional do Dormonid injetável: retal > 6 meses 0,3-0,5 mg/kg em dose única. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3040,14 +3040,14 @@
         "un": "mcg",
         "fonte": "Ref",
         "al": "Opioide potente: depressão respiratória e rigidez torácica. Só com monitorização, via aérea e naloxona disponíveis.",
-        "ob": "Indução e manutenção anestésica em crianças de 2 a 12 anos: dose reduzida, a partir de 2 a 3 mcg/kg. Fora da anestesia (analgesia/sedação) e em menores de 2 anos: seguir o protocolo do serviço. Dose máxima em mcg: PENDENTE DE VERIFICAÇÃO (o rótulo não traz teto pediátrico).",
+        "ob": "Indução e manutenção anestésica em crianças de 2 a 12 anos: dose reduzida, a partir de 2 a 3 mcg/kg. Fora da anestesia (analgesia/sedação) e em menores de 2 anos: seguir o protocolo do serviço. Dose máxima em mcg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola 50 mcg/mL",
             "c": 50
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do citrato de fentanila (Hospira): crianças de 2 a 12 anos, dose reduzida a partir de 2-3 mcg/kg"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do citrato de fentanila (Hospira): crianças de 2 a 12 anos, dose reduzida a partir de 2-3 mcg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3069,14 +3069,14 @@
         "f": 1,
         "fonte": "Ref",
         "al": "Só com monitorização e via aérea disponível. Uso anestésico por mais de 3 h em crianças ≤ 3 anos: risco de neurotoxicidade (rótulo).",
-        "ob": "IV lenta em 60 s: 1 a 4,5 mg/kg (média de 2 mg/kg, anestesia de 5-10 min) ou 1 a 2 mg/kg a 0,5 mg/kg/min. A faixa é a do rótulo (sem tabela pediátrica separada). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "IV lenta em 60 s: 1 a 4,5 mg/kg (média de 2 mg/kg, anestesia de 5-10 min) ou 1 a 2 mg/kg a 0,5 mg/kg/min. A faixa é a do rótulo (sem tabela pediátrica separada). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 50 mg/mL",
             "c": 50
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do Ketalar (cloridrato de cetamina): IV 1-4,5 mg/kg, média 2 mg/kg"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do Ketalar (cloridrato de cetamina): IV 1-4,5 mg/kg, média 2 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       },
       {
         "via": "IM (indução anestésica)",
@@ -3089,14 +3089,14 @@
         "f": 1,
         "fonte": "Ref",
         "al": "Só com monitorização e via aérea disponível.",
-        "ob": "IM 6,5 a 13 mg/kg; 9 a 13 mg/kg em geral dá anestesia em 3-4 min, por 12-25 min (rótulo; a bula brasileira do Ketamin cita 9-13 mg/kg IM em crianças). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "IM 6,5 a 13 mg/kg; 9 a 13 mg/kg em geral dá anestesia em 3-4 min, por 12-25 min (rótulo; a bula brasileira do Ketamin cita 9-13 mg/kg IM em crianças). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 50 mg/mL",
             "c": 50
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do Ketalar: IM 6,5-13 mg/kg; e bula profissional do Ketamin (Cristália): crianças 9-13 mg/kg IM"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) do Ketalar: IM 6,5-13 mg/kg; e bula profissional do Ketamin (Cristália): crianças 9-13 mg/kg IM. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3217,14 +3217,14 @@
         "b": "dose",
         "f": 3,
         "fonte": "Ref",
-        "ob": "90 mg/kg (80 mg de piperacilina + 10 mg de tazobactam) EV em 30 min: de 8/8 h na apendicite/peritonite; de 6/6 h na pneumonia hospitalar. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o rótulo não traz teto nessa faixa).",
+        "ob": "90 mg/kg (80 mg de piperacilina + 10 mg de tazobactam) EV em 30 min: de 8/8 h na apendicite/peritonite; de 6/6 h na pneumonia hospitalar. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 2,25 g + 10 mL de diluente = 202,5 mg/mL (diluir depois a 20-80 mg/mL de piperacilina)",
             "c": 202.5
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da piperacilina-tazobactam: 2-9 meses 90 mg/kg de 8/8 h ou 6/6 h conforme a indicação"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da piperacilina-tazobactam: 2-9 meses 90 mg/kg de 8/8 h ou 6/6 h conforme a indicação. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3565,7 +3565,7 @@
         "f": 2,
         "mdk": 30,
         "fonte": "Ref",
-        "ob": "Dose diária total de 8 a 30 mg/kg, dividida. Cuidado com acidose metabólica, hipopotassemia e cálculo renal. Teto em mg: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Dose diária total de 8 a 30 mg/kg, dividida. Cuidado com acidose metabólica, hipopotassemia e cálculo renal. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 250 mg",
@@ -3573,7 +3573,7 @@
             "u": "comprimido(s)"
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da acetazolamida: epilepsia 8-30 mg/kg/dia em doses divididas"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da acetazolamida: epilepsia 8-30 mg/kg/dia em doses divididas. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3694,14 +3694,14 @@
         "mxd": 300,
         "fonte": "Ref",
         "al": "Contraindicada em prematuros e recém-nascidos. Pode causar excitação ou convulsão em criança pequena.",
-        "ob": "5 mg/kg em 24 h (ou 150 mg/m²/24 h), divididos; máximo de 300 mg/dia. Número de tomadas: PENDENTE DE VERIFICAÇÃO (aqui 4 por dia).",
+        "ob": "5 mg/kg em 24 h (ou 150 mg/m²/24 h), divididos; máximo de 300 mg/dia. Número de tomadas: o rótulo não fixa (aqui 4 por dia).",
         "ap": [
           {
             "l": "Ampola 50 mg/mL",
             "c": 50
           }
         ],
-        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da difenidramina injetável: pediatria (exceto prematuros e neonatos) 5 mg/kg/24 h, máx. 300 mg/dia"
+        "rev": "Conferida em 11/2026 com o rótulo FDA (DailyMed, 11/2026) da difenidramina injetável: pediatria (exceto prematuros e neonatos) 5 mg/kg/24 h, máx. 300 mg/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)"
       }
     ]
   },
@@ -3955,13 +3955,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de adenosina injetável (DailyMed setid d28ff4f3): < 50 kg 0,05-0,1 mg/kg, aumentos de 0,05-0,1 mg/kg, máx. 0,3 mg/kg por dose",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de adenosina injetável (DailyMed setid d28ff4f3): < 50 kg 0,05-0,1 mg/kg, aumentos de 0,05-0,1 mg/kg, máx. 0,3 mg/kg por dose. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.05,
           0.1
         ],
         "dd": 0.1,
-        "ob": "Bolus EV rápido (central ou periférico) seguido de flush. Sem reversão em 1-2 min: repetir aumentando 0,05-0,1 mg/kg a cada dose, até reverter ou chegar a 0,3 mg/kg por dose. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Bolus EV rápido (central ou periférico) seguido de flush. Sem reversão em 1-2 min: repetir aumentando 0,05-0,1 mg/kg a cada dose, até reverter ou chegar a 0,3 mg/kg por dose. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola 3 mg/mL (6 mg/2 mL)",
@@ -4063,13 +4063,13 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de cefixima (DailyMed setid 6f1df975): ≥ 6 meses 8 mg/kg/dia 1x ou 4 mg/kg 12/12 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de cefixima (DailyMed setid 6f1df975): ≥ 6 meses 8 mg/kg/dia 1x ou 4 mg/kg 12/12 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           8,
           8
         ],
         "dd": 8,
-        "ob": "8 mg/kg/dia em dose única ou 4 mg/kg de 12/12 h (suspensão). Teto diário: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "8 mg/kg/dia em dose única ou 4 mg/kg de 12/12 h (suspensão). Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Suspensão 100 mg/5 mL (20 mg/mL)",
@@ -4088,13 +4088,13 @@
         "b": "dia",
         "f": 4,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de cefoxitina (DailyMed setid 658a0dc6): ≥ 3 meses 80-160 mg/kg/dia em 4-6 doses",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de cefoxitina (DailyMed setid 658a0dc6): ≥ 3 meses 80-160 mg/kg/dia em 4-6 doses. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           80,
           160
         ],
         "dd": 100,
-        "ob": "80 a 160 mg/kg/dia divididos em 4 a 6 doses iguais; profilaxia cirúrgica: 30-40 mg/kg por dose nos horários do rótulo. Teto diário: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "80 a 160 mg/kg/dia divididos em 4 a 6 doses iguais; profilaxia cirúrgica: 30-40 mg/kg por dose nos horários do rótulo. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco-ampola 1 g (concentração após reconstituir: conforme a bula; informe abaixo)"
@@ -4130,13 +4130,13 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de ciproeptadina (DailyMed setid e6d91eae): 2-6 anos ≈ 0,25 mg/kg/dia ou 8 mg/m²",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de ciproeptadina (DailyMed setid e6d91eae): 2-6 anos ≈ 0,25 mg/kg/dia ou 8 mg/m². Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.25,
           0.25
         ],
         "dd": 0.25,
-        "ob": "Dose diária total de ≈ 0,25 mg/kg (ou 8 mg/m²), dividida ao longo do dia (número de tomadas: PENDENTE DE VERIFICAÇÃO). Em adultos não passar de 0,5 mg/kg/dia.",
+        "ob": "Dose diária total de ≈ 0,25 mg/kg (ou 8 mg/m²), dividida ao longo do dia (número de tomadas: o rótulo não fixa). Em adultos não passar de 0,5 mg/kg/dia.",
         "ap": [
           {
             "l": "Xarope 2 mg/5 mL (0,4 mg/mL)",
@@ -4155,13 +4155,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de cisatracúrio (DailyMed setid 67908e20): 1-23 meses 0,15 mg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de cisatracúrio (DailyMed setid 67908e20): 1-23 meses 0,15 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.15,
           0.15
         ],
         "dd": 0.15,
-        "ob": "Bolus em 5-10 s. Só com via aérea e ventilação garantidas. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Bolus em 5-10 s. Só com via aérea e ventilação garantidas. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Solução 2 mg/mL",
@@ -4174,13 +4174,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de cisatracúrio (DailyMed setid 67908e20): 2-12 anos 0,1-0,15 mg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de cisatracúrio (DailyMed setid 67908e20): 2-12 anos 0,1-0,15 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.1,
           0.15
         ],
         "dd": 0.1,
-        "ob": "Bolus em 5-10 s. Só com via aérea e ventilação garantidas. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Bolus em 5-10 s. Só com via aérea e ventilação garantidas. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Solução 2 mg/mL",
@@ -4217,14 +4217,14 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de fosfato de cloroquina (DailyMed setid 06c69e2b): profilaxia pediátrica 5 mg base/kg 1x/semana",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de fosfato de cloroquina (DailyMed setid 06c69e2b): profilaxia pediátrica 5 mg base/kg 1x/semana. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           5,
           5
         ],
         "dd": 5,
         "un": "mg (base)",
-        "ob": "5 mg de cloroquina base por kg, 1x por semana, sempre no mesmo dia. Teto semanal: PENDENTE DE VERIFICAÇÃO. Risco de retinopatia acima de 2,3 mg/kg/dia de fosfato em uso prolongado.",
+        "ob": "5 mg de cloroquina base por kg, 1x por semana, sempre no mesmo dia. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto. Risco de retinopatia acima de 2,3 mg/kg/dia de fosfato em uso prolongado.",
         "ap": [
           {
             "l": "Comprimido 150 mg (base)",
@@ -4365,13 +4365,13 @@
         "b": "dia",
         "f": 4,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de dicloxacilina (DailyMed setid 5d291f1b): crianças 12,5 (leve) a 25 mg/kg/dia (grave) de 6/6 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de dicloxacilina (DailyMed setid 5d291f1b): crianças 12,5 (leve) a 25 mg/kg/dia (grave) de 6/6 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           12.5,
           25
         ],
         "dd": 12.5,
-        "ob": "Leve a moderada: 12,5 mg/kg/dia; grave: 25 mg/kg/dia, divididos de 6/6 h. Adulto: 125 a 250 mg de 6/6 h. Teto: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Leve a moderada: 12,5 mg/kg/dia; grave: 25 mg/kg/dia, divididos de 6/6 h. Adulto: 125 a 250 mg de 6/6 h. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Cápsula 250 mg",
@@ -4479,13 +4479,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de etomidato (DailyMed setid 98002094): > 10 anos 0,2-0,6 mg/kg, usual 0,3 mg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de etomidato (DailyMed setid 98002094): > 10 anos 0,2-0,6 mg/kg, usual 0,3 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.2,
           0.6
         ],
         "dd": 0.3,
-        "ob": "0,2 a 0,6 mg/kg (usual 0,3 mg/kg) em 30-60 s. Reduz o cortisol (cuidado na sepse). Uso em ≤ 10 anos não estabelecido no rótulo. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "0,2 a 0,6 mg/kg (usual 0,3 mg/kg) em 30-60 s. Reduz o cortisol (cuidado na sepse). Uso em ≤ 10 anos não estabelecido no rótulo. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola 2 mg/mL",
@@ -4504,13 +4504,13 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de etossuximida (DailyMed setid 19c924c2): dose ótima pediátrica 20 mg/kg/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de etossuximida (DailyMed setid 19c924c2): dose ótima pediátrica 20 mg/kg/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           20,
           20
         ],
         "dd": 20,
-        "ob": "A dose ótima para a maioria das crianças é 20 mg/kg/dia (início e aumento graduais conforme a bula; número de tomadas: PENDENTE DE VERIFICAÇÃO). Teto: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "A dose ótima para a maioria das crianças é 20 mg/kg/dia (início e aumento graduais conforme a bula; número de tomadas: o rótulo não fixa). Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Xarope 50 mg/mL",
@@ -4534,14 +4534,14 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de filgrastim (Releuko) (DailyMed setid 74e1ec6e): 5 mcg/kg/dia; TMO 10 mcg/kg/dia; congênita 6 mcg/kg 2x/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de filgrastim (Releuko) (DailyMed setid 74e1ec6e): 5 mcg/kg/dia; TMO 10 mcg/kg/dia; congênita 6 mcg/kg 2x/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           5,
           5
         ],
         "dd": 5,
         "un": "mcg",
-        "ob": "Neutropenia por quimioterapia: 5 mcg/kg/dia (subir 5 mcg/kg por ciclo conforme o nadir). Transplante de medula: 10 mcg/kg/dia. Neutropenia congênita: 6 mcg/kg 2x/dia. Teto: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Neutropenia por quimioterapia: 5 mcg/kg/dia (subir 5 mcg/kg por ciclo conforme o nadir). Transplante de medula: 10 mcg/kg/dia. Neutropenia congênita: 6 mcg/kg 2x/dia. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Solução 300 mcg/mL",
@@ -4578,13 +4578,13 @@
         "b": "dia",
         "f": 3,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de gabapentina (DailyMed setid 969cccfc): 3-11 anos início 10-15 mg/kg/dia; manutenção 40 (3-4 anos) e 25-35 mg/kg/dia (5-11 anos)",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de gabapentina (DailyMed setid 969cccfc): 3-11 anos início 10-15 mg/kg/dia; manutenção 40 (3-4 anos) e 25-35 mg/kg/dia (5-11 anos). Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           40
         ],
         "dd": 10,
-        "ob": "Início 10-15 mg/kg/dia em 3 tomadas, subindo em ≈ 3 dias. Manutenção: 3-4 anos 40 mg/kg/dia; 5-11 anos 25-35 mg/kg/dia, em 3 tomadas. Teto: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Início 10-15 mg/kg/dia em 3 tomadas, subindo em ≈ 3 dias. Manutenção: 3-4 anos 40 mg/kg/dia; 5-11 anos 25-35 mg/kg/dia, em 3 tomadas. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Cápsula 300 mg",
@@ -4604,14 +4604,14 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de granisetrona injetável (DailyMed setid 8d88adba): 2-16 anos 10 mcg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de granisetrona injetável (DailyMed setid 8d88adba): 2-16 anos 10 mcg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           10
         ],
         "dd": 10,
         "un": "mcg",
-        "ob": "10 mcg/kg EV até 30 min antes da quimioterapia, só nos dias de quimio. Teto: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "10 mcg/kg EV até 30 min antes da quimioterapia, só nos dias de quimio. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola 1 mg/mL (1.000 mcg/mL)",
@@ -4660,14 +4660,14 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de haloperidol comprimido (DailyMed setid afb3ac3e): psicose 0,05-0,15; comportamento/Tourette 0,05-0,075 mg/kg/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de haloperidol comprimido (DailyMed setid afb3ac3e): psicose 0,05-0,15; comportamento/Tourette 0,05-0,075 mg/kg/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.05,
           0.15
         ],
         "dd": 0.05,
         "mdk": 0.15,
-        "ob": "Psicose: 0,05-0,15 mg/kg/dia; transtornos de comportamento e Tourette: 0,05-0,075 mg/kg/dia. Casos graves podem precisar de mais. Número de tomadas: PENDENTE DE VERIFICAÇÃO (aqui 2).",
+        "ob": "Psicose: 0,05-0,15 mg/kg/dia; transtornos de comportamento e Tourette: 0,05-0,075 mg/kg/dia. Casos graves podem precisar de mais. Número de tomadas: o rótulo não fixa (aqui 2).",
         "ap": [
           {
             "l": "Solução oral gotas 2 mg/mL",
@@ -4892,13 +4892,13 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Solu-Medrol (DailyMed setid ea2f9b6f): NHLBI 1-2 mg/kg/dia; faixa 0,11-1,6 mg/kg/dia; pulso 30 mg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Solu-Medrol (DailyMed setid ea2f9b6f): NHLBI 1-2 mg/kg/dia; faixa 0,11-1,6 mg/kg/dia; pulso 30 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           1,
           2
         ],
         "dd": 1,
-        "ob": "Asma não controlada: 1 a 2 mg/kg/dia em dose única ou dividida. Faixa inicial geral: 0,11-1,6 mg/kg/dia em 3-4 doses; não usar menos de 0,5 mg/kg/24 h. Pulsoterapia: 30 mg/kg EV em ≥ 30 min. Teto diário em mg: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Asma não controlada: 1 a 2 mg/kg/dia em dose única ou dividida. Faixa inicial geral: 0,11-1,6 mg/kg/dia em 3-4 doses; não usar menos de 0,5 mg/kg/24 h. Pulsoterapia: 30 mg/kg EV em ≥ 30 min. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 40 mg (concentração após reconstituir: conforme a bula; informe abaixo)"
@@ -5145,13 +5145,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de propofol (DailyMed setid 76ae0147): 3-16 anos 2,5-3,5 mg/kg na indução",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de propofol (DailyMed setid 76ae0147): 3-16 anos 2,5-3,5 mg/kg na indução. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           2.5,
           3.5
         ],
         "dd": 2.5,
-        "ob": "ASA I-II: 2,5 a 3,5 mg/kg para indução. Só com monitorização e via aérea. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "ASA I-II: 2,5 a 3,5 mg/kg para indução. Só com monitorização e via aérea. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Emulsão 10 mg/mL",
@@ -5305,13 +5305,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de succinilcolina (DailyMed setid 7d0f0431): lactentes e crianças pequenas 2 mg/kg EV",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de succinilcolina (DailyMed setid 7d0f0431): lactentes e crianças pequenas 2 mg/kg EV. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           2,
           2
         ],
         "dd": 2,
-        "ob": "Intubação de emergência. Risco de hipercalemia e bradicardia (considerar atropina). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Intubação de emergência. Risco de hipercalemia e bradicardia (considerar atropina). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 100 mg (concentração após diluir: informe abaixo)"
@@ -5323,13 +5323,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de succinilcolina (DailyMed setid 7d0f0431): crianças maiores e adolescentes 1 mg/kg EV",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de succinilcolina (DailyMed setid 7d0f0431): crianças maiores e adolescentes 1 mg/kg EV. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           1,
           1
         ],
         "dd": 1,
-        "ob": "Intubação de emergência. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Intubação de emergência. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 100 mg (concentração após diluir: informe abaixo)"
@@ -5347,13 +5347,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de sugamadex (DailyMed setid 607fb53a): 2 ou 4 mg/kg conforme o bloqueio; 16 mg/kg imediato; diluição pediátrica 10 mg/mL",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de sugamadex (DailyMed setid 607fb53a): 2 ou 4 mg/kg conforme o bloqueio; 16 mg/kg imediato; diluição pediátrica 10 mg/mL. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           2,
           4
         ],
         "dd": 2,
-        "ob": "2 mg/kg se reapareceu a 2ª resposta ao TOF; 4 mg/kg se 1-2 respostas pós-tetânicas sem TOF. Reversão imediata após 1,2 mg/kg de rocurônio: 16 mg/kg. Em pediatria pode-se diluir a 10 mg/mL para precisão. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "2 mg/kg se reapareceu a 2ª resposta ao TOF; 4 mg/kg se 1-2 respostas pós-tetânicas sem TOF. Reversão imediata após 1,2 mg/kg de rocurônio: 16 mg/kg. Em pediatria pode-se diluir a 10 mg/mL para precisão. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 100 mg/mL (200 mg/2 mL)",
@@ -5376,13 +5376,13 @@
         "b": "dia",
         "f": 4,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de sulfassalazina (DailyMed setid 3254432e): ≥ 6 anos 40-60 mg/kg/dia (ataque), 30 mg/kg/dia (manutenção)",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de sulfassalazina (DailyMed setid 3254432e): ≥ 6 anos 40-60 mg/kg/dia (ataque), 30 mg/kg/dia (manutenção). Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           30,
           60
         ],
         "dd": 40,
-        "ob": "Ataque: 40 a 60 mg/kg/dia divididos em 3 a 6 doses. Manutenção: 30 mg/kg/dia em 4 doses. Teto em mg: PENDENTE DE VERIFICAÇÃO.",
+        "ob": "Ataque: 40 a 60 mg/kg/dia divididos em 3 a 6 doses. Manutenção: 30 mg/kg/dia em 4 doses. Teto: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 500 mg",
@@ -5423,13 +5423,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de voriconazol (DailyMed setid 2b262849): pediatria EV 9 mg/kg 12/12 h nas 24 h, depois 8 mg/kg",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de voriconazol (DailyMed setid 2b262849): pediatria EV 9 mg/kg 12/12 h nas 24 h, depois 8 mg/kg. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           9,
           9
         ],
         "dd": 9,
-        "ob": "Ataque: 9 mg/kg 12/12 h nas primeiras 24 h; depois 8 mg/kg 12/12 h (mude a dose para 8). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Ataque: 9 mg/kg 12/12 h nas primeiras 24 h; depois 8 mg/kg 12/12 h (mude a dose para 8). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 200 mg (concentração após reconstituir: informe abaixo)"
@@ -5837,13 +5837,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): 20-< 50 kg 0,5-2 mg/kg 2x/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): 20-< 50 kg 0,5-2 mg/kg 2x/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.5,
           2
         ],
         "dd": 0.5,
-        "ob": "Início 0,5-1 mg/kg 2x/dia; manutenção 0,5-2 mg/kg 2x/dia (1-4 mg/kg/dia). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Início 0,5-1 mg/kg 2x/dia; manutenção 0,5-2 mg/kg 2x/dia (1-4 mg/kg/dia). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 25 mg",
@@ -5857,13 +5857,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): 11-< 20 kg 0,5-2,5 mg/kg 2x/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): 11-< 20 kg 0,5-2,5 mg/kg 2x/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.5,
           2.5
         ],
         "dd": 0.5,
-        "ob": "Início 0,5-1,25 mg/kg 2x/dia; manutenção 0,5-2,5 mg/kg 2x/dia (1-5 mg/kg/dia). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Início 0,5-1,25 mg/kg 2x/dia; manutenção 0,5-2,5 mg/kg 2x/dia (1-5 mg/kg/dia). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 10 mg",
@@ -5877,13 +5877,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): < 11 kg 0,75-3 mg/kg 2x/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Briviact (DailyMed setid 3cf2f439): < 11 kg 0,75-3 mg/kg 2x/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.75,
           3
         ],
         "dd": 0.75,
-        "ob": "Início 0,75-1,5 mg/kg 2x/dia; manutenção 0,75-3 mg/kg 2x/dia (1,5-6 mg/kg/dia). Acima de 50 kg: 25-50 mg 2x/dia (manutenção 25-100 mg 2x/dia). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Início 0,75-1,5 mg/kg 2x/dia; manutenção 0,75-3 mg/kg 2x/dia (1,5-6 mg/kg/dia). Acima de 50 kg: 25-50 mg 2x/dia (manutenção 25-100 mg 2x/dia). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 10 mg",
@@ -5988,13 +5988,13 @@
         "b": "dose",
         "f": 4,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de clorpromazina comprimido (DailyMed setid d43718e5): pediatria 6 meses-12 anos VO 1/4 mg/lb (≈ 0,55 mg/kg) de 4/4-6/6 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de clorpromazina comprimido (DailyMed setid d43718e5): pediatria 6 meses-12 anos VO 1/4 mg/lb (≈ 0,55 mg/kg) de 4/4-6/6 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.55,
           0.55
         ],
         "dd": 0.55,
-        "ob": "1/4 mg por libra (≈ 0,55 mg/kg) VO a cada 4-6 h, se necessário (ex.: criança de 18 kg ≈ 10 mg). Não usar abaixo de 6 meses salvo situação que ameace a vida. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "1/4 mg por libra (≈ 0,55 mg/kg) VO a cada 4-6 h, se necessário (ex.: criança de 18 kg ≈ 10 mg). Não usar abaixo de 6 meses salvo situação que ameace a vida. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 25 mg",
@@ -6214,13 +6214,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Lincocin (DailyMed setid c01906fa): > 1 mês IM 10 mg/kg a cada 24 h ou 12 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Lincocin (DailyMed setid c01906fa): > 1 mês IM 10 mg/kg a cada 24 h ou 12 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           10
         ],
         "dd": 10,
-        "ob": "Infecções graves: 10 mg/kg IM a cada 24 h. Mais graves: 10 mg/kg a cada 12 h ou com mais frequência. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Infecções graves: 10 mg/kg IM a cada 24 h. Mais graves: 10 mg/kg a cada 12 h ou com mais frequência. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola (concentração: informe abaixo)"
@@ -6232,13 +6232,13 @@
         "b": "dia",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Lincocin (DailyMed setid c01906fa): > 1 mês EV 10-20 mg/kg/dia divididos",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Lincocin (DailyMed setid c01906fa): > 1 mês EV 10-20 mg/kg/dia divididos. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           20
         ],
         "dd": 10,
-        "ob": "10 a 20 mg/kg/dia conforme a gravidade, em doses divididas como no adulto (ver bula), sempre diluída e em infusão. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "10 a 20 mg/kg/dia conforme a gravidade, em doses divididas como no adulto (ver bula), sempre diluída e em infusão. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Ampola (concentração: informe abaixo)"
@@ -6256,13 +6256,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de minociclina cápsula (DailyMed setid 9013ca48): > 8 anos 4 mg/kg e depois 2 mg/kg 12/12 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de minociclina cápsula (DailyMed setid 9013ca48): > 8 anos 4 mg/kg e depois 2 mg/kg 12/12 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           2,
           2
         ],
         "dd": 2,
-        "ob": "Ataque 4 mg/kg; depois 2 mg/kg de 12/12 h, sem passar da dose usual do adulto. Abaixo de 8 anos: risco de manchar os dentes. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Ataque 4 mg/kg; depois 2 mg/kg de 12/12 h, sem passar da dose usual do adulto. Abaixo de 8 anos: risco de manchar os dentes. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 100 mg",
@@ -6405,13 +6405,13 @@
         "b": "dose",
         "f": 2,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Egaten (DailyMed setid 5552884e): ≥ 6 anos 2 doses de 10 mg/kg com 12 h",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Egaten (DailyMed setid 5552884e): ≥ 6 anos 2 doses de 10 mg/kg com 12 h. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           10
         ],
         "dd": 10,
-        "ob": "Duas doses de 10 mg/kg com 12 h de intervalo (tratamento de um dia só). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Duas doses de 10 mg/kg com 12 h de intervalo (tratamento de um dia só). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 250 mg",
@@ -6547,13 +6547,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de rocurônio (DailyMed setid 31e15c3f): pediatria 0,6 mg/kg (ou 0,45 mg/kg)",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de rocurônio (DailyMed setid 31e15c3f): pediatria 0,6 mg/kg (ou 0,45 mg/kg). Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.45,
           0.6
         ],
         "dd": 0.6,
-        "ob": "Dose inicial 0,6 mg/kg; 0,45 mg/kg pode bastar conforme a técnica e a idade. Não recomendado para sequência rápida em pediatria (rótulo). Só com via aérea e ventilação garantidas. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Dose inicial 0,6 mg/kg; 0,45 mg/kg pode bastar conforme a técnica e a idade. Não recomendado para sequência rápida em pediatria (rótulo). Só com via aérea e ventilação garantidas. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco (concentração: informe abaixo)"
@@ -6571,13 +6571,13 @@
         "b": "dose",
         "f": 1,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de vecurônio (DailyMed setid b012b1b1): 10-16 anos 0,08-0,1 mg/kg como adulto",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de vecurônio (DailyMed setid b012b1b1): 10-16 anos 0,08-0,1 mg/kg como adulto. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.08,
           0.1
         ],
         "dd": 0.08,
-        "ob": "10-16 anos: mesma dose por kg do adulto (0,08-0,1 mg/kg). 1 a 10 anos podem precisar de dose inicial um pouco maior e reforços mais frequentes. Abaixo de 7 semanas: não estabelecido. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "10-16 anos: mesma dose por kg do adulto (0,08-0,1 mg/kg). 1 a 10 anos podem precisar de dose inicial um pouco maior e reforços mais frequentes. Abaixo de 7 semanas: não estabelecido. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Frasco 10 mg (concentração após reconstituir: informe abaixo)"
@@ -6716,14 +6716,14 @@
         "b": "dia",
         "f": 3,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de Felbatol (DailyMed setid 2f522701): LGS 2-14 anos 15 → 45 mg/kg/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de Felbatol (DailyMed setid 2f522701): LGS 2-14 anos 15 → 45 mg/kg/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           15,
           45
         ],
         "dd": 15,
         "mdk": 45,
-        "ob": "Início 15 mg/kg/dia em 3 ou 4 tomadas (reduzindo os outros anticonvulsivantes em 20%); subir 15 mg/kg/dia por semana até 45 mg/kg/dia. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Início 15 mg/kg/dia em 3 ou 4 tomadas (reduzindo os outros anticonvulsivantes em 20%); subir 15 mg/kg/dia por semana até 45 mg/kg/dia. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 400 mg",
@@ -6743,13 +6743,13 @@
         "b": "dia",
         "f": 3,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de primidona (DailyMed setid dc018b1d): < 8 anos 10-25 mg/kg/dia ou 125-250 mg 3x/dia",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de primidona (DailyMed setid dc018b1d): < 8 anos 10-25 mg/kg/dia ou 125-250 mg 3x/dia. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           10,
           25
         ],
         "dd": 10,
-        "ob": "Esquema de início: dias 1-3 50 mg à noite; dias 4-6 50 mg 2x/dia; dias 7-9 100 mg 2x/dia; a partir do dia 10, 125-250 mg 3x/dia. Manutenção usual 125-250 mg 3x/dia ou 10-25 mg/kg/dia divididos. Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Esquema de início: dias 1-3 50 mg à noite; dias 4-6 50 mg 2x/dia; dias 7-9 100 mg 2x/dia; a partir do dia 10, 125-250 mg 3x/dia. Manutenção usual 125-250 mg 3x/dia ou 10-25 mg/kg/dia divididos. Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 100 mg",
@@ -7161,13 +7161,13 @@
         "b": "dia",
         "f": 3,
         "fonte": "Ref",
-        "rev": "Conferida em 11/2026 com o rótulo FDA de metimazol (DailyMed setid 06bb4bcc): pediatria início 0,4 mg/kg/dia em 3 tomadas",
+        "rev": "Conferida em 11/2026 com o rótulo FDA de metimazol (DailyMed setid 06bb4bcc): pediatria início 0,4 mg/kg/dia em 3 tomadas. Texto de teto/tomadas não fixados pelo rótulo padronizado em 28/11/2026 (decisão do autor; docs/CRITERIOS_FONTES.md)",
         "d": [
           0.4,
           0.4
         ],
         "dd": 0.4,
-        "ob": "Início 0,4 mg/kg/dia dividido em 3 tomadas de 8/8 h. Manutenção: PENDENTE DE VERIFICAÇÃO. Preferido ao propiltiouracil em crianças (risco hepático). Dose máxima em mg: PENDENTE DE VERIFICAÇÃO (o trecho lido do rótulo não traz teto pediátrico).",
+        "ob": "Início 0,4 mg/kg/dia dividido em 3 tomadas de 8/8 h. Manutenção: PENDENTE DE VERIFICAÇÃO. Preferido ao propiltiouracil em crianças (risco hepático). Dose máxima em mg: o rótulo não fixa teto pediátrico; não passar da dose usual do adulto.",
         "ap": [
           {
             "l": "Comprimido 5 mg",

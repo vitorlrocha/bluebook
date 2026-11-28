@@ -80,7 +80,8 @@ Esses textos dizem o que a fonte realmente traz. Por isso não levam PENDENTE.
 - Calculadora pediátrica (`PED_DB`):
   - toda via traz `rev: "Conferida em <mês/ano> com <fonte>"`;
   - preferência: bula Anvisa, FTN e SBP; o rótulo FDA, quando faltar a brasileira;
-  - as entradas antigas conferidas pelo FDA continuam e só mudam quando houver divergência ou revisão.
+  - as entradas antigas conferidas pelo FDA continuam e só mudam quando houver divergência ou revisão;
+  - quando o rótulo não fixa teto em mg, escrever "o rótulo não fixa teto pediátrico; não passar da dose usual do adulto"; quando não fixa o número de tomadas, "o rótulo não fixa (aqui N)" (decisão do autor, 28/11/2026).
 
 ## 6. Como aplicar: em massa, não um a um
 
