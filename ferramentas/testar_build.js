@@ -58,7 +58,16 @@ const CORRECOES = {
     'Hidrocortisona (injetável)',  // 27/11/2026: anafilaxia pelo SAMU APed26 (curadoria/revisao-p2-2711.js)
     // 28/11/2026 (curadoria/v71-fichas-2811.js, decisão do autor): oncológicos e raros conferidos no rótulo FDA.
     'Pacritinibe', 'Momelotinibe', 'Inluntestrante', 'Tiotepa', 'Trabectedina', 'Remimazolam', 'Fezolinetante', 'Odevixibate',
-    'Maralixibate', 'Fitusirana', 'Estavudina', 'Fruquintinibe', 'Glofitamabe'] },
+    'Maralixibate', 'Fitusirana', 'Estavudina', 'Fruquintinibe', 'Glofitamabe',
+    // 03/12/2026 (curadoria/tarjas-344-0312.js, decisão do autor): tarja conferida na Portaria 344 (RDC 1.036/2026).
+    'Tramadol', 'Tramadol + Paracetamol', 'Tramadol + Dexcetoprofeno', 'Nalbufina', 'Propofol', 'Lemborexanto', 'Lemborexante',
+    'Estazolam', 'Cloridrato de flurazepam', 'Remimazolam', 'Escetamina intranasal', 'Nandrolona (decanoato)', 'Suvorexanto',
+    'Daridorexanto', 'Zuranolona', 'Loperamida', 'Acitretina', 'Fenfluramina', 'Mesterolona', 'Secnidazol', 'Tinidazol', 'Celecoxibe',
+    'Etoricoxibe', 'Naloxona', 'Flumazenil', 'Etomidato', 'Naltrexona', 'Leflunomida', 'Dissulfiram', 'Ciclopentolato', 'Ribavirina',
+    'Molnupiravir', 'Miltefosina', 'Cenobamato', 'Levodopa + Carbidopa + Entacapona', 'Teriflunomida', 'Proximetacaína (colírio)',
+    'Metilnaltrexona', 'Disopiramida', 'Bupropiona + Naltrexona', 'Dextrometorfano + Bupropiona', 'Amissulprida',
+    'Cloridrato de oxibuprocaína', 'Vilazodona', 'Dexmedetomidina', 'Parecoxibe', 'Sevoflurano', 'Isoflurano', 'Desflurano',
+    'Mavacanteno', 'Deutetrabenazina'] },
   PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },  // hidrocortisona: PENDENTE em 17/11/2026; SAMU APed17 citado em 28/11/2026
   // 28/11/2026 (curadoria/v71-originais-2811.js, decisão do autor): Base conferida e reescrita em doenças raras originais.
   DISEASES: { chave: (d) => d.nome, itens: ['Síndrome de Cogan', 'Síndrome de Liddle', 'Síndrome de Crigler-Najjar', 'Síndrome de Cronkhite-Canada',

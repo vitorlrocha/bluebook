@@ -672,6 +672,8 @@
     if (/codeina/.test(n)) return "RCE (2 vias) se até 100 mg de codeína por unidade; acima, Notificação A (Lista A2)";
     if (/nalbufina/.test(n)) return "RCE (2 vias) se até 10 mg de nalbufina por unidade; acima, Notificação A (Lista A2)";
     if (/nandrolona|oxandrolona|testosterona|mesterolona|metenolona|gestrinona/.test(n)) return "RCE — Receita de Controle Especial (2 vias), Lista C5";
+    // adendos que dispensam a retenção (ex.: loperamida, Lista C1, adendo 2)
+    if (/sem retencao/.test(t)) return "Receita simples (sem retenção)";
     if (/lista a[123]\b/.test(t) && /notificacao de receita a/.test(t)) return "A — Notificação de Receita A (amarela)";
     if (/lista b2/.test(t)) return "B2 — Notificação de Receita B2 (azul)";
     if (/lista b1|notificacao de receita b/.test(t)) return "B — Notificação de Receita B (azul)";
