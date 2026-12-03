@@ -647,6 +647,44 @@
     return "livre";
   }
 
+  /* Tipo de receita (pedido do autor, 03/12/2026). Fontes: Portaria SVS/MS 344/1998 (listas A, B e C, já indicadas no
+     campo "tarja" de cada ficha) e IN Anvisa 360/2025 (antimicrobianos e agonistas de GLP-1 sob a RDC 471/2021: receita
+     retida em 2 vias, válida por 10 e 90 dias). A lista de antimicrobianos não vale para os de uso exclusivo hospitalar. */
+  var RX_ANTIMICROB = ("acido clavulanic|acido fusidic|acido nalidixic|acido oxolinic|acido pipemidic|amicacin|amoxicilin|ampicilin|axetilcefuroxim|" +
+    "azitromicin|aztreonam|bacitracin|besifloxacin|brodimoprim|capreomicin|carbenicilin|cefaclor|cefadroxil|cefalexin|cefalotin|cefazolin|cefepim|" +
+    "cefodizim|cefoperazon|cefotaxim|cefoxitin|cefpodoxim|cefpirom|cefprozil|ceftazidim|ceftarolin|ceftobiprol|ceftriaxon|cefuroxim|ciprofloxacin|" +
+    "claritromicin|clindamicin|clofazimin|clorfenesin|cloranfenicol|cloxacilin|dactinomicin|daptomicin|dapson|delamanid|dicloxacilin|difenilsulfon|" +
+    "diidroestreptomicin|diritromicin|doripenem|doxiciclin|eritromicin|ertapenem|espectinomicin|espiramicin|estreptomicin|etambutol|etionamid|" +
+    "fosfomicin|ftalilsulfatiazol|gatifloxacin|gemifloxacin|gentamicin|gramicidin|imipenem|isoniazid|levofloxacin|linezolid|limeciclin|lincomicin|" +
+    "lomefloxacin|loracarbef|mandelamin|meropenem|metampicilin|metronidazol|minociclin|miocamicin|mitomicin|moxifloxacin|mupirocin|neomicin|" +
+    "netilmicin|nitrofural|nitrofurantoin|nitroxolin|norfloxacin|ofloxacin|oxacilin|oxitetraciclin|pefloxacin|penicilina g|benzilpenicilin|" +
+    "penicilina v|fenoximetilpenicilin|piperacilin|pirazinamid|polimixina b|pristinamicin|protionamid|retapamulin|rifabutin|rifamicin|rifampicin|" +
+    "rifapentin|rosoxacin|roxitromicin|sulbactam|sulfacetamid|sulfadiazin|sulfadoxin|sulfaguanidin|sulfamerazin|sulfanilamid|sulfametizol|" +
+    "sulfametoxazol|sulfametoxipiridazin|sulfametoxipirimidin|sulfatiazol|sultamicilin|tazobactam|tedizolid|teicoplanin|telitromicin|tetraciclin|" +
+    "tianfenicol|ticarcilin|tigeciclin|tirotricin|tobramicin|trimetoprim|trovafloxacin|vancomicin").split("|");
+  var RX_GLP1 = ["semaglutid", "liraglutid", "dulaglutid", "tirzepatid", "lixisenatid"];
+  function tipoReceita(m) {
+    var t = stripAccents(String(m.tarja || "").toLowerCase()), n = stripAccents(String(m.nome || "").toLowerCase());
+    var tem = function (lista) { return lista.some(function (s) { return n.indexOf(s) !== -1; }); };
+    if (/lista a[123]\b/.test(t) && /notificacao de receita a/.test(t)) return "A — Notificação de Receita A (amarela)";
+    if (/lista b2/.test(t)) return "B2 — Notificação de Receita B2 (azul)";
+    if (/lista b1|notificacao de receita b/.test(t)) return "B — Notificação de Receita B (azul)";
+    if (/lista c2/.test(t)) return "C2 — Notificação de Receita Especial de retinoides + termo";
+    if (/lista c3/.test(t)) return "C3 — Notificação de Receita Especial + Termo de Responsabilidade";
+    if (/lista c[15]|controle especial/.test(t)) return "RCE — Receita de Controle Especial (2 vias)";
+    // tramadol, codeína e anabolizantes: o enquadramento depende do adendo da lista e da dose; sem lista explícita na ficha, não adivinhar
+    if (/tramadol|codeina|nandrolona/.test(n)) return "Conferir enquadramento na Portaria 344";
+    if (/preta/.test(t)) return "Notificação de Receita (conferir lista A ou B da Portaria 344)";
+    if (/conferir enquadramento|confirmar classificacao/.test(t)) return "Conferir enquadramento na Portaria 344";
+    if (/hospitalar|hospitais|institucional/.test(t)) return "Uso hospitalar (prescrição da instituição)";
+    if (/^sem tarja \(venda livre\)$/.test(t)) return "Isento de prescrição (MIP)";
+    if (tem(RX_ANTIMICROB) && /vermelha|retencao/.test(t)) return "Antimicrobiano — receita em 2 vias, retida (vale 10 dias)";
+    if (tem(RX_GLP1)) return "GLP-1 — receita em 2 vias, retida (vale 90 dias)";
+    if (/retencao/.test(t)) return "Receita em 2 vias, retida";
+    if (/vermelha/.test(t)) return "Receita simples";
+    return "";
+  }
+
   /* ---------------- Interações por classe farmacológica ---------------- */
   /* Regras de interação de classe-a-classe, baseadas em farmacologia consolidada
      (não são pares de marcas específicas). Finalidade: alerta de triagem rápida
@@ -1001,6 +1039,8 @@
       if (m.classe) html += '<span class="badge">' + escapeHtml(m.classe) + '</span>';
       if (medGroup(m) !== "Outros" && medGroup(m) !== m.classe) html += '<span class="badge" title="Grupo terapêutico">' + escapeHtml(medGroup(m)) + '</span>';
       if (m.tarja) html += '<span class="badge badge-tarja-' + tarjaClass(m.tarja) + '">' + escapeHtml(m.tarja) + '</span>';
+      var rxTipo = tipoReceita(m);
+      if (rxTipo) html += '<span class="badge badge-receita" title="Tipo de receita (Portaria SVS/MS 344/1998; IN Anvisa 360/2025)">Receita: ' + escapeHtml(rxTipo) + '</span>';
       if (viaDisplay) html += '<span class="badge">' + escapeHtml(viaDisplay) + '</span>';
       html += trustBadge("m", m);
       html += '</div>';
@@ -1197,7 +1237,7 @@
   }
   function medSummary(m) {
     var parts = [m.nome + (m.classe ? " — " + m.classe : "")];
-    [["Via", m.via], ["Tarja", m.tarja], ["Genérico", m.generico], ["Nomes comerciais", m.referencias], ["Apresentações", m.apresentacoes], ["Indicações", m.indicacoes], ["Posologia", m.posologia], ["Contraindicações", m.contraindicacoes], ["Gestação", m.gestacao], ["Lactação", m.lactacao], ["Pediatria", m.pediatria], ["Interações", m.interacoes], ["Observações", m.observacoes], ["Mecanismo de ação", (MEDX[m.nome]||{}).mec], ["Ajuste renal", (MEDX[m.nome]||{}).renal], ["Ajuste hepático", (MEDX[m.nome]||{}).hep], ["Efeitos adversos", (MEDX[m.nome]||{}).ea], ["SUS", (MEDX[m.nome]||{}).sus]]
+    [["Via", m.via], ["Tarja", m.tarja], ["Receita", tipoReceita(m)], ["Genérico", m.generico], ["Nomes comerciais", m.referencias], ["Apresentações", m.apresentacoes], ["Indicações", m.indicacoes], ["Posologia", m.posologia], ["Contraindicações", m.contraindicacoes], ["Gestação", m.gestacao], ["Lactação", m.lactacao], ["Pediatria", m.pediatria], ["Interações", m.interacoes], ["Observações", m.observacoes], ["Mecanismo de ação", (MEDX[m.nome]||{}).mec], ["Ajuste renal", (MEDX[m.nome]||{}).renal], ["Ajuste hepático", (MEDX[m.nome]||{}).hep], ["Efeitos adversos", (MEDX[m.nome]||{}).ea], ["SUS", (MEDX[m.nome]||{}).sus]]
       .forEach(function (p) { if (p[1]) parts.push(p[0] + ": " + p[1]); });
     return parts.join("\n");
   }

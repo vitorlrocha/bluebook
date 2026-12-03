@@ -1,0 +1,31 @@
+'use strict';
+// Tipo de receita na ficha do medicamento (pedido do autor, 03/12/2026): selo "Receita: ..." derivado da lista da
+// Portaria SVS/MS 344/1998 já indicada no campo "tarja" e da IN Anvisa 360/2025 (antimicrobianos e GLP-1).
+const { test, expect, abrir } = require('./apoio');
+
+async function abrirFicha(page, nome) {
+  await page.locator('#search-input').fill(nome);
+  const ids = await page.locator('#sidebar .med-item[data-id]').evaluateAll((els, n) =>
+    els.filter((e) => e.querySelector('.med-item-main').firstChild.textContent.trim() === n).map((e) => e.getAttribute('data-id')), nome);
+  expect(ids.length, 'medicamento na lista: ' + nome).toBeGreaterThan(0);
+  await page.locator(`#sidebar .med-item[data-id="${ids[0]}"]`).click();
+  await expect(page.locator('#detail h2').first()).toHaveText(nome);
+}
+
+test.describe('Tipo de receita na ficha', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); });
+  const casos = [
+    ['Morfina', 'Receita: A — Notificação de Receita A (amarela)'],
+    ['Diazepam', 'Receita: B — Notificação de Receita B (azul)'],
+    ['Sertralina', 'Receita: RCE — Receita de Controle Especial (2 vias)'],
+    ['Amoxicilina', 'Receita: Antimicrobiano — receita em 2 vias, retida (vale 10 dias)'],
+    ['Dipirona sódica (Metamizol)', 'Receita: Isento de prescrição (MIP)'],
+    ['Tramadol', 'Receita: Conferir enquadramento na Portaria 344'],
+  ];
+  for (const [nome, selo] of casos) {
+    test(`${nome}: ${selo}`, async ({ page }) => {
+      await abrirFicha(page, nome);
+      await expect(page.locator('#detail .badge-receita').first()).toHaveText(selo);
+    });
+  }
+});

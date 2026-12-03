@@ -103,6 +103,7 @@ header { padding: env(safe-area-inset-top, 0px) 22px 0 22px; flex-shrink: 0; }
 .badge-tarja-vermelha { background: var(--danger-soft); color: var(--danger); border-color: var(--danger-border); }
 .badge-tarja-preta { background: var(--ink); color: var(--surface); border-color: var(--ink); }
 .badge-tarja-livre { background: var(--accent-soft); color: var(--accent-deep); }
+.badge-receita { background: var(--surface); color: var(--ink); border-color: var(--ink); font-weight: 600; }
 .back-btn { display: none; background: none; border: none; color: var(--accent); font-weight: 500; padding: 4px 0 14px 0; cursor: pointer; align-items: center; gap: 4px; }
 .back-btn svg { width: 15px; height: 15px; }
 .section h3 { margin: 0 0 6px 0; }
