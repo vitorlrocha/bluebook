@@ -666,14 +666,18 @@
   function tipoReceita(m) {
     var t = stripAccents(String(m.tarja || "").toLowerCase()), n = stripAccents(String(m.nome || "").toLowerCase());
     var tem = function (lista) { return lista.some(function (s) { return n.indexOf(s) !== -1; }); };
+    // Lista A2, adendos 2, 3 e 5, e Lista C5 (Portaria 344/98 atualizada pela RDC Anvisa 1.036/2026): preparações de dose baixa
+    // de codeína, tramadol e nalbufina saem da Notificação A para a Receita de Controle Especial; anabolizantes são C5.
+    if (/tramadol/.test(n)) return "RCE (2 vias) se até 100 mg de tramadol por unidade; acima, Notificação A (Lista A2)";
+    if (/codeina/.test(n)) return "RCE (2 vias) se até 100 mg de codeína por unidade; acima, Notificação A (Lista A2)";
+    if (/nalbufina/.test(n)) return "RCE (2 vias) se até 10 mg de nalbufina por unidade; acima, Notificação A (Lista A2)";
+    if (/nandrolona|oxandrolona|testosterona|mesterolona|metenolona|gestrinona/.test(n)) return "RCE — Receita de Controle Especial (2 vias), Lista C5";
     if (/lista a[123]\b/.test(t) && /notificacao de receita a/.test(t)) return "A — Notificação de Receita A (amarela)";
     if (/lista b2/.test(t)) return "B2 — Notificação de Receita B2 (azul)";
     if (/lista b1|notificacao de receita b/.test(t)) return "B — Notificação de Receita B (azul)";
     if (/lista c2/.test(t)) return "C2 — Notificação de Receita Especial de retinoides + termo";
     if (/lista c3/.test(t)) return "C3 — Notificação de Receita Especial + Termo de Responsabilidade";
     if (/lista c[15]|controle especial/.test(t)) return "RCE — Receita de Controle Especial (2 vias)";
-    // tramadol, codeína e anabolizantes: o enquadramento depende do adendo da lista e da dose; sem lista explícita na ficha, não adivinhar
-    if (/tramadol|codeina|nandrolona/.test(n)) return "Conferir enquadramento na Portaria 344";
     if (/preta/.test(t)) return "Notificação de Receita (conferir lista A ou B da Portaria 344)";
     if (/conferir enquadramento|confirmar classificacao/.test(t)) return "Conferir enquadramento na Portaria 344";
     if (/hospitalar|hospitais|institucional/.test(t)) return "Uso hospitalar (prescrição da instituição)";

@@ -20,7 +20,8 @@ test.describe('Tipo de receita na ficha', () => {
     ['Sertralina', 'Receita: RCE — Receita de Controle Especial (2 vias)'],
     ['Amoxicilina', 'Receita: Antimicrobiano — receita em 2 vias, retida (vale 10 dias)'],
     ['Dipirona sódica (Metamizol)', 'Receita: Isento de prescrição (MIP)'],
-    ['Tramadol', 'Receita: Conferir enquadramento na Portaria 344'],
+    ['Tramadol', 'Receita: RCE (2 vias) se até 100 mg de tramadol por unidade; acima, Notificação A (Lista A2)'],
+    ['Codeína + Paracetamol', 'Receita: RCE (2 vias) se até 100 mg de codeína por unidade; acima, Notificação A (Lista A2)'],
   ];
   for (const [nome, selo] of casos) {
     test(`${nome}: ${selo}`, async ({ page }) => {

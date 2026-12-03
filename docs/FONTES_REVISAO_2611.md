@@ -63,3 +63,10 @@ Onde nenhuma fonte trazia a dose da indicação, o texto diz "ver a ficha X dest
 | Manual de Gestação de Alto Risco (MS, 2022) | Pré-eclâmpsia/eclâmpsia; gravidez ectópica | https://bvsms.saude.gov.br/bvs/publicacoes/manual_gestacao_alto_risco.pdf |
 | IFF/Fiocruz, Portal de Boas Práticas — Hemorragia pós-parto (revisão 2025), com OPAS/MS 2018 | Hemorragia pós-parto | https://portaldeboaspraticas.iff.fiocruz.br/wp-content/uploads/2025/12/HEMORRAGIA_POSPARTO_-REVISADO_2025-2.pdf |
 | Cadernos de Atenção Básica nº 28, v. II (2013), Quadro 62 | Conjuntivite aguda | https://bvsms.saude.gov.br/bvs/publicacoes/acolhimento_demanda_espontanea_queixas_comuns_cab28v2.pdf |
+
+## Tipo de receita (03/12/2026)
+
+| Fonte | Usada em | Endereço |
+|---|---|---|
+| Portaria SVS/MS 344/1998, Anexo I atualizado pela RDC Anvisa nº 1.036/2026 (Lista A2 e adendos; Lista C5) | tramadol, codeína, nalbufina, anabolizantes | https://www.gov.br/anvisa/pt-br/assuntos/medicamentos/controlados/lista-substancias |
+| IN Anvisa nº 360/2025 (antimicrobianos e GLP-1 sob a RDC 471/2021) | selo de antimicrobiano e de GLP-1 | https://www.normasbrasil.com.br/norma/instrucao-normativa-360-2025_477175.html |
