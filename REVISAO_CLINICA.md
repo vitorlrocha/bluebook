@@ -8,8 +8,8 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
 | Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
-| Prioridade 3 — completar informação (sem risco de dose) | 33 |
-| **Total** | **92** |
+| Prioridade 3 — completar informação (sem risco de dose) | 22 |
+| **Total** | **81** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
@@ -113,25 +113,6 @@ Arquivo: `dados/seed_meds.json`
 | ☐ | Tocilizumabe — fixo — via EV/SC (AIJ poliarticular) | EV a cada 4 semanas: < 30 kg 10 mg/kg; ≥ 30 kg 8 mg/kg. SC: < 30 kg 162 mg a cada 3 semanas; ≥ 30 kg: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Tocilizumabe — Observação (calculadora) — via EV/SC (AIJ poliarticular) | AIJ sistêmica (≥ 2 anos) e síndrome de liberação de citocinas: dose PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Rabeprazol — fixo — via VO (≥ 12 anos) | DRGE sintomática: 20 mg 1x/dia (duração: PENDENTE DE VERIFICAÇÃO). |
-
-### Prescrição sem a linha "Base:" (referência) (11)
-
-Conferir em: a diretriz que embasou a prescrição (sociedade/ano).
-Arquivo: `dados/diseases.json (campo prescricao)`
-
-| Feito | Onde | O que conferir |
-|:---:|---|---|
-| ☐ | Apendicite aguda (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Colecistite aguda (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Obstrução intestinal (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Hérnia inguinal encarcerada (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Abdome agudo perfurativo (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Pancreatite aguda (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Diverticulite aguda (Cirurgia Geral) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Descolamento prematuro de placenta (Ginecologia e Obstetrícia) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Mola hidatiforme (Ginecologia e Obstetrícia) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Politrauma (avaliação inicial) (Urgência e Emergência) | Acrescentar a linha "Base: ..." com a diretriz usada |
-| ☐ | Impetigo (Pediatria) | Acrescentar a linha "Base: ..." com a diretriz usada |
 
 ### Calculadora pediátrica sem ficha de medicamento (2)
 

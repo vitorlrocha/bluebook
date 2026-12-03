@@ -11,7 +11,7 @@ Gerado por `node ferramentas/inconsistencias.js` a partir de `dados/*.json`. **N
 | 3. Associações sem calculadora pediátrica (informativo) | 34 |
 | 4. Plantão × calculadora pediátrica | 5 |
 | 5. Prescrição das doenças pediátricas × calculadora pediátrica | 7 |
-| 6. Prescrições sem linha "Base:" | 11 |
+| 6. Prescrições sem linha "Base:" | 0 |
 | 7. Detalhes (MEDX) sem ficha de mesmo nome | 0 |
 | 8. Calculadora pediátrica sem ficha correspondente | 2 |
 
@@ -109,19 +109,7 @@ Doenças da área Pediatria: dose em mg/kg citada logo após o nome do fármaco,
 
 Regra do projeto (CLAUDE.md): toda prescrição deve ter a linha "Base: ..." com a referência.
 
-| Doença | Área |
-|---|---|
-| Apendicite aguda | Cirurgia Geral |
-| Colecistite aguda | Cirurgia Geral |
-| Obstrução intestinal | Cirurgia Geral |
-| Hérnia inguinal encarcerada | Cirurgia Geral |
-| Abdome agudo perfurativo | Cirurgia Geral |
-| Pancreatite aguda | Cirurgia Geral |
-| Diverticulite aguda | Cirurgia Geral |
-| Descolamento prematuro de placenta | Ginecologia e Obstetrícia |
-| Mola hidatiforme | Ginecologia e Obstetrícia |
-| Politrauma (avaliação inicial) | Urgência e Emergência |
-| Impetigo | Pediatria |
+_Nenhuma._
 
 ## 7. Detalhes (MEDX) sem ficha de mesmo nome
 

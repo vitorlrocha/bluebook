@@ -62,7 +62,10 @@ const CORRECOES = {
   PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },  // hidrocortisona: PENDENTE em 17/11/2026; SAMU APed17 citado em 28/11/2026
   // 28/11/2026 (curadoria/v71-originais-2811.js, decisão do autor): Base conferida e reescrita em doenças raras originais.
   DISEASES: { chave: (d) => d.nome, itens: ['Síndrome de Cogan', 'Síndrome de Liddle', 'Síndrome de Crigler-Najjar', 'Síndrome de Cronkhite-Canada',
-    'Desnutrição grave (SAM)', 'Pré-eclâmpsia/eclâmpsia', 'Gravidez ectópica', 'Hemorragia pós-parto', 'Conjuntivite aguda'] },  // + Base brasileira (curadoria/v71-base-2811.js)
+    'Desnutrição grave (SAM)', 'Pré-eclâmpsia/eclâmpsia', 'Gravidez ectópica', 'Hemorragia pós-parto', 'Conjuntivite aguda',
+    'Apendicite aguda', 'Colecistite aguda', 'Obstrução intestinal', 'Hérnia inguinal encarcerada', 'Abdome agudo perfurativo',
+    'Pancreatite aguda', 'Diverticulite aguda', 'Politrauma (avaliação inicial)', 'Impetigo', 'Descolamento prematuro de placenta',
+    'Mola hidatiforme'] },  // + Base brasileira (curadoria/v71-base-2811.js)
 };
 for (const cfg of L.VARS) {
   let igual = true;
