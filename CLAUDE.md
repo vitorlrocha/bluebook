@@ -58,7 +58,7 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Não usar agentes (subagentes) sem pedido do autor.
 
 ## Estado atual (18/11/2026)
-- No ar: versão 0.108.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
+- No ar: versão 0.109.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
   busca única em todo o app, acervo ampliado, doses pediátricas conferidas com bulas, política de privacidade.
 - Pendente do autor: revisão clínica (`REVISAO_CLINICA.md`, propostas em `docs/PROPOSTAS_P1.md`), teste num iPhone real.
 - Acervo ampliado (13/11/2026): +149 doenças dos lotes 01–17 revisados (campo `orig`), integradas por `ferramentas/integrar_lote.js`.
@@ -99,4 +99,5 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Lacunas, etapa 2 (08/12/2026, curadoria/medx-diluicao-0812.js): diluição, reconstituição, compatibilidade e estabilidade de injetáveis pelo FTN 2010 ("Aspectos farmacêuticos" e "Administração" de 92 monografias injetáveis; curadoria/fontes/ftn2010-diluicao.json) no campo MEDX.dil de 74 fichas injetáveis; aparece no quadro "Mecanismo, ajustes e segurança" da ficha.
 - Lacunas, etapa 3 (08/12/2026, curadoria/medx-interacoes-0812.js): interações por par das monografias do FTN 2010 (1.513 interações de 243 monografias; curadoria/fontes/ftn2010-interacoes.json) em MEDX.int de 225 fichas; a aba Prescrição (rxAnalysis) cruza esses pares nos dois sentidos, além das regras por classe, marcados "Formulário Terapêutico Nacional 2010".
 - Lacunas, etapa 4 (08/12/2026, curadoria/ped-lote-10.js): só 10 remédios do FTN 2010 tinham dose pediátrica por kg clara e ainda fora da calculadora; entraram 5 (cefalotina, ciclosporina, penicilamina, piridoxina, itraconazol; PED_DB = 267). Ampliar mais exige bula de cada remédio (custo alto).
+- Lacunas, etapa 5 (08/12/2026, curadoria/escores-lote-02.js): 15 escores novos com referência original (ASA, ECOG, Karnofsky, CFS, Ramsay, Aldrete, 4AT, Mini-Cog, Charlson, NRS-2002, síncope de São Francisco, Boey, Mannheim, Fisher, perfil biofísico fetal); SCORES = 75.
 - Contagens: 3.375 doenças (3.226 originais + 149 novas) · 1.856 medicamentos (1.851 originais + 5 novos) · CID-10 com 2.045 categorias e 12.451 subcategorias.

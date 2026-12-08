@@ -41,3 +41,27 @@ test.describe('Escores novos — lote 01', () => {
     await expect(page.locator('#score-result')).toContainText('Sedação moderada a profunda (-5)');
   });
 });
+
+test.describe('Escores novos — lote 02 (etapa 5 das lacunas)', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); });
+
+  test('ASA mostra a classe escolhida', async ({ page }) => {
+    await abrirEscore(page, 'asa');
+    await campo(page, 'asa', 'c').selectOption('2');               // 3ª opção: ASA III
+    await expect(page.locator('#score-result')).toContainText('ASA III');
+  });
+
+  test('Charlson soma os pesos', async ({ page }) => {
+    await abrirEscore(page, 'charlson');
+    await campo(page, 'charlson', 'b').check();                    // insuficiência cardíaca: 1
+    await campo(page, 'charlson', 'r').check();                    // tumor metastático: 6
+    await expect(page.locator('#score-result')).toContainText('Charlson 7');
+  });
+
+  test('Aldrete dá critério de alta com 9 ou mais', async ({ page }) => {
+    await abrirEscore(page, 'aldrete');
+    for (const c of ['a', 'r', 'c', 'k', 's']) await campo(page, 'aldrete', c).selectOption('0');   // 1ª opção = 2 pontos
+    await expect(page.locator('#score-result')).toContainText('Aldrete 10');
+    await expect(page.locator('#score-result')).toContainText('Critério de alta');
+  });
+});
