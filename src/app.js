@@ -1669,6 +1669,28 @@
     if (t.closest && t.closest("#rx-clear")) { RX = []; rxSave(); render(); }
   });
   function popLabel(v) { var p = String(v || "").split(" — "); return p.length > 1 ? p[0] : "—"; }
+  /* Interação específica do FTN 2010 (MEDX.int.l = [{ n: [nomes do outro fármaco], e: efeito }]) entre a e b. */
+  function ftnNucleos(m) {
+    return stripAccents(String(m.nome || "").toLowerCase()).replace(/\(.*?\)/g, " ").split(/\s*\+\s*/).map(function (p) {
+      return p.replace(/^(acetato|cloridrato|sulfato|besilato|maleato|fosfato|citrato|fumarato|mesilato|succinato|hemitartarato) de /, "").replace(/\s+/g, " ").trim();
+    }).filter(function (s) { return s.length >= 4; });
+  }
+  function ftnPares(a, b) {
+    var x = (MEDX[a.nome] || {}).int;
+    if (!x || !x.l) return [];
+    var nucleos = ftnNucleos(b), res = [];
+    x.l.forEach(function (it) {
+      var bate = it.n.some(function (n) {
+        return nucleos.some(function (c) {
+          var w0 = c.split(" ")[0];
+          return n === c || (" " + n + " ").indexOf(" " + c + " ") !== -1 ||
+            (n === w0 && w0.length >= 5 && !/^(acido|sulfato|cloreto|hidroxido|carbonato|vitamina|vacina|insulina)$/.test(w0));
+        });
+      });
+      if (bate) res.push(it.e);
+    });
+    return res;
+  }
   function rxAnalysis() {
     var meds = rxMeds(), items = [], seen = {};
     for (var i = 0; i < meds.length; i++) {
@@ -1677,6 +1699,11 @@
         INTERACTION_RULES.forEach(function (r) {
           var m1 = ta.indexOf(r[0]) !== -1 && tb.indexOf(r[1]) !== -1, m2 = ta.indexOf(r[1]) !== -1 && tb.indexOf(r[0]) !== -1;
           if (m1 || m2) { var key = meds[i].nome + "|" + meds[j].nome + "|" + r[3]; if (!seen[key]) { seen[key] = 1; items.push({ a: meds[i].nome, b: meds[j].nome, sev: r[2], d: r[3] }); } }
+        });
+        // pares específicos do Formulário Terapêutico Nacional 2010 (MEDX.int), nos dois sentidos
+        ftnPares(meds[i], meds[j]).concat(ftnPares(meds[j], meds[i])).forEach(function (e) {
+          var key = meds[i].nome + "|" + meds[j].nome + "|" + e;
+          if (!seen[key]) { seen[key] = 1; items.push({ a: meds[i].nome, b: meds[j].nome, sev: "info", d: "Formulário Terapêutico Nacional 2010: " + e }); }
         });
       }
     }

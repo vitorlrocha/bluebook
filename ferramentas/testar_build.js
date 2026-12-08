@@ -109,7 +109,7 @@ for (const cfg of L.VARS) {
     const va = a.vals[cfg.v].valor, vbM = b.vals[cfg.v].valor;
     const alterados = Object.keys(va).filter((k) => Object.keys(va[k]).some((f) => !vbM[k] || vbM[k][f] !== va[k][f]));
     const semFonte = [];
-    for (const k of Object.keys(vbM)) for (const f of Object.keys(vbM[k])) if (!(va[k] && va[k][f] !== undefined) && !/FTN 2010|Fonte:/i.test(vbM[k][f])) semFonte.push(k + '.' + f);
+    for (const k of Object.keys(vbM)) for (const f of Object.keys(vbM[k])) if (!(va[k] && va[k][f] !== undefined) && !/FTN 2010|Fonte:/i.test(typeof vbM[k][f] === 'string' ? vbM[k][f] : JSON.stringify(vbM[k][f]))) semFonte.push(k + '.' + f);
     igual = !alterados.length && !semFonte.length;
     console.log(`INFO  MEDX: ${Object.keys(vbM).length - Object.keys(va).length} ficha(s) nova(s) no MEDX; campos novos com fonte` + (alterados.length ? `; ALTERADOS: ${alterados.join(', ')}` : '') + (semFonte.length ? `; SEM FONTE: ${semFonte.slice(0, 5).join(', ')}` : ''));
   }

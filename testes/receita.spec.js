@@ -48,3 +48,16 @@ test.describe('Diluição de injetáveis pelo FTN 2010 (etapa 2 das lacunas, 08/
     await expect(page.locator('#detail')).toContainText('FTN 2010, MS/Rename — aspectos farmacêuticos');
   });
 });
+
+test.describe('Interações por par do FTN 2010 na Prescrição (etapa 3 das lacunas, 08/12/2026)', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); });
+  test('Varfarina + amiodarona mostra a interação do Formulário', async ({ page }) => {
+    test.skip(test.info().project.name !== 'computador', 'basta um tamanho de tela');
+    await page.locator('.view-tab[data-mode="rx"]').click();
+    for (const nome of ['Varfarina sódica', 'Amiodarona']) {
+      await page.locator('#search-input').fill(nome.split(' ')[0]);
+      await page.locator(`#sidebar .med-item[data-rxadd="${nome}"]`).first().click();
+    }
+    await expect(page.locator('#detail')).toContainText('Formulário Terapêutico Nacional 2010: Risco aumentado de hemorragia');
+  });
+});
