@@ -117,9 +117,13 @@ for (const cfg of L.VARS) {
   // listados aqui podem diferir da v71; qualquer outra diferença continua sendo falha.
   if (!igual && CORRECOES[cfg.v]) {
     const va = a.vals[cfg.v].valor, chave = CORRECOES[cfg.v].chave, ok_ = CORRECOES[cfg.v].itens;
-    const mud = vb.filter((e, i) => { try { assert.deepStrictEqual(e, va[i]); return false; } catch (x) { return true; } });
-    const fora = mud.filter((e) => !ok_.includes(chave(e)));
-    igual = vb.length === va.length && !fora.length;
+    // Plantão: desde 08/12/2026 protocolos novos com fonte podem ser acrescentados no fim (curadoria/plantao-lote-*.js)
+    const extras = cfg.v === 'PLANTAO' ? vb.slice(va.length) : [];
+    const base = cfg.v === 'PLANTAO' ? vb.slice(0, va.length) : vb;
+    const mud = base.filter((e, i) => { try { assert.deepStrictEqual(e, va[i]); return false; } catch (x) { return true; } });
+    const fora = mud.filter((e) => !ok_.includes(chave(e))).concat(extras.filter((e) => !e.fonte));
+    igual = base.length === va.length && (cfg.v === 'PLANTAO' || vb.length === va.length) && !fora.length;
+    if (extras.length) console.log(`INFO  PLANTAO: ${extras.length} protocolo(s) novo(s) com fonte (${extras.map((e) => e.id).join(', ')})`);
     console.log(`INFO  ${cfg.v}: ${mud.length} item(ns) corrigido(s) com aprovação do autor (${mud.map(chave).join(', ')})` +
       (fora.length ? `; FORA DA LISTA: ${fora.map(chave).join(', ')}` : ''));
   }

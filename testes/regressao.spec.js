@@ -41,6 +41,8 @@ async function coletar(page, url, nV71, mV71, medsNovos, calcsNovas, medsCorrigi
       sb.querySelectorAll('.med-item[data-ref]').forEach((b) => { if (calcsNovas.includes(b.getAttribute('data-ref'))) b.remove(); });
       // escores novos (curadoria/escores-lote-*): idem, no fim da lista de escores
       sb.querySelectorAll('.med-item[data-score]').forEach((b) => { if (calcsNovas.includes(b.getAttribute('data-score'))) b.remove(); });
+      // protocolos novos do Plantão (curadoria/plantao-lote-*): entram no fim
+      sb.querySelectorAll('.med-item[data-pl]').forEach((b) => { if (calcsNovas.includes(b.getAttribute('data-pl'))) b.remove(); });
       sb.querySelectorAll('.med-item[data-idx]').forEach((b) => { if (Number(b.getAttribute('data-idx')) >= nV71) b.remove(); });
       // medicamentos novos dos lotes conferidos com bula (curadoria/meds-lote-*): entram no fim da biblioteca
       sb.querySelectorAll('.med-item[data-id]').forEach((b) => { const m = /^local-0-(\d+)-seed$/.exec(b.getAttribute('data-id') || ''); if (m && Number(m[1]) >= mV71) b.remove(); });
@@ -83,7 +85,8 @@ test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, in
   const medsNovos = require('../dados/seed_meds.json').filter((m) => m.orig).map((m) => m.nome);
   await page.route('**/v71-original.html', (r) => r.fulfill({ path: ORIGINAL, contentType: 'text/html; charset=utf-8' }));
   // calculadoras e escores novos: as 16 primeiras de dados/calcs.json e os 40 primeiros de dados/scores.json são da v71
-  const calcsNovas = require('../dados/calcs.json').slice(16).map((c) => c.id).concat(require('../dados/scores.json').slice(40).map((s) => s.id));
+  const calcsNovas = require('../dados/calcs.json').slice(16).map((c) => c.id).concat(require('../dados/scores.json').slice(40).map((s) => s.id))
+    .concat(require('../dados/plantao.json').slice(12).map((p) => p.id));
   // nomes das fichas originais corrigidas com aprovação do autor, lidos da lista CORRECOES.SEED_MEDS do teste de build
   const tb = require('fs').readFileSync(path.join(__dirname, '..', 'ferramentas', 'testar_build.js'), 'utf8');
   const bloco = (tb.match(/SEED_MEDS: \{ chave: \(m\) => m\.nome, itens: \[([\s\S]*?)\] \}/) || [])[1] || '';

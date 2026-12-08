@@ -9,7 +9,7 @@ Gerado por `node ferramentas/inconsistencias.js` a partir de `dados/*.json`. **N
 | 1. Calculadora pediátrica: texto × números da mesma ficha | 0 |
 | 2. Ficha do medicamento (Pediatria) × calculadora pediátrica | 10 |
 | 3. Associações sem calculadora pediátrica (informativo) | 34 |
-| 4. Plantão × calculadora pediátrica | 5 |
+| 4. Plantão × calculadora pediátrica | 8 |
 | 5. Prescrição das doenças pediátricas × calculadora pediátrica | 8 |
 | 6. Prescrições sem linha "Base:" | 0 |
 | 7. Detalhes (MEDX) sem ficha de mesmo nome | 0 |
@@ -90,6 +90,9 @@ Dose por kg do protocolo fora da faixa da calculadora, ou máximo por dose difer
 | Sepse e choque séptico | Hidrocortisona (choque refratário a catecolaminas) (EV) | 2 mg/kg/dose · máx. 100 mg | EV/IM 5-10 mg/kg/dose · máx. 250 mg | dose fora da faixa |
 | Intubação em sequência rápida | Rocurônio (EV) | 1 mg/kg/dose · máx. 100 mg | EV (intubação) 0,45-0,6 mg/kg/dose | dose fora da faixa |
 | Intubação em sequência rápida | Succinilcolina (EV) | 1,5 mg/kg/dose · máx. 150 mg | EV (lactente e criança pequena) 2 mg/kg/dose; EV (criança maior e adolescente) 1 mg/kg/dose | dose fora da faixa |
+| Vômitos incoercíveis na criança | Ondansetrona (EV lento (2-5 min)) | máx. 4 mg | EV/IM máx. 16 mg | máximo diferente |
+| Analgesia na criança (dor aguda) | Ibuprofeno (VO) | máx. 200 mg | VO máx. 400 mg | máximo diferente |
+| Sedação na criança e antídotos | Midazolam (EV/IO/IM) | 0,2 mg/kg/dose · máx. 10 mg | IV (sedação, 6 meses a 5 anos) 0,05-0,1 mg/kg/dose · máx. 6 mg; IV (sedação, 6 a 12 anos) 0,025-0,05 mg/kg/dose · máx. 10 mg; IM (sedação, 1 a 15 anos) 0,05-0,15 mg/kg/dose · máx. 10 mg | dose fora da faixa |
 
 ## 5. Prescrição das doenças pediátricas × calculadora pediátrica
 

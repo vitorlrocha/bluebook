@@ -51,3 +51,14 @@ test.describe('Modo plantão', () => {
     await expect(page.locator('#pl-kg')).toHaveValue('20');
   });
 });
+
+test.describe('Plantão — protocolos novos do SAMU (etapa 6, 08/12/2026)', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); await aba(page, 'plantao'); });
+  test('Analgesia na criança de 20 kg: dipirona 300 mg e fentanil 20 mcg', async ({ page }) => {
+    await page.locator('#sidebar .med-item', { hasText: 'Analgesia na criança' }).first().click();
+    await expect(page.locator('#detail h2')).toHaveText('Analgesia na criança (dor aguda)');
+    await page.locator('#pl-kg').fill('20');
+    await expect(linha(page, 'Dipirona').locator('.pl-dose')).toContainText('300 mg');   // 15 mg/kg
+    await expect(linha(page, 'Fentanil').locator('.pl-dose')).toContainText('20 mcg');   // 1 mcg/kg
+  });
+});

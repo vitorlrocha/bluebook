@@ -6,14 +6,25 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 
 | Prioridade | Itens |
 |---|---:|
-| Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
+| Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 3 |
 | Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
 | Prioridade 3 — completar informação (sem risco de dose) | 22 |
-| **Total** | **81** |
+| **Total** | **84** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
 ## Prioridade 1 — pode mostrar dose errada (revisar primeiro)
+
+### Plantão × calculadora pediátrica (3)
+
+Conferir em: diretriz citada no protocolo (campo "fonte" do protocolo) e bula Anvisa do fármaco.
+Arquivo: `dados/plantao.json e dados/ped_db.json`
+
+| Feito | Onde | O que conferir |
+|:---:|---|---|
+| ☐ | Vômitos incoercíveis na criança — Ondansetrona (EV lento (2-5 min)) | Plantão: máx. 4 mg · Calculadora: EV/IM máx. 16 mg (máximo diferente) |
+| ☐ | Analgesia na criança (dor aguda) — Ibuprofeno (VO) | Plantão: máx. 200 mg · Calculadora: VO máx. 400 mg (máximo diferente) |
+| ☐ | Sedação na criança e antídotos — Midazolam (EV/IO/IM) | Plantão: 0,2 mg/kg/dose · máx. 10 mg · Calculadora: IV (sedação, 6 meses a 5 anos) 0,05-0,1 mg/kg/dose · máx. 6 mg; IV (sedação, 6 a 12 anos) 0,025-0,05 mg/kg/dose · máx. 10 mg; IM (sedação, 1 a 15 anos) 0,05-0,15 mg/kg/dose · máx. 10 mg (dose fora da faixa) |
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
 
