@@ -7,15 +7,24 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 | Prioridade | Itens |
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
-| Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
+| Prioridade 2 — faixas divergentes e doses a confirmar | 60 |
 | Prioridade 3 — completar informação (sem risco de dose) | 22 |
-| **Total** | **81** |
+| **Total** | **82** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
 ## Prioridade 1 — pode mostrar dose errada (revisar primeiro)
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
+
+### Prescrição de doença pediátrica × calculadora (1)
+
+Conferir em: diretriz citada na linha "Base:" da própria doença; SBP/Ministério da Saúde (PCDT) para a dose pediátrica.
+Arquivo: `dados/diseases.json (campo prescricao) e dados/ped_db.json`
+
+| Feito | Onde | O que conferir |
+|:---:|---|---|
+| ☐ | Homocistinúria — Piridoxina (Vitamina B6) | Prescrição: "Piridoxina 100-500 mg/dia e betaína 100 mg/kg/dia." · Calculadora: VO (profilaxia de neurite periférica por fármacos) 1-2 mg/kg/dia |
 
 ### PENDENTE DE VERIFICAÇÃO em dose/conduta (59)
 
