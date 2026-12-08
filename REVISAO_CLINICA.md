@@ -7,24 +7,15 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 | Prioridade | Itens |
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
-| Prioridade 2 — faixas divergentes e doses a confirmar | 60 |
+| Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
 | Prioridade 3 — completar informação (sem risco de dose) | 22 |
-| **Total** | **82** |
+| **Total** | **81** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
 ## Prioridade 1 — pode mostrar dose errada (revisar primeiro)
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
-
-### Prescrição de doença pediátrica × calculadora (1)
-
-Conferir em: diretriz citada na linha "Base:" da própria doença; SBP/Ministério da Saúde (PCDT) para a dose pediátrica.
-Arquivo: `dados/diseases.json (campo prescricao) e dados/ped_db.json`
-
-| Feito | Onde | O que conferir |
-|:---:|---|---|
-| ☐ | Homocistinúria — Piridoxina (Vitamina B6) | Prescrição: "Piridoxina 100-500 mg/dia e betaína 100 mg/kg/dia." · Calculadora: VO (profilaxia de neurite periférica por fármacos) 1-2 mg/kg/dia |
 
 ### PENDENTE DE VERIFICAÇÃO em dose/conduta (59)
 
@@ -133,7 +124,7 @@ Arquivo: `dados/ped_db.json e dados/seed_meds.json`
 | ☐ | Dimenidrato | Existe na calculadora, mas não há ficha com esse nome |
 | ☐ | Pirvínio | Existe na calculadora, mas não há ficha com esse nome |
 
-## Conferidas pelo autor — diferença esperada (22)
+## Conferidas pelo autor — diferença esperada (23)
 
 Não contam nas prioridades. Lista em `ferramentas/revisao_conferidas.json`; se o dado mudar, o item volta para a prioridade de origem.
 
@@ -158,6 +149,7 @@ Não contam nas prioridades. Lista em `ferramentas/revisao_conferidas.json`; se 
 | ☑ | Infecção do trato urinário na infância — Nitrofurantoína | Prescrição: "nitrofurantoína 1-2 mg/kg/dia" · Calculadora: VO 5-7 mg/kg/dia | Dose de profilaxia (1-2 mg/kg/dia), não de tratamento. | 26/11/2026 |
 | ☑ | Febre sem sinais de localização (lactente) — Cefotaxima | Prescrição: "cefotaxima 200-300 mg/kg/dia 6/6 h" · Calculadora: EV/IM (1 mês a 12 anos, < 50 kg) 50-180 mg/kg/dia | Dose de meningite, acima da faixa geral do rótulo FDA usada na calculadora; sem fonte brasileira com dose de meningite (o FTN 2010 só traz 50 mg/kg/dose por idade e peso no RN). Decisão do autor. | 27/11/2026 |
 | ☑ | Refluxo vesicoureteral — Cefalexina | Prescrição: "Cefalexina 10 mg/kg/dia à noite" · Calculadora: VO 25-100 mg/kg/dia | Dose de profilaxia (10 mg/kg/dia à noite), não de tratamento. | 26/11/2026 |
+| ☑ | Homocistinúria — Piridoxina (Vitamina B6) | Prescrição: "Piridoxina 100-500 mg/dia e betaína 100 mg/kg/dia." · Calculadora: VO (profilaxia de neurite periférica por fármacos) 1-2 mg/kg/dia | Indicações diferentes: dose de homocistinúria na prescrição; profilaxia de neurite por fármacos (FTN 2010) na calculadora. | 08/12/2026 |
 | ☑ | Hidronefrose antenatal — Amoxicilina | Prescrição: "Amoxicilina 10 mg/kg/dia profilática em casos selecionados." · Calculadora: VO 25-90 mg/kg/dia | Dose de profilaxia (10 mg/kg/dia), não de tratamento. | 26/11/2026 |
 | ☑ | Infecção relacionada à assistência em unidade neonatal e prevenção de infecção hospitalar — Ampicilina | Prescrição: "ampicilina 200 mg/kg/dia com gentamicina 5 mg/kg/dia" · Calculadora: EV 50-200 mg/kg/dia; EV (meningite) 300-400 mg/kg/dia | Dose neonatal do guia Atenção à Saúde do RN (MS 2014, v. 2 cap. 14.2.1); a calculadora é da criança. | 27/11/2026 |
 | ☑ | Infecção relacionada à assistência em unidade neonatal e prevenção de infecção hospitalar — Amicacina | Prescrição: "amicacina 20 mg/kg/dia quando a unidade tiver resistência à gentamicina" · Calculadora: EV/IM 15 mg/kg/dia | Dose neonatal do guia Atenção à Saúde do RN (MS 2014, v. 2 cap. 14.2.1); a calculadora é da criança. | 27/11/2026 |
