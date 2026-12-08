@@ -62,3 +62,13 @@ test.describe('Plantão — protocolos novos do SAMU (etapa 6, 08/12/2026)', () 
     await expect(linha(page, 'Fentanil').locator('.pl-dose')).toContainText('20 mcg');   // 1 mcg/kg
   });
 });
+
+test.describe('Procedimentos em Fluxogramas (etapa 7, 08/12/2026)', () => {
+  test('Punção intraóssea mostra o passo a passo e a fonte', async ({ page }) => {
+    await abrir(page);
+    await aba(page, 'flux');
+    await page.locator('#sidebar .med-item[data-ref="p-io"]').click();
+    await expect(page.locator('#detail')).toContainText('Punção intraóssea');
+    await expect(page.locator('#detail')).toContainText('AP22');
+  });
+});

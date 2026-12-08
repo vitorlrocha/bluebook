@@ -103,6 +103,14 @@ for (const cfg of L.VARS) {
     console.log(`INFO  ${cfg.v}: ${novas.length} item(ns) novo(s) (${novas.map((c) => c.id).join(', ') || '—'})` +
       (semRef.length ? `; SEM fórmula/referência: ${semRef.map((c) => c.id).join(', ')}` : '') + (base ? '' : '; calculadoras originais mudaram'));
   }
+  // FLUX: desde 08/12/2026 procedimentos e fluxogramas novos com fonte podem entrar no fim (curadoria/procedimentos-lote-*.js).
+  if (!igual && cfg.v === 'FLUX') {
+    const va = a.vals[cfg.v].valor, todos = b.vals[cfg.v].valor, novos = todos.slice(va.length);
+    let base = true; try { assert.deepStrictEqual(todos.slice(0, va.length), va); } catch (x) { base = false; }
+    const semFonte = novos.filter((e) => !e.fonte);
+    igual = base && !semFonte.length;
+    console.log(`INFO  FLUX: ${novos.length} item(ns) novo(s) (${novos.map((e) => e.id).join(', ')})` + (base ? '' : '; fluxogramas originais mudaram') + (semFonte.length ? '; SEM FONTE' : ''));
+  }
   // MEDX (mecanismo, ajuste renal/hepático, efeitos adversos): desde 08/12/2026 os campos VAZIOS podem ser preenchidos com
   // fonte citada (curadoria/medx-*.js); todo campo que existia na v71 continua idêntico.
   if (!igual && cfg.v === 'MEDX') {

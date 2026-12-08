@@ -86,7 +86,8 @@ test('buscas produzem a mesma lista que a v71', async ({ page, browserName }, in
   await page.route('**/v71-original.html', (r) => r.fulfill({ path: ORIGINAL, contentType: 'text/html; charset=utf-8' }));
   // calculadoras e escores novos: as 16 primeiras de dados/calcs.json e os 40 primeiros de dados/scores.json são da v71
   const calcsNovas = require('../dados/calcs.json').slice(16).map((c) => c.id).concat(require('../dados/scores.json').slice(40).map((s) => s.id))
-    .concat(require('../dados/plantao.json').slice(12).map((p) => p.id));
+    .concat(require('../dados/plantao.json').slice(12).map((p) => p.id))
+    .concat(require('../dados/flux.json').slice(17).map((p) => p.id));
   // nomes das fichas originais corrigidas com aprovação do autor, lidos da lista CORRECOES.SEED_MEDS do teste de build
   const tb = require('fs').readFileSync(path.join(__dirname, '..', 'ferramentas', 'testar_build.js'), 'utf8');
   const bloco = (tb.match(/SEED_MEDS: \{ chave: \(m\) => m\.nome, itens: \[([\s\S]*?)\] \}/) || [])[1] || '';
