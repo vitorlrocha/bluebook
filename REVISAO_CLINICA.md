@@ -7,9 +7,9 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 | Prioridade | Itens |
 |---|---:|
 | Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
-| Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
+| Prioridade 2 — faixas divergentes e doses a confirmar | 57 |
 | Prioridade 3 — completar informação (sem risco de dose) | 22 |
-| **Total** | **81** |
+| **Total** | **79** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
@@ -17,7 +17,7 @@ Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por d
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
 
-### PENDENTE DE VERIFICAÇÃO em dose/conduta (59)
+### PENDENTE DE VERIFICAÇÃO em dose/conduta (57)
 
 Conferir em: bula Anvisa (Bulário Eletrônico) e lista CMED vigente; PCDT/Conitec se for medicamento de alto custo.
 Arquivo: `dados/seed_meds.json`
@@ -26,8 +26,6 @@ Arquivo: `dados/seed_meds.json`
 |:---:|---|---|
 | ☐ | Etossuximida — Pediatria | …11/2026): a dose ótima para a maioria das crianças é 20 mg/kg/dia, com início e aumento graduais conforme a bula. Número de tomadas e teto: PENDENTE DE VERIFICAÇÃO. |
 | ☐ | Felbamato — Pediatria | …kg/dia em 3 ou 4 tomadas, reduzindo os outros anticonvulsivantes em 20%, e aumento de 15 mg/kg/dia por semana até 45 mg/kg/dia. Teto em mg: PENDENTE DE VERIFICAÇÃO. |
-| ☐ | Inotersena — Posologia | 284 mg SC 1x/semana (após dose de ataque conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
-| ☐ | Danicopana — Posologia | Dose fixa VO 3x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | ☐ | Benzoilmetronidazol — Posologia | …uivalente ao metronidazol: crianças 30-40 mg/kg/dia (como benzoilmetronidazol) VO divididos em 2-3 tomas por 5-7 dias; ver bula do produto. PENDENTE DE VERIFICAÇÃO do equivalente por mL. |
 | ☐ | Deslanosídeo (lanatosídeo C) — Posologia | Digitalização rápida: 0,8-1,2 mg EV em doses fracionadas; manutenção 0,2-0,4 mg/dia. PENDENTE DE VERIFICAÇÃO — individualizar por função renal e uso prévio de digital. |
 | ☐ | Síndrome de Wilkie (compressão duodenal pela artéria mesentérica superior) — Prescrição | …dial em decúbito lateral esquerdo. 2) Nutrição enteral por sonda pós-pilórica. Base: revisões em cirurgia digestiva; CBC; consenso clínico (PENDENTE DE VERIFICAÇÃO de diretriz formal). |

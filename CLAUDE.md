@@ -58,7 +58,7 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Não usar agentes (subagentes) sem pedido do autor.
 
 ## Estado atual (18/11/2026)
-- No ar: versão 0.111.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
+- No ar: versão 0.112.0 — offline, instalável, atualização automática com aviso, login local, Google e backup no Drive,
   busca única em todo o app, acervo ampliado, doses pediátricas conferidas com bulas, política de privacidade.
 - Pendente do autor: revisão clínica (`REVISAO_CLINICA.md`, propostas em `docs/PROPOSTAS_P1.md`), teste num iPhone real.
 - Acervo ampliado (13/11/2026): +149 doenças dos lotes 01–17 revisados (campo `orig`), integradas por `ferramentas/integrar_lote.js`.
@@ -102,4 +102,5 @@ O git fica em `%LOCALAPPDATA%\GitHubDesktop\app-*\resources\app\git\cmd\git.exe`
 - Lacunas, etapa 5 (08/12/2026, curadoria/escores-lote-02.js): 15 escores novos com referência original (ASA, ECOG, Karnofsky, CFS, Ramsay, Aldrete, 4AT, Mini-Cog, Charlson, NRS-2002, síncope de São Francisco, Boey, Mannheim, Fisher, perfil biofísico fetal); SCORES = 75.
 - Lacunas, etapa 6 (08/12/2026, curadoria/plantao-lote-01.js): Plantão 12 → 16 protocolos pediátricos com doses do SAMU SAV 2016 — crupe (APed19), vômitos (APed28), analgesia (APed30), sedação e antídotos (APed31). testar_build aceita protocolos novos no fim do PLANTAO só com fonte.
 - Lacunas, etapa 7 (08/12/2026, curadoria/procedimentos-lote-01.js): 4 procedimentos passo a passo na seção Fluxogramas (grupo Procedimentos), do SAMU SAV 2016: cricotireoidostomia (AP5), descompressão torácica (AP11), torniquete (AP19), punção intraóssea (AP22). testar_build aceita itens novos no FLUX só com fonte. Imagens (ECG, pele) ficaram para depois (custo e direitos de uso).
+- Lacunas, etapa 8 (08/12/2026, curadoria/v71-fichas-0812.js): danicopana e inotersena conferidas no rótulo FDA (a inotersena não tem dose de ataque). Pendências: 81 → 79. O resto pede fonte específica (gestação, RN, durações, oncologia, 8 doenças raras com NCBI bloqueado, 4 fichas que dependem da bula Anvisa, 16 itens da calculadora) — rende pouco por crédito; parado por decisão de economia.
 - Contagens: 3.375 doenças (3.226 originais + 149 novas) · 1.856 medicamentos (1.851 originais + 5 novos) · CID-10 com 2.045 categorias e 12.451 subcategorias.

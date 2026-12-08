@@ -67,7 +67,7 @@ const CORRECOES = {
     'Molnupiravir', 'Miltefosina', 'Cenobamato', 'Levodopa + Carbidopa + Entacapona', 'Teriflunomida', 'Proximetacaína (colírio)',
     'Metilnaltrexona', 'Disopiramida', 'Bupropiona + Naltrexona', 'Dextrometorfano + Bupropiona', 'Amissulprida',
     'Cloridrato de oxibuprocaína', 'Vilazodona', 'Dexmedetomidina', 'Parecoxibe', 'Sevoflurano', 'Isoflurano', 'Desflurano',
-    'Mavacanteno', 'Deutetrabenazina'] },
+    'Mavacanteno', 'Deutetrabenazina', 'Danicopana', 'Inotersena'] },
   PLANTAO: { chave: (p) => p.id, itens: ['sepse'] },  // hidrocortisona: PENDENTE em 17/11/2026; SAMU APed17 citado em 28/11/2026
   // 28/11/2026 (curadoria/v71-originais-2811.js, decisão do autor): Base conferida e reescrita em doenças raras originais.
   DISEASES: { chave: (d) => d.nome, itens: ['Síndrome de Cogan', 'Síndrome de Liddle', 'Síndrome de Crigler-Najjar', 'Síndrome de Cronkhite-Canada',

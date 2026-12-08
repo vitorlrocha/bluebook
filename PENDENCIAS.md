@@ -4,11 +4,11 @@ Gerado por `node ferramentas/pendencias.js` a partir de `dados/*.json`. **Não e
 
 Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo = duas linhas). Regra do projeto: **nada é preenchido sem fonte citada** (preferir SBP, Ministério da Saúde/PCDT, bula Anvisa; citar fonte e ano).
 
-**Total: 61 registro(s), 79 trecho(s).**
+**Total: 59 registro(s), 77 trecho(s).**
 
 | Seção | Registros | Trechos |
 |---|---:|---:|
-| Medicamentos | 8 | 10 |
+| Medicamentos | 6 | 8 |
 | Doenças | 40 | 53 |
 | Calculadora pediátrica | 13 | 16 |
 
@@ -18,11 +18,9 @@ Cada linha é uma marca "PENDENTE DE VERIFICAÇÃO" (duas marcas no mesmo campo 
 |---|---|---|
 | Benzoilmetronidazol | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | Benzoilmetronidazol | Posologia | …uivalente ao metronidazol: crianças 30-40 mg/kg/dia (como benzoilmetronidazol) VO divididos em 2-3 tomas por 5-7 dias; ver bula do produto. PENDENTE DE VERIFICAÇÃO do equivalente por mL. |
-| Danicopana | Posologia | Dose fixa VO 3x/dia (conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | Deslanosídeo (lanatosídeo C) | Posologia | Digitalização rápida: 0,8-1,2 mg EV em doses fracionadas; manutenção 0,2-0,4 mg/dia. PENDENTE DE VERIFICAÇÃO — individualizar por função renal e uso prévio de digital. |
 | Etossuximida | Pediatria | …11/2026): a dose ótima para a maioria das crianças é 20 mg/kg/dia, com início e aumento graduais conforme a bula. Número de tomadas e teto: PENDENTE DE VERIFICAÇÃO. |
 | Felbamato | Pediatria | …kg/dia em 3 ou 4 tomadas, reduzindo os outros anticonvulsivantes em 20%, e aumento de 15 mg/kg/dia por semana até 45 mg/kg/dia. Teto em mg: PENDENTE DE VERIFICAÇÃO. |
-| Inotersena | Posologia | 284 mg SC 1x/semana (após dose de ataque conforme bula). PENDENTE DE VERIFICAÇÃO do esquema vigente. |
 | Metildigoxina | Nomes comerciais | PENDENTE DE VERIFICAÇÃO (sem registro na lista CMED 10/2026) |
 | Metildigoxina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
 | Somatostatina | Apresentações | PENDENTE DE VERIFICAÇÃO (consulte a bula) |
