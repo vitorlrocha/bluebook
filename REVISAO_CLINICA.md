@@ -6,25 +6,14 @@ Gerado por `node ferramentas/revisao.js` a partir de `PENDENCIAS.md` e `INCONSIS
 
 | Prioridade | Itens |
 |---|---:|
-| Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 3 |
+| Prioridade 1 — pode mostrar dose errada (revisar primeiro) | 0 |
 | Prioridade 2 — faixas divergentes e doses a confirmar | 59 |
 | Prioridade 3 — completar informação (sem risco de dose) | 22 |
-| **Total** | **84** |
+| **Total** | **81** |
 
 Informativo: 34 fichas de associação ficaram sem calculadora pediátrica por decisão de projeto (ver INCONSISTENCIAS.md §3).
 
 ## Prioridade 1 — pode mostrar dose errada (revisar primeiro)
-
-### Plantão × calculadora pediátrica (3)
-
-Conferir em: diretriz citada no protocolo (campo "fonte" do protocolo) e bula Anvisa do fármaco.
-Arquivo: `dados/plantao.json e dados/ped_db.json`
-
-| Feito | Onde | O que conferir |
-|:---:|---|---|
-| ☐ | Vômitos incoercíveis na criança — Ondansetrona (EV lento (2-5 min)) | Plantão: máx. 4 mg · Calculadora: EV/IM máx. 16 mg (máximo diferente) |
-| ☐ | Analgesia na criança (dor aguda) — Ibuprofeno (VO) | Plantão: máx. 200 mg · Calculadora: VO máx. 400 mg (máximo diferente) |
-| ☐ | Sedação na criança e antídotos — Midazolam (EV/IO/IM) | Plantão: 0,2 mg/kg/dose · máx. 10 mg · Calculadora: IV (sedação, 6 meses a 5 anos) 0,05-0,1 mg/kg/dose · máx. 6 mg; IV (sedação, 6 a 12 anos) 0,025-0,05 mg/kg/dose · máx. 10 mg; IM (sedação, 1 a 15 anos) 0,05-0,15 mg/kg/dose · máx. 10 mg (dose fora da faixa) |
 
 ## Prioridade 2 — faixas divergentes e doses a confirmar
 
@@ -135,7 +124,7 @@ Arquivo: `dados/ped_db.json e dados/seed_meds.json`
 | ☐ | Dimenidrato | Existe na calculadora, mas não há ficha com esse nome |
 | ☐ | Pirvínio | Existe na calculadora, mas não há ficha com esse nome |
 
-## Conferidas pelo autor — diferença esperada (23)
+## Conferidas pelo autor — diferença esperada (26)
 
 Não contam nas prioridades. Lista em `ferramentas/revisao_conferidas.json`; se o dado mudar, o item volta para a prioridade de origem.
 
@@ -148,6 +137,9 @@ Não contam nas prioridades. Lista em `ferramentas/revisao_conferidas.json`; se 
 | ☑ | Sepse e choque séptico — Hidrocortisona (choque refratário a catecolaminas) (EV) | Plantão: 2 mg/kg/dose · máx. 100 mg · Calculadora: EV/IM 5-10 mg/kg/dose · máx. 250 mg (dose fora da faixa) | Indicações diferentes: choque/insuficiência adrenal no Plantão (a calculadora traz 2-3 mg/kg, máx. 100 mg, no texto da crise adrenal); a faixa numérica da calculadora é da anafilaxia (SAMU APed26, desde 27/11/2026). | 26/11/2026 |
 | ☑ | Intubação em sequência rápida — Rocurônio (EV) | Plantão: 1 mg/kg/dose · máx. 100 mg · Calculadora: EV (intubação) 0,45-0,6 mg/kg/dose (dose fora da faixa) | O Plantão segue o PALS para sequência rápida (0,6-1,2 mg/kg); o rótulo FDA traz só a intubação eletiva e não recomenda sequência rápida em pediatria. | 26/11/2026 |
 | ☑ | Intubação em sequência rápida — Succinilcolina (EV) | Plantão: 1,5 mg/kg/dose · máx. 150 mg · Calculadora: EV (lactente e criança pequena) 2 mg/kg/dose; EV (criança maior e adolescente) 1 mg/kg/dose (dose fora da faixa) | Diretrizes diferentes: o Plantão (PALS) usa 1,5 mg/kg e cita 2 mg/kg no lactente; a calculadora segue o rótulo FDA por idade. | 26/11/2026 |
+| ☑ | Vômitos incoercíveis na criança — Ondansetrona (EV lento (2-5 min)) | Plantão: máx. 4 mg · Calculadora: EV/IM máx. 16 mg (máximo diferente) | Fontes diferentes: o Plantão segue o SAMU APed28 (antiemético, máx. 4 mg); a calculadora segue o rótulo FDA (inclui quimioterapia, máx. 16 mg). | 08/12/2026 |
+| ☑ | Analgesia na criança (dor aguda) — Ibuprofeno (VO) | Plantão: máx. 200 mg · Calculadora: VO máx. 400 mg (máximo diferente) | Fontes diferentes: o Plantão segue o SAMU APed30 (máx. 200 mg/dose, mais conservador); a calculadora segue o rótulo FDA (máx. 400 mg/dose). | 08/12/2026 |
+| ☑ | Sedação na criança e antídotos — Midazolam (EV/IO/IM) | Plantão: 0,2 mg/kg/dose · máx. 10 mg · Calculadora: IV (sedação, 6 meses a 5 anos) 0,05-0,1 mg/kg/dose · máx. 6 mg; IV (sedação, 6 a 12 anos) 0,025-0,05 mg/kg/dose · máx. 10 mg; IM (sedação, 1 a 15 anos) 0,05-0,15 mg/kg/dose · máx. 10 mg (dose fora da faixa) | Indicações diferentes: o Plantão segue o SAMU APed31 (agitação e sedação pré-hospitalar, 0,2-0,3 mg/kg); a calculadora traz a sedação para procedimento do rótulo FDA por idade. | 08/12/2026 |
 | ☑ | Dipirona sódica (Metamizol) | faixa da ficha sai da faixa da calculadora — Ficha: 10-25 mg/kg/dose · Calculadora: VO 10-12 mg/kg/dose; IM/EV 15-25 mg/kg/dose | Vias diferentes: a ficha junta VO e EV (10-25); a calculadora separa VO 10-12 e IM/EV 15-25. | 26/11/2026 |
 | ☑ | Naproxeno | faixa da ficha sai da faixa da calculadora — Ficha: 10-15 mg/kg/dia · Calculadora: VO (artrite idiopática juvenil, > 2 anos) 10 mg/kg/dia | A calculadora (10 mg/kg/dia, teto 15 mg/kg/dia) está dentro da faixa da ficha. | 26/11/2026 |
 | ☑ | Metimazol (Tiamazol) | faixa da ficha sai da faixa da calculadora — Ficha: 0,2-0,5 mg/kg/dia · Calculadora: VO (hipertireoidismo, criança — início) 0,4 mg/kg/dia | A dose inicial da calculadora (0,4 mg/kg/dia) está dentro da faixa da ficha. | 26/11/2026 |
