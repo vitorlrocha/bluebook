@@ -103,6 +103,16 @@ for (const cfg of L.VARS) {
     console.log(`INFO  ${cfg.v}: ${novas.length} item(ns) novo(s) (${novas.map((c) => c.id).join(', ') || '—'})` +
       (semRef.length ? `; SEM fórmula/referência: ${semRef.map((c) => c.id).join(', ')}` : '') + (base ? '' : '; calculadoras originais mudaram'));
   }
+  // MEDX (mecanismo, ajuste renal/hepático, efeitos adversos): desde 08/12/2026 os campos VAZIOS podem ser preenchidos com
+  // fonte citada (curadoria/medx-*.js); todo campo que existia na v71 continua idêntico.
+  if (!igual && cfg.v === 'MEDX') {
+    const va = a.vals[cfg.v].valor, vbM = b.vals[cfg.v].valor;
+    const alterados = Object.keys(va).filter((k) => Object.keys(va[k]).some((f) => !vbM[k] || vbM[k][f] !== va[k][f]));
+    const semFonte = [];
+    for (const k of Object.keys(vbM)) for (const f of Object.keys(vbM[k])) if (!(va[k] && va[k][f] !== undefined) && !/FTN 2010|Fonte:/i.test(vbM[k][f])) semFonte.push(k + '.' + f);
+    igual = !alterados.length && !semFonte.length;
+    console.log(`INFO  MEDX: ${Object.keys(vbM).length - Object.keys(va).length} ficha(s) nova(s) no MEDX; campos novos com fonte` + (alterados.length ? `; ALTERADOS: ${alterados.join(', ')}` : '') + (semFonte.length ? `; SEM FONTE: ${semFonte.slice(0, 5).join(', ')}` : ''));
+  }
   // Correções clínicas aprovadas pelo autor (revisão de prioridade 1, docs/PROPOSTAS_P1.md, 17/11/2026): só os itens
   // listados aqui podem diferir da v71; qualquer outra diferença continua sendo falha.
   if (!igual && CORRECOES[cfg.v]) {

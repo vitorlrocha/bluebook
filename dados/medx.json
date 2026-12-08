@@ -498,5 +498,347 @@
     "renal": "ClCr <50: reduzir a dose; evitar em IR grave (encefalopatia).",
     "hep": "Sem ajuste definido.",
     "ea": "Sonolência, fraqueza, tontura; abstinência (convulsões, alucinações) se suspensão abrupta."
+  },
+  "Hidrocortisona (injetável)": {
+    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Hidrocortisona (creme)": {
+    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Hidrocortisona (oral)": {
+    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Medroxiprogesterona": {
+    "hep": "Evitar uso em hepatopatias. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Pode ocorrer retenção de fluidos orgânicos. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Acetato de medroxiprogesterona (injetável)": {
+    "hep": "Evitar uso em hepatopatias. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Pode ocorrer retenção de fluidos orgânicos. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Acetazolamida": {
+    "hep": "Recomenda-se não usar na insuficiência hepática grave. Diuréticos podem induzir pré-coma ou coma. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajuste de dose DCE igual ou superior a 50 ml/minuto: 6 horas DCE entre 50 e 10 ml/minuto: 12 horas. DCE inferior a 10 ml/minuto: não administrar. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Albendazol": {
+    "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Alteplase (rt-PA)": {
+    "hep": "Contraindicada na doença hepática grave: risco aumentado de sangramento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Anfotericina B (lipossomal)": {
+    "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Antimoniato de meglumina": {
+    "hep": "Contraindicado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Artesunato (EV)": {
+    "hep": "Potencialmente hepatotóxico. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Azatioprina": {
+    "hep": "Reduzir dose. Monitorar com maior frequência as contagens de sangue total. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Pancurônio": {
+    "hep": "Possível atraso do início do efeito, necessidade de doses mais altas e tempo de recuperação prolongado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Insuficiência renal grave ou baixa perfusão renal: duração de bloqueio prolongada porque pancurônio é excretado principalmente na urina; reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Budesonida (inalatório/nasal)": {
+    "hep": "Reduzir dose em pacientes com doença hepática moderada a grave. Monitorar para sinais e sintomas de hipercorticismo. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Budesonida (nebulização)": {
+    "hep": "Reduzir dose em pacientes com doença hepática moderada a grave. Monitorar para sinais e sintomas de hipercorticismo. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Budesonida (oral)": {
+    "hep": "Reduzir dose em pacientes com doença hepática moderada a grave. Monitorar para sinais e sintomas de hipercorticismo. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Cabergolina": {
+    "hep": "Reduzir dose em hepatopatia grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Cabergolina (hiperprolactinemia)": {
+    "hep": "Reduzir dose em hepatopatia grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Calcitriol": {
+    "hep": "Evitar em hepatopatia grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Em insuficiência renal crônica, aumentar intervalo entre doses. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Cefalotina sódica": {
+    "hep": "Pode aumentar as transaminases. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Redução da dose em nefropatas. Todos os pacientes devem receber dose inicial de 1,0 a 2,0 g. Doses de manutenção DCE de 50 ml/minuto ou superior: até 2,0 g a cada 6 horas DCE de 25 a 49 ml/minuto: até 1,5 mg a cada 6 horas DCE de 10 a 24 ml/minuto: até 1,0 g a cada 6 horas DCE inferior a 10 ml/minuto: até 0,5 g a cada 6 horas Sem função renal: até 0,5 g a cada 8 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Cefotaxima": {
+    "hep": "Ajustar a dose apenas se houver nefropatia associada. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajuste da dose DCE inferior a 20 ml/minuto: metade da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Ciclosporina": {
+    "hep": "Biodisponibilidade pode ser menor que 10%, pela redução na absorção, em pacientes com transplante hepático ou com doenças hepáticas. Ajustar dose. Em pacientes com fibrose cística e transplante cardíaco ou pulmonar, podem requerer doses duas vezes maior para manter os níveis terapêuticos. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Ciclosporina (colírio)": {
+    "hep": "Biodisponibilidade pode ser menor que 10%, pela redução na absorção, em pacientes com transplante hepático ou com doenças hepáticas. Ajustar dose. Em pacientes com fibrose cística e transplante cardíaco ou pulmonar, podem requerer doses duas vezes maior para manter os níveis terapêuticos. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Mefloquina": {
+    "hep": "Evitar o uso em pacientes com hepatopatia grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Nortriptilina": {
+    "hep": "Contraindicado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Prometazina": {
+    "hep": "Evitar em crianças com doença hepática grave e nos casos de comprometimento de função hepática. Pode precipitar coma. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Propafenona": {
+    "hep": "Pode ser necessário administrar 20 a 30% da dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Ranitidina": {
+    "hep": "Aumento do risco de confusão mental. Pode ser necessário reduzir dose ou aumentar intervalo entre as doses. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "DCE inferior a 50 ml/minuto: 150 mg a cada 24 horas por via oral ou 50 mg a cada 18 ou 24 horas por via intravenosa. Aumento do risco de reações adversas, especialmente sobre o SNC. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Verapamil": {
+    "hep": "Reduzir dose oral do fármaco para 20% a 50% das usuais e monitorar ECG. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajuste de dose DCE inferior a 10 ml/minuto: 50 a 75% da dose normal. Não dialisável: dose suplementar não é necessário. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Dacarbazina": {
+    "hep": "Pode ser necessário monitorar o paciente com insuficiência hepática e reduzir dose. Evitar usar nos portadores de hepatopatias graves. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajustar dose ou, em nefropatias graves, evitar, uma vez que até 40% da dose pode ser excretada inalterada na urina em 6 horas. DCE de 46 a 60 ml/minuto: 80% da dose. DCE de 31 a 45 ml/minuto: 75% da dose. DCE inferior a 30 ml/minuto: 70% da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Dactinomicina": {
+    "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Monitorar função renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Dalteparina": {
+    "hep": "Ajustar dose na doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Insuficiência renal grave: risco de sangramento. Ajustar dose e acompanhamento do antifator Xa. Avaliar uso de heparina não fracionada. Eliminação pode ser atrasada em pacientes com insuficiência renal crônica em hemodiálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Quinina": {
+    "hep": "Pode causar sinais de hepatotoxicidade. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Reduzir as doses de manutenção por via parenteral. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Cloroquina": {
+    "hep": "De 30 a 50% da dose administrada são biotransformados no fígado, sendo necessário ajuste de dose. Pode ser útil monitorar concentração plasmática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Nefropatia grave: 50% da dose normal. Se for necessário tratamento prolongado, reduzir dose para 50 a 100 mg/dia (cloroquina base). (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Docetaxel": {
+    "hep": "Disfunção hepática aumenta a incidência de mortalidade relacionada ao tratamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Efavirenz": {
+    "hep": "Contraindicado na insuficiência hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Estradiol + Noretisterona": {
+    "hep": "Evitar o uso. Noretisterona está associada a crises agudas em pacientes com porfiria. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Espiramicina": {
+    "hep": "Monitorar pacientes com comprometimento hepático em uso de altas doses. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Espironolactona (hirsutismo)": {
+    "hep": "Pequena alteração hidreletrolítica pode resultar em coma hepático. Reduzir dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Pentamidina": {
+    "hep": "A condição clínica do paciente pode ser exacerbada pelos efeitos adversos do medicamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Isoniazida": {
+    "hep": "Monitorar função hepática. Hepatotoxicidade idiossincrática é muito frequente. Contraindicada na insuficiência hepática aguda. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Itraconazol": {
+    "hep": "Recomenda-se monitorar função hepática. Se ocorrer algum sinal de toxicidade, interromper tratamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Lamivudina": {
+    "hep": "Monitorar. Potencial para exacerbações agudas graves de hepatite, ao interromper uso da lamivudina, ou emergência de variantes resistentes do HBV, que pode ocorrer vários meses após interrupção do tratamento. Interromper tratamento se ocorrer acidose lática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Levodopa + Carbidopa": {
+    "hep": "Evitar na insuficiência hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Levonorgestrel (contracepção de emergência)": {
+    "hep": "Evitar na insuficiência hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Lopinavir + ritonavir": {
+    "hep": "Evitar prescrever comprimido/cápsula para pacientes com insuficiência hepática grave. Evitar solução oral devido ao risco de toxicidade pelo propilenoglicol. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Loratadina": {
+    "hep": "Administrar em jejum, dose única diária, em dias alternados. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Dexclorfeniramina": {
+    "hep": "Evitar o uso. Sedação acentuada pode ocorrer em pacientes com doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Dexclorfeniramina (creme)": {
+    "hep": "Evitar o uso. Sedação acentuada pode ocorrer em pacientes com doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Timolol (colírio)": {
+    "hep": "Pode ser necessário reduzir dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Pode ser necessário reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Mercaptopurina": {
+    "hep": "Reduzir dose em hepatopatas. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Monitorar toxicidade. Risco moderado. Pode necessitar redução da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Metotrexato": {
+    "hep": "Evitar na insuficiência hepática grave, aguda ou crônica. Na lesão hepática a toxicidade está relacionada com a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Metotrexato (oncológico)": {
+    "hep": "Evitar na insuficiência hepática grave, aguda ou crônica. Na lesão hepática a toxicidade está relacionada com a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Metronidazol (gel/creme)": {
+    "hep": "Evitar em insuficiência hepática grave ou reduzir dose para um terço e administrar uma vez ao dia. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "DCE inferior a 10 ml/minuto: reduzir dose em 50%. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Midazolam": {
+    "hep": "Pode precipitar coma. Em cirrose, diminui a depuração do fármaco, prolongando sua meia-vida de eliminação. Reduzir dose em 50%. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajuste de dose DCE inferior a 10 ml/minuto: reduzir dose em 50%. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Nevirapina": {
+    "hep": "Evitar em insuficiência hepática grave. Monitorar função hepática nas primeiras 18 semanas. Suspender se houver indício de hepatotoxicidade. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Hemodiálise: 200 mg de nevirapina após cada sessão do procedimento. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Nifedipino": {
+    "hep": "Reduzir dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Miconazol (tópico)": {
+    "hep": "Evitar gel oral na insuficiência hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Miconazol (gel oral)": {
+    "hep": "Evitar gel oral na insuficiência hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Nitrofurantoína": {
+    "hep": "Icterícia colestática e disfunção hepática relatadas. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "DCE inferior a 60 ml/minuto: evitar Insuficiência renal: contraindicada. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Noretisterona": {
+    "hep": "Evitar uso em doença hepática. Contraindicada em doença hepática aguda. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Oxacilina": {
+    "hep": "Monitorar função hepática durante tratamento prolongado, especialmente em crianças, neonatos, idosos, insuficientes renais e uso de altas doses. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Monitorar função renal durante tratamento prolongado, especialmente em crianças e durante utilização de doses altas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Tioguanina": {
+    "hep": "Monitorar função hepática. Reduzir dose se houver prejuízo hepático. Descontinuar em hepatite tóxica, estase biliar, icterícia clínica ou diminuição da função hepática. A toxicidade hepática em tratamento de longa duração apresenta-se como doença veno-oclusiva do fígado ou como hipertensão portal. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Tiopental": {
+    "hep": "Reduzir dose de indução em doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Reduzir dose em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Tiossulfato de sódio": {
+    "hep": "Avaliar benefício frente ao risco potencial. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Zidovudina (AZT)": {
+    "hep": "Pode ocorrer aumento das concentrações plasmáticas do fármaco. Recomenda-se diminuir a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Ajuste de dose DCE maior que 15 ml/minuto: não é necessário ajuste de dose. DCE menor que 15 ml/minuto: 100 mg, por via oral, a cada 6 a 8 horas ou 1 mg/kg, por via intravenosa, a cada 6a 8 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Zidovudina + Lamivudina": {
+    "hep": "Não se recomenda a associação em dose fixa em caso de insuficiência hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Não se recomenda a associação em dose fixa em caso de insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Alendronato de sódio": {
+    "renal": "DCE menor que 35 ml/minuto: evitar. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Carbonato de cálcio": {
+    "renal": "Ajuste de dose DCE inferior a 25 ml/minuto: reduzir doses na dependência do nível sérico de cálcio. Hemodiálise: diminuição de dose devido ao potencial para desenvolvimento de hipercalcemia. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Carbonato de lítio": {
+    "renal": "Ajuste de dose DCE de 10 a 50 ml/minuto: 75% da dose usual DCE inferior a 10 ml/minuto: 25 a 50% da dose usual Dialisável em 50 a 100%. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Carboplatina": {
+    "renal": "DCE inferior a 60 ml/minuto: reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Cefazolina": {
+    "renal": "Ajuste de dose DCE de 55 ml/minuto ou superior: dose usual DCE de 35 a 54 ml/minuto: dose usual a cada 8 horas DCE de 11 a 34 ml/minuto: metade da dose a cada 12 horas DCE inferior a 10 ml/minuto: metade da dose a cada 18 ou 24 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Ceftazidima": {
+    "renal": "Ajuste da dose DCE de 31 a 50 ml/minuto: 1,0 g a cada 12 horas DCE de 16 a 30 ml/minuto: 1,0 g a cada 24 horas DCE de 6 a 15 ml/minuto: 500 mg a cada 24 horas DCE inferior a 5 ml/minuto: 500 mg a cada 48 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Idarrubicina": {
+    "renal": "Reduzir dose em insuficiência renal. Evitar se DCE inferior a 10 ml/minuto. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Lidocaína (uso local)": {
+    "renal": "Lesão renal grave: risco de acúmulo de lidocaína. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Penicilamina": {
+    "renal": "Contraindicado. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Piridoxina (Vitamina B6)": {
+    "renal": "Pacientes em hemodiálise: recomenda-se suplementação com 10 mg/dia de piridoxina. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Ganciclovir": {
+    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Ganciclovir (gel oftálmico)": {
+    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Hidroclorotiazida (litíase)": {
+    "renal": "Ajuste de dose DCE inferior a 30 ml/minuto: usualmente não efetivo. Pode ser efetivo se associado a um diurético de alça. DCE inferior a 10 ml/minuto: evitar uso. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Hidróxido de alumínio + Hidróxido de magnésio": {
+    "renal": "Evitar ou reduzir dose em insuficiência renal crônica. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Hidroxiureia (hidroxicarbamida)": {
+    "renal": "DCE entre 50 e 10 ml/minuto: 50% da dose usual DCE inferior a 10ml/minuto: 20% da dose usual (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Manitol": {
+    "renal": "Contraindicado, a não ser que a dose administrada produza diurese. Monitorar o balanço de fluidos e eletrólitos, além da função renal, antes e durante a farmacoterapia. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Pralidoxima": {
+    "renal": "Ajustar dose em insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Metildopa": {
+    "renal": "DCE superior a 50 ml/minuto: administrar a cada 8 horas. DCE entre 50 a 10 ml/minuto: a cada 8 ou 12 horas. DCE inferior a 10 ml/minuto: administrar a cada 12 ou 24 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Neostigmina": {
+    "renal": "Ajustar dose em insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Nicotina (adesivo)": {
+    "renal": "Evitar em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Nicotina (goma)": {
+    "renal": "Evitar em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Bleomicina": {
+    "renal": "Ajuste de dose DCE entre 10 e 50 ml/minuto: 75% da dose usual DCE inferior a 10 ml/minuto: 50% da dose usual (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Estreptomicina": {
+    "renal": "Ajuste de dose DCE acima de 50 ml/minuto: intervalo de 24 horas. DCE entre 10 e 50 ml/minuto: intervalo de 24 a 72 horas. DCE inferior a 10 ml/minuto: intervalo de 72 a 96 horas. Metade da dose usual é recomendada como suplementação após a diálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Gentamicina (colírio)": {
+    "renal": "Ajuste de dose DCE acima de 50 ml/minuto: 60% a 90% da dose usual a cada 8 ou 12 horas ou 100% da dose usual a cada 12 ou 24 horas. DCE entre 10 e 49 ml/minuto: 30% a 70% da dose usual a cada 12 horas ou 100% da dose usual a cada 24 ou 48 horas. DCE inferior a 10 ml/minuto: 20% a 30% da dose usual a cada 24 ou 48 horas ou 100% da dose usual a cada 48 ou 72 horas. Hemodiálise: Adulto: 1 a 1,7 mg/kg, por via intravenosa, após cada diálise. Criança: 2 mg/kg, por via intravenosa, após cada diálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Hidroxicloroquina (sulfato)": {
+    "renal": "Cautela na insuficiência renal moderada a grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Sulfato de magnésio": {
+    "renal": "Reduzir dose em insuficiência renal. Não exceder 20 g/48 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Sulfato de magnésio (oral)": {
+    "renal": "Reduzir dose em insuficiência renal. Não exceder 20 g/48 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Sulfato de zinco": {
+    "renal": "Falência renal grave: pode ocorrer acúmulo do fármaco. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Betametasona (injetável)": {
+    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Clindamicina": {
+    "hep": "Reduzir dose em insuficiência hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Nitroprussiato de sódio": {
+    "hep": "Risco de toxicidade por cianeto. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "renal": "Usar a menor dose possível, de modo a evitar acúmulo de tiocianato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Divalproato de sódio": {
+    "hep": "Não administrar nas doenças hepáticas ou na insuficiência hepática moderada a grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+  },
+  "Tenofovir (disoproxila)": {
+    "renal": "Ajuste de dose DCE igual ou superior a 50 ml/minuto: 300 mg a cada 24 horas. DCE entre 30 e 49 ml/minuto: 300 mg cada 48 horas. DCE entre 10 e 29: 300 mg a cada 72 horas. DCE inferior a 10 ml/minuto: não há recomendação disponível. Hemodiálise: 300 mg a cada 7 dias ou após 12 horas de hemodiálise. Administrar após cada sessão de hemodiálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Gluconato de cálcio 10%": {
+    "renal": "Monitorar o cálcio sérico em idosos e em pacientes com insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Heparina não fracionada": {
+    "renal": "Insuficiência renal grave: contraindicada Insuficiência renal: reduzir dose, pelo risco aumentado de sangramento. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Vitamina A (retinol)": {
+    "renal": "Usar com cautela em insuficiência renal crônica. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Sulfato ferroso": {
+    "renal": "Insuficiência renal crônica com realização de hemodiálise, em uso de eritropoietina: iniciar dose oral de pelo menos 200 mg de ferro elementar por dia, dividido em duas ou três doses. Se não forem atingidos os níveis de saturação de transferrina (pelo menos 20%), ferritina sérica (pelo menos 100 nanogramas/ml), 11 a 12 g/dl de hemoglobina e hematócrito de 33 a 36%, recomenda-se administração de ferro intravenoso. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   }
 }

@@ -30,3 +30,12 @@ test.describe('Tipo de receita na ficha', () => {
     });
   }
 });
+
+test.describe('Ajuste renal e hepático pelo FTN 2010 (etapa 1 das lacunas, 08/12/2026)', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); });
+  test('Nitroprussiato de sódio mostra o ajuste renal e o hepático com a fonte', async ({ page }) => {
+    await abrirFicha(page, 'Nitroprussiato de sódio');
+    await expect(page.locator('#detail')).toContainText('Apêndice D — Fármacos e Nefropatias');
+    await expect(page.locator('#detail')).toContainText('Apêndice C — Fármacos e Hepatopatias');
+  });
+});

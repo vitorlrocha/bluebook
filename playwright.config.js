@@ -18,6 +18,8 @@ module.exports = defineConfig({
     locale: 'pt-BR',
     timezoneId: 'America/Sao_Paulo',
     trace: 'retain-on-failure',
+    // PW_CHANNEL=msedge usa o Edge já instalado quando o navegador do Playwright não está baixado
+    ...(process.env.PW_CHANNEL ? { channel: process.env.PW_CHANNEL } : {}),
   },
   webServer: {
     command: `node ferramentas/build.js && node ferramentas/servir.js dist ${PORTA}`,
