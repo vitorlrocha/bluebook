@@ -988,7 +988,7 @@
   function medxHtml(m) {
     var x = MEDX[m.nome];
     if (!x) return "";
-    var rows = [["Mecanismo de ação", x.mec], ["Ajuste na insuficiência renal", x.renal], ["Ajuste na insuficiência hepática", x.hep], ["Efeitos adversos", x.ea], ["Disponibilidade no SUS", x.sus]];
+    var rows = [["Mecanismo de ação", x.mec], ["Ajuste na insuficiência renal", x.renal], ["Ajuste na insuficiência hepática", x.hep], ["Diluição e administração (injetável)", x.dil], ["Efeitos adversos", x.ea], ["Disponibilidade no SUS", x.sus]];
     var out = '<div class="section"><h3>Mecanismo, ajustes e segurança</h3><div class="pop-grid">';
     rows.forEach(function (r) { if (r[1]) out += '<div class="pop-card"><h4>' + r[0] + '</h4><p>' + escapeHtml(r[1]) + '</p></div>'; });
     return out + '</div><p class="pop-note">Resumo de apoio escrito a partir de literatura de referência e bulas; sem revisão por comitê. Confirme doses e ajustes na bula vigente e em fontes oficiais antes de prescrever.</p></div>';
@@ -1243,7 +1243,7 @@
   }
   function medSummary(m) {
     var parts = [m.nome + (m.classe ? " — " + m.classe : "")];
-    [["Via", m.via], ["Tarja", m.tarja], ["Receita", tipoReceita(m)], ["Genérico", m.generico], ["Nomes comerciais", m.referencias], ["Apresentações", m.apresentacoes], ["Indicações", m.indicacoes], ["Posologia", m.posologia], ["Contraindicações", m.contraindicacoes], ["Gestação", m.gestacao], ["Lactação", m.lactacao], ["Pediatria", m.pediatria], ["Interações", m.interacoes], ["Observações", m.observacoes], ["Mecanismo de ação", (MEDX[m.nome]||{}).mec], ["Ajuste renal", (MEDX[m.nome]||{}).renal], ["Ajuste hepático", (MEDX[m.nome]||{}).hep], ["Efeitos adversos", (MEDX[m.nome]||{}).ea], ["SUS", (MEDX[m.nome]||{}).sus]]
+    [["Via", m.via], ["Tarja", m.tarja], ["Receita", tipoReceita(m)], ["Genérico", m.generico], ["Nomes comerciais", m.referencias], ["Apresentações", m.apresentacoes], ["Indicações", m.indicacoes], ["Posologia", m.posologia], ["Contraindicações", m.contraindicacoes], ["Gestação", m.gestacao], ["Lactação", m.lactacao], ["Pediatria", m.pediatria], ["Interações", m.interacoes], ["Observações", m.observacoes], ["Mecanismo de ação", (MEDX[m.nome]||{}).mec], ["Ajuste renal", (MEDX[m.nome]||{}).renal], ["Ajuste hepático", (MEDX[m.nome]||{}).hep], ["Diluição e administração", (MEDX[m.nome]||{}).dil], ["Efeitos adversos", (MEDX[m.nome]||{}).ea], ["SUS", (MEDX[m.nome]||{}).sus]]
       .forEach(function (p) { if (p[1]) parts.push(p[0] + ": " + p[1]); });
     return parts.join("\n");
   }

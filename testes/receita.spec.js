@@ -39,3 +39,12 @@ test.describe('Ajuste renal e hepático pelo FTN 2010 (etapa 1 das lacunas, 08/1
     await expect(page.locator('#detail')).toContainText('Apêndice C — Fármacos e Hepatopatias');
   });
 });
+
+test.describe('Diluição de injetáveis pelo FTN 2010 (etapa 2 das lacunas, 08/12/2026)', () => {
+  test.beforeEach(async ({ page }) => { await abrir(page); });
+  test('Ceftriaxona mostra o quadro de diluição com a fonte', async ({ page }) => {
+    await abrirFicha(page, 'Ceftriaxona');
+    await expect(page.locator('#detail')).toContainText('Diluição e administração (injetável)');
+    await expect(page.locator('#detail')).toContainText('FTN 2010, MS/Rename — aspectos farmacêuticos');
+  });
+});

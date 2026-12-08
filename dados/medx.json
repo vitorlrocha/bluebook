@@ -65,7 +65,8 @@
     "renal": "Sem ajuste isolado; se disfunção renal e hepática combinadas, dose máxima de 2 g/dia.",
     "hep": "Sem ajuste isolado (ver renal).",
     "ea": "Diarreia, flebite, litíase biliar (pseudolitíase), anemia hemolítica imune; evitar cálcio EV concomitante em neonatos.",
-    "sus": "Consta na RENAME (confirmar versão e componente vigentes)"
+    "sus": "Consta na RENAME (confirmar versão e componente vigentes)",
+    "dil": "A cor da solução de ceftriaxona pode ser de amarelo ao âmbar, dependendo do tempo de estoque, concentração e diluente. • Quando utilizar lidocaína como diluente na administração intramuscular, consultar interações de medicamentos na monografia da lidocaína. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. Após reconstituição, seguir a tabela de estabilidade. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Azitromicina": {
     "mec": "Macrolídeo: liga-se à subunidade 50S do ribossomo, inibindo a síntese proteica.",
@@ -126,7 +127,8 @@
     "mec": "Glicopeptídeo: inibe a síntese da parede celular em Gram-positivos.",
     "renal": "Ajustar por ClCr e níveis séricos (vale 10-20 mg/L; considerar AUC/CIM 400-600).",
     "hep": "Sem ajuste definido.",
-    "ea": "Infusão rápida causa síndrome do homem vermelho; nefrotoxicidade, ototoxicidade, neutropenia."
+    "ea": "Infusão rápida causa síndrome do homem vermelho; nefrotoxicidade, ototoxicidade, neutropenia.",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o frasco de 500 mg em 10 mL de água estéril para injeção. • Diluir com glicose a 5% ou cloreto de sódio 0,9% até 5 mg/mL, para infusão intermitente. A solução diluída pode ser guardada em geladeira por até 14 dias. • Administrar em infusão lenta (60 minutos ou mais para 500 mg e 100 minutos para 1 g). • Incompatível com soluções de pH alcalino ou com fármacos instáveis em pH baixo. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Meropenem": {
     "mec": "Carbapenêmico: beta-lactâmico de amplo espectro.",
@@ -357,7 +359,8 @@
     "renal": "Níveis séricos totais subestimam a fração livre se albumina baixa ou IR; usar fração livre.",
     "hep": "Reduzir a dose e monitorar níveis na hepatopatia.",
     "ea": "Nistagmo, ataxia, hiperplasia gengival, hirsutismo; SJS/NET, síndrome da hipersensibilidade, arritmia em infusão EV rápida.",
-    "sus": "Consta na RENAME (confirmar versão e componente vigentes)"
+    "sus": "Consta na RENAME (confirmar versão e componente vigentes)",
+    "dil": "Armazenar a temperatura ambiente, entre 15 e 30%, e protegidas a luz. Não expor a extremos de temperatura sob risco de perda de estabilidade e deterioração. • Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • A injeção intravenosa deve ser feita diretamente numa veia larga, com uma agulha de calibre grande ou cateter. A infusão intermitente é preferida à contínua. Evitar esta última. • A velocidade de infusão máxima para adultos é de 50 mg/min e 1 a 3 mg/ kg/min em neonatos. • A mistura da fenitoína sódica com outros fármacos para injeção é contraindicada. Mesmo quando adicionada a cloreto de sódio 0,9% injetável, a solução deve ser administrada em no máximo 2 horas após o preparo. Uma coloração levemente amarelada pode surgir, sem, no entanto, alterar a potência da fenitoína. • Transaminases hepáticas, fosfatase alcalina, glicemia e testes da função tireoideana podem ser alterados durante o uso da fenitoína. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Fenobarbital": {
     "mec": "Barbitúrico: potencializa o GABA-A; indutor enzimático.",
@@ -524,23 +527,27 @@
     "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
   },
   "Alteplase (rt-PA)": {
-    "hep": "Contraindicada na doença hepática grave: risco aumentado de sangramento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Contraindicada na doença hepática grave: risco aumentado de sangramento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Utilizar a solução no máximo 8 horas após reconstituição. • Quando diluída em solução salina ou em glicose a 5% a solução é estável por 8 horas sob temperatura ambiente. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Anfotericina B (lipossomal)": {
-    "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Reconstituir somente com água estéril para injeção, sem conservantes. Não reconstituir com água bacteriostática. • A solução-mãe é estável à temperatura ambiente (25 ºC) por 24 horas e sob refrigeração (+ 4 °C) por 2 dias. Deve ser protegida da luz. • O diluente padrão é solução de glicose a 5%. O pH da solução de glicose não deve ser abaixo de 4,2. Diluir a dose em 250 a 500 mL. • Soluções diluídas não necessitam proteção contra iluminação típica de hospital se a administração ocorrer dentro das 24 horas após a preparação. • Misturas da anfotericina B convencional em emulsão comercial lipídica têm sido considerada instável, contudo algumas fontes mencionam que a estabilidade é satisfatória. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Antimoniato de meglumina": {
     "hep": "Contraindicado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
   },
   "Artesunato (EV)": {
-    "hep": "Potencialmente hepatotóxico. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Potencialmente hepatotóxico. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "A solução injetável deve ser reconstituida em bicarbonato de sódio 5%; após, diluír em glicose 5% ou soro fisiológico até obter o volume de administração desejado. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Azatioprina": {
     "hep": "Reduzir dose. Monitorar com maior frequência as contagens de sangue total. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
   },
   "Pancurônio": {
     "hep": "Possível atraso do início do efeito, necessidade de doses mais altas e tempo de recuperação prolongado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Insuficiência renal grave ou baixa perfusão renal: duração de bloqueio prolongada porque pancurônio é excretado principalmente na urina; reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Insuficiência renal grave ou baixa perfusão renal: duração de bloqueio prolongada porque pancurônio é excretado principalmente na urina; reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "A solução pode ser administrada por via intravenosa sem diluição ou diluída em glicose a 5% ou cloreto de sódio a 0,9%. ATENÇÃO: pancurônio apresenta número elevado de interações de medicamentos, por isso é necessário uma pesquisa específica ao avaliar a terapia com este fármaco. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Budesonida (inalatório/nasal)": {
     "hep": "Reduzir dose em pacientes com doença hepática moderada a grave. Monitorar para sinais e sintomas de hipercorticismo. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -563,11 +570,13 @@
   },
   "Cefalotina sódica": {
     "hep": "Pode aumentar as transaminases. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Redução da dose em nefropatas. Todos os pacientes devem receber dose inicial de 1,0 a 2,0 g. Doses de manutenção DCE de 50 ml/minuto ou superior: até 2,0 g a cada 6 horas DCE de 25 a 49 ml/minuto: até 1,5 mg a cada 6 horas DCE de 10 a 24 ml/minuto: até 1,0 g a cada 6 horas DCE inferior a 10 ml/minuto: até 0,5 g a cada 6 horas Sem função renal: até 0,5 g a cada 8 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Redução da dose em nefropatas. Todos os pacientes devem receber dose inicial de 1,0 a 2,0 g. Doses de manutenção DCE de 50 ml/minuto ou superior: até 2,0 g a cada 6 horas DCE de 25 a 49 ml/minuto: até 1,5 mg a cada 6 horas DCE de 10 a 24 ml/minuto: até 1,0 g a cada 6 horas DCE inferior a 10 ml/minuto: até 0,5 g a cada 6 horas Sem função renal: até 0,5 g a cada 8 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • O diluente padrão é solução de glicose a 5%. • Após reconstituição, manter refrigerado, com possibilidade de uso até 10 dias. À temperatura ambiente, usar até 48 horas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Cefotaxima": {
     "hep": "Ajustar a dose apenas se houver nefropatia associada. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Ajuste da dose DCE inferior a 20 ml/minuto: metade da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajuste da dose DCE inferior a 20 ml/minuto: metade da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Soluções reconstituídas são utilizáveis por 12 a 24 horas (temperatura ambiente) ou de 7 a 10 dias se mantidas sob refrigeração (abaixo de 5 oC). • Não diluir em soluções alcalinas como bicarbonato de sódio ou com aminoglicosídeos. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Ciclosporina": {
     "hep": "Biodisponibilidade pode ser menor que 10%, pela redução na absorção, em pacientes com transplante hepático ou com doenças hepáticas. Ajustar dose. Em pacientes com fibrose cística e transplante cardíaco ou pulmonar, podem requerer doses duas vezes maior para manter os níveis terapêuticos. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -582,7 +591,8 @@
     "hep": "Contraindicado. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
   },
   "Prometazina": {
-    "hep": "Evitar em crianças com doença hepática grave e nos casos de comprometimento de função hepática. Pode precipitar coma. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Evitar em crianças com doença hepática grave e nos casos de comprometimento de função hepática. Pode precipitar coma. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Propafenona": {
     "hep": "Pode ser necessário administrar 20 a 30% da dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -597,11 +607,13 @@
   },
   "Dacarbazina": {
     "hep": "Pode ser necessário monitorar o paciente com insuficiência hepática e reduzir dose. Evitar usar nos portadores de hepatopatias graves. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Ajustar dose ou, em nefropatias graves, evitar, uma vez que até 40% da dose pode ser excretada inalterada na urina em 6 horas. DCE de 46 a 60 ml/minuto: 80% da dose. DCE de 31 a 45 ml/minuto: 75% da dose. DCE inferior a 30 ml/minuto: 70% da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajustar dose ou, em nefropatias graves, evitar, uma vez que até 40% da dose pode ser excretada inalterada na urina em 6 horas. DCE de 46 a 60 ml/minuto: 80% da dose. DCE de 31 a 45 ml/minuto: 75% da dose. DCE inferior a 30 ml/minuto: 70% da dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Injeções reconstituídas com água para injeção podem ser administradas durante 1 a 2 minutos. • As soluções reconstituídas podem ser diluídas com até 300 mL de glicose a 5% ou cloreto de sódio a 0,9% e administradas durante 15 a 30 minutos. • Ou, as soluções reconstituídas de dacarbazina que são diluídas novamente com 50 a 100 mL de solução de glicose 5% ou cloreto de sódio a 0,9% se mantêm estáveis sob refrigeração e protegida da luz por até 24 horas. No caso destas soluções serem armazenadas a temperatura ambiente são estáveis por 8 horas. • As soluções remanescentes nos frascos após reconstituição podem ser armazenadas a 4 oC por até 72 horas. À temperatura ambiente e exposto à luz, o medicamento reconstituído é estável por até 8 horas. • Decomposição da solução reconstituída é detectada pela alteração da cor de amarelo pálido para rosa. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Dactinomicina": {
     "hep": "Monitorar função hepática. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Monitorar função renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Monitorar função renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com água estéril para injeção (sem conservantes). A solução resultante apresenta-se clara e com coloração dourada. Soluções reconstituídas são estáveis a temperatura ambiente, mas devem ser utilizadas em pouco tempo, por não conterem conservantes. • Após a reconstituição, as soluções resultantes podem ser diluídas em solução injetável de glicose 5% ou solução injetável de cloreto de sódio 0,9% para administração por infusão intravenosa. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Dalteparina": {
     "hep": "Ajustar dose na doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
@@ -616,7 +628,8 @@
     "renal": "Nefropatia grave: 50% da dose normal. Se for necessário tratamento prolongado, reduzir dose para 50 a 100 mg/dia (cloroquina base). (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Docetaxel": {
-    "hep": "Disfunção hepática aumenta a incidência de mortalidade relacionada ao tratamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Disfunção hepática aumenta a incidência de mortalidade relacionada ao tratamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O preparo das soluções de docetaxel pode exigir 2 diluições. Partindo da solução estoque diluir (com o diluente fornecido pelo produtor) para uma concentração de 10 mg/mL. Utilizar a técnica de agitação por inversão para homogeneizar a mistura. Esta solução permanece estável por 8 horas. • Após a primeira diluição, solubilizar com soluções injetáveis de cloreto de sódio 0.9% ou glicose 5% para obter concentrações entre 0.3 e 0.74 mg/mL. USAR ESTA SOLUÇÃO DENTRO DE 4 HORAS, incluindo o tempo de administração. • Docetaxel é incompatível quando misturado a anfotericina B, cloridrato de idarrubicina, succinato sódico de metilprednisolona, cloridrato de nalbufina, dantroleno sódico, fenitoína sódica, cloridrato de doxorrubicina lipossomal. Considerando que os estudos de estabilidade e compatibilidade do docetaxel são limitados, é recomendável que as soluções deste fármaco devam ser administradas isoladamente. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Efavirenz": {
     "hep": "Contraindicado na insuficiência hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -631,7 +644,8 @@
     "hep": "Pequena alteração hidreletrolítica pode resultar em coma hepático. Reduzir dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
   },
   "Pentamidina": {
-    "hep": "A condição clínica do paciente pode ser exacerbada pelos efeitos adversos do medicamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "A condição clínica do paciente pode ser exacerbada pelos efeitos adversos do medicamento. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com 3 a 5 mL de água para injeção ou glicose 5%. A solução reconstituída é estável sob temperaturas superiores à 24 oC. estas soluções não devem ser refrigeradas em decorrência do risco de cristalização. • Para a diluição de preparações para uso intravenoso intermitente deve-se adicionar de 50 a 250 mL de glicose a 5%. A solução diluída deve ser administrada por um período mínimo de 60 minutos. E a administração deve ser feita entre 60 a 120 minutos após a preparação da diluição. • No caso de preparações para soluções para administração por via intramuscular diluir o pó em 3 mL de água estéril para injeção. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Isoniazida": {
     "hep": "Monitorar função hepática. Hepatotoxicidade idiossincrática é muito frequente. Contraindicada na insuficiência hepática aguda. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -672,11 +686,13 @@
   },
   "Metotrexato": {
     "hep": "Evitar na insuficiência hepática grave, aguda ou crônica. Na lesão hepática a toxicidade está relacionada com a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O metotrexato pode ser administrado pelas vias intravenosa, intramuscular, intratecal, intrarterial, intraventricular. Utilizar diluente adequado para cada via e recomendado pelo produtor. • Para uso por via intravenosa ou intramuscular, o metotrexato pode ser diluído com soluções injetáveis de cloreto de sódio 0,9% ou glicose 5%, livres de conservantes, até uma concentração de 25 mg/mL de metotrexato base. As soluções para uso em altas doses devem ser preparadas somente com solução injetável de glicose 5%. • Após diluição, a solução de metotrexato, para uso por via intravenosa ou intramuscular, mantém-se estável por 24 horas a temperaturas entre 21 e 25 °C. A solução sem conservantes deve ser utilizada imediatamente após o preparo e as sobras descartadas. • Para uso intratecal, recomenda-se que as soluções de metotrexato estejam livres de conservantes. O preparo deve ocorrer imediatamente antes da administração. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Metotrexato (oncológico)": {
     "hep": "Evitar na insuficiência hepática grave, aguda ou crônica. Na lesão hepática a toxicidade está relacionada com a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "DCE inferior a 50 ml/minuto: reduzir dose. DCE inferior a 10 ml/minuto: evitar uso. DCE inferior a 60 ml/minuto: não administrar dose elevada de metotrexato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O metotrexato pode ser administrado pelas vias intravenosa, intramuscular, intratecal, intrarterial, intraventricular. Utilizar diluente adequado para cada via e recomendado pelo produtor. • Para uso por via intravenosa ou intramuscular, o metotrexato pode ser diluído com soluções injetáveis de cloreto de sódio 0,9% ou glicose 5%, livres de conservantes, até uma concentração de 25 mg/mL de metotrexato base. As soluções para uso em altas doses devem ser preparadas somente com solução injetável de glicose 5%. • Após diluição, a solução de metotrexato, para uso por via intravenosa ou intramuscular, mantém-se estável por 24 horas a temperaturas entre 21 e 25 °C. A solução sem conservantes deve ser utilizada imediatamente após o preparo e as sobras descartadas. • Para uso intratecal, recomenda-se que as soluções de metotrexato estejam livres de conservantes. O preparo deve ocorrer imediatamente antes da administração. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Metronidazol (gel/creme)": {
     "hep": "Evitar em insuficiência hepática grave ou reduzir dose para um terço e administrar uma vez ao dia. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
@@ -708,7 +724,8 @@
   },
   "Oxacilina": {
     "hep": "Monitorar função hepática durante tratamento prolongado, especialmente em crianças, neonatos, idosos, insuficientes renais e uso de altas doses. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Monitorar função renal durante tratamento prolongado, especialmente em crianças e durante utilização de doses altas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Monitorar função renal durante tratamento prolongado, especialmente em crianças e durante utilização de doses altas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Antes da reconstituição, armazenar à temperatura ambiente, entre 15 e 30°C. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Soluções reconstituídas de oxacilina são estáveis por 3 dias quando armazenadas à temperatura ambiente e por 7 dias, sob refrigeração. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Tioguanina": {
     "hep": "Monitorar função hepática. Reduzir dose se houver prejuízo hepático. Descontinuar em hepatite tóxica, estase biliar, icterícia clínica ou diminuição da função hepática. A toxicidade hepática em tratamento de longa duração apresenta-se como doença veno-oclusiva do fígado ou como hipertensão portal. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
@@ -716,10 +733,12 @@
   },
   "Tiopental": {
     "hep": "Reduzir dose de indução em doença hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Reduzir dose em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Reduzir dose em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com adição de 40 mL de água estéril, a solução final terá 25 mg/mL. • Após a reconstituição, é estável por até 7 dias, se mantido sob refrigeração; utilizar em 24 horas se não houver preservativo. • A solução diluída é mais estável em pH alcalino e pode ser preparada com água estéril para injeção, cloreto de sódio 0,9% ou glicose 5% como diluentes. A solução preparada com glicose é menos estável devido à acidez. • Não deve ser mantido em bolsas de infusão ou material plástico do tipo cloreto de polivinil. • Incompatível com os ácidos e substâncias oxidantes, incluindo alguns agentes antibacterianos, analgésicos e bloqueadores neuromusculares. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Tiossulfato de sódio": {
-    "hep": "Avaliar benefício frente ao risco potencial. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Avaliar benefício frente ao risco potencial. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O uso de fosfato ou bicarbonato de sódio como estabilizantes tem utilidade temporária; a solução pode apresentar problemas de estabilidade depois de 6 a 12 semanas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Zidovudina (AZT)": {
     "hep": "Pode ocorrer aumento das concentrações plasmáticas do fármaco. Recomenda-se diminuir a dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
@@ -742,13 +761,16 @@
     "renal": "DCE inferior a 60 ml/minuto: reduzir dose. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Cefazolina": {
-    "renal": "Ajuste de dose DCE de 55 ml/minuto ou superior: dose usual DCE de 35 a 54 ml/minuto: dose usual a cada 8 horas DCE de 11 a 34 ml/minuto: metade da dose a cada 12 horas DCE inferior a 10 ml/minuto: metade da dose a cada 18 ou 24 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajuste de dose DCE de 55 ml/minuto ou superior: dose usual DCE de 35 a 54 ml/minuto: dose usual a cada 8 horas DCE de 11 a 34 ml/minuto: metade da dose a cada 12 horas DCE inferior a 10 ml/minuto: metade da dose a cada 18 ou 24 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Soluções reconstituídas são utilizáveis por 24 horas (temperatura ambiente) ou 10 dias se mantidas sob refrigeração (+ 5 oC). (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Ceftazidima": {
-    "renal": "Ajuste da dose DCE de 31 a 50 ml/minuto: 1,0 g a cada 12 horas DCE de 16 a 30 ml/minuto: 1,0 g a cada 24 horas DCE de 6 a 15 ml/minuto: 500 mg a cada 24 horas DCE inferior a 5 ml/minuto: 500 mg a cada 48 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajuste da dose DCE de 31 a 50 ml/minuto: 1,0 g a cada 12 horas DCE de 16 a 30 ml/minuto: 1,0 g a cada 24 horas DCE de 6 a 15 ml/minuto: 500 mg a cada 24 horas DCE inferior a 5 ml/minuto: 500 mg a cada 48 horas. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Após reconstituição, mantém estabilidade por 12 horas à temperatura ambiente (15 a 30 °C), ou por 3 dias, sob refrigeração (2 a 8 °C). (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Idarrubicina": {
-    "renal": "Reduzir dose em insuficiência renal. Evitar se DCE inferior a 10 ml/minuto. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Reduzir dose em insuficiência renal. Evitar se DCE inferior a 10 ml/minuto. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • É incompatível com heparina. Verificar literatura específica para outras incompatiblidades. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Lidocaína (uso local)": {
     "renal": "Lesão renal grave: risco de acúmulo de lidocaína. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
@@ -760,10 +782,12 @@
     "renal": "Pacientes em hemodiálise: recomenda-se suplementação com 10 mg/dia de piridoxina. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Ganciclovir": {
-    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Evitar o contato com a pele e os olhos durante a reconstituição da solução injetável, devido ao elevado pH da solução e ao risco de carcinogenicidade. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • A reconstituição deve ser feita em água estéril para injeção na concentração de 50 mg/mL, tendo estabilidade de 12 horas sob temperatura ambiente. A solução não deve ser refrigerada. • A solução reconstituída pode ser diluída em cloreto de sódio 0,9%, Ringer + lactato e glicose 5%, tendo estabilidade por 24 horas e podendo ser refrigerada. • A solução de infusão não pode exceder a concentração de 10 mg/mL. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Ganciclovir (gel oftálmico)": {
-    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajustes de dose na insuficiência renal Terapia de indução: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 12 horas 50 a 69 2,5 mg/kg a cada 12 horas 25 a 49 2,5 mg/kg a cada 24 horas 10 a 24 1,25 mg/kg a cada 24 horas < 10 1,25 mg/kg 3 vezes por semana, depois da hemodiálise Terapia de manutenção: Depuração da Dose Creatinina Endógena (ml/min) ≥ 70 5 mg/kg a cada 24 horas 50 a 69 2,5 mg/kg a cada 24 horas 25 a 49 1,25 mg/kg a cada 24 horas 10 a 24 0,625 mg/kg a cada 24 horas < 10 0,625 mg/kg 3 vezes por semana, depois da hemodiálise (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Evitar o contato com a pele e os olhos durante a reconstituição da solução injetável, devido ao elevado pH da solução e ao risco de carcinogenicidade. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • A reconstituição deve ser feita em água estéril para injeção na concentração de 50 mg/mL, tendo estabilidade de 12 horas sob temperatura ambiente. A solução não deve ser refrigerada. • A solução reconstituída pode ser diluída em cloreto de sódio 0,9%, Ringer + lactato e glicose 5%, tendo estabilidade por 24 horas e podendo ser refrigerada. • A solução de infusão não pode exceder a concentração de 10 mg/mL. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Hidroclorotiazida (litíase)": {
     "renal": "Ajuste de dose DCE inferior a 30 ml/minuto: usualmente não efetivo. Pode ser efetivo se associado a um diurético de alça. DCE inferior a 10 ml/minuto: evitar uso. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
@@ -793,10 +817,12 @@
     "renal": "Evitar em insuficiência renal grave. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Bleomicina": {
-    "renal": "Ajuste de dose DCE entre 10 e 50 ml/minuto: 75% da dose usual DCE inferior a 10 ml/minuto: 50% da dose usual (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajuste de dose DCE entre 10 e 50 ml/minuto: 75% da dose usual DCE inferior a 10 ml/minuto: 50% da dose usual (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Solução reconstituída permanece estável por 24 horas. • Preparo para administração intravenosa: reconstituir o frasco com 15 U em 5 mL de solução injetável de cloreto de sódio 0,9%. Soluções para infusões prolongadas devem ser preparadas e administradas em frascos de vidro. • Preparo para administração intramuscular e subcutânea: reconstituir o frasco com 15 U com 1 a 5 mL de água para injeção ou solução injetável de cloreto de sódio 0,9%. • Preparo para administração intrapleural: dissolver o frasco com 15 U em 50 a 100 mL de solução injetável de cloreto de sódio 0,9%. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Estreptomicina": {
-    "renal": "Ajuste de dose DCE acima de 50 ml/minuto: intervalo de 24 horas. DCE entre 10 e 50 ml/minuto: intervalo de 24 a 72 horas. DCE inferior a 10 ml/minuto: intervalo de 72 a 96 horas. Metade da dose usual é recomendada como suplementação após a diálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Ajuste de dose DCE acima de 50 ml/minuto: intervalo de 24 horas. DCE entre 10 e 50 ml/minuto: intervalo de 24 a 72 horas. DCE inferior a 10 ml/minuto: intervalo de 72 a 96 horas. Metade da dose usual é recomendada como suplementação após a diálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Diluir em água estéril para injeção ou solução de cloreto de sódio a 0,9%. • Após diluição, a solução injetável se mantém estável de 2 a 28 dias, protegida da luz e sob temperatura ambiente, entre 15 e 30 ºC. ATENÇÃO: como sinonímia para estreptomicina (nome correspondente a Denominação Comum Brasileira) também é empregada a abreviatura S, entretanto, não se recomenda a prescrição de fármacos por abreviaturas ou siglas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Gentamicina (colírio)": {
     "renal": "Ajuste de dose DCE acima de 50 ml/minuto: 60% a 90% da dose usual a cada 8 ou 12 horas ou 100% da dose usual a cada 12 ou 24 horas. DCE entre 10 e 49 ml/minuto: 30% a 70% da dose usual a cada 12 horas ou 100% da dose usual a cada 24 ou 48 horas. DCE inferior a 10 ml/minuto: 20% a 30% da dose usual a cada 24 ou 48 horas ou 100% da dose usual a cada 48 ou 72 horas. Hemodiálise: Adulto: 1 a 1,7 mg/kg, por via intravenosa, após cada diálise. Criança: 2 mg/kg, por via intravenosa, após cada diálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
@@ -814,14 +840,17 @@
     "renal": "Falência renal grave: pode ocorrer acúmulo do fármaco. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Betametasona (injetável)": {
-    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Pode ser necessário ajuste de dose. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Não misturar com solução injetável de anestésico local (lidocaína 1% ou 2%) contendo parabenos, fenol ou outros preservativos. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Clindamicina": {
-    "hep": "Reduzir dose em insuficiência hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
+    "hep": "Reduzir dose em insuficiência hepática grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Solução injetável compatível com solução fisiológica 0,9%, glicose 5% e Ringer + lactato por 8 semanas a 10 oC, 32 dias a 4 oC e 16 dias a 25 oC, quando acondicionada em recipiente de vidro ou PVC. • Incompatível com: ampicilina, aminofilina, barbitúricos, gliconato de cálcio, ceftriaxona, idarrubicina, sulfato de magnésio, fenitoína, filgrastim, fluconazol, alopurinol e ranitidina. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Nitroprussiato de sódio": {
     "hep": "Risco de toxicidade por cianeto. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)",
-    "renal": "Usar a menor dose possível, de modo a evitar acúmulo de tiocianato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Usar a menor dose possível, de modo a evitar acúmulo de tiocianato. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Verificar instruções do produtor quanto a reconstituição, diluição compatibilidade e estabilidade da solução. • Após reconstituição, diluir em 250 a 2.000 mL de glicose 5%; a solução pode ser mantida sob temperatura ambiente por até 24 horas, protegida de luz. • Durante a infusão deve ser protegida da luz. caso a solução apresente cor azul, verde, vermelha, laranja ou marrom escuro houve contaminação e deve ser descartada. • Não misturar outros fármacos na mesma solução. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Divalproato de sódio": {
     "hep": "Não administrar nas doenças hepáticas ou na insuficiência hepática moderada a grave. (FTN 2010, MS/Rename, Apêndice C — Fármacos e Hepatopatias)"
@@ -830,7 +859,8 @@
     "renal": "Ajuste de dose DCE igual ou superior a 50 ml/minuto: 300 mg a cada 24 horas. DCE entre 30 e 49 ml/minuto: 300 mg cada 48 horas. DCE entre 10 e 29: 300 mg a cada 72 horas. DCE inferior a 10 ml/minuto: não há recomendação disponível. Hemodiálise: 300 mg a cada 7 dias ou após 12 horas de hemodiálise. Administrar após cada sessão de hemodiálise. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
   },
   "Gluconato de cálcio 10%": {
-    "renal": "Monitorar o cálcio sérico em idosos e em pacientes com insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+    "renal": "Monitorar o cálcio sérico em idosos e em pacientes com insuficiência renal. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)",
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • A solução pode ser diluída com glicose 5% ou cloreto de sódio. • A solução é estável por 24 horas à temperatura ambiente. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   },
   "Heparina não fracionada": {
     "renal": "Insuficiência renal grave: contraindicada Insuficiência renal: reduzir dose, pelo risco aumentado de sangramento. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
@@ -840,5 +870,137 @@
   },
   "Sulfato ferroso": {
     "renal": "Insuficiência renal crônica com realização de hemodiálise, em uso de eritropoietina: iniciar dose oral de pelo menos 200 mg de ferro elementar por dia, dividido em duas ou três doses. Se não forem atingidos os níveis de saturação de transferrina (pelo menos 20%), ferritina sérica (pelo menos 100 nanogramas/ml), 11 a 12 g/dl de hemoglobina e hematócrito de 33 a 36%, recomenda-se administração de ferro intravenoso. (FTN 2010, MS/Rename, Apêndice D — Fármacos e Nefropatias)"
+  },
+  "Betametasona (creme dermatológico)": {
+    "dil": "Não misturar com solução injetável de anestésico local (lidocaína 1% ou 2%) contendo parabenos, fenol ou outros preservativos. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Betametasona (oral)": {
+    "dil": "Não misturar com solução injetável de anestésico local (lidocaína 1% ou 2%) contendo parabenos, fenol ou outros preservativos. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Leuprorrelina": {
+    "dil": "Acetato de leuprorrelina para injeção (depósito intramuscular) deve ser reconstituído com volume apropriado do diluente fornecido pelo produtor, a suspensão deve ser agitada até homogeneização completa para dispersar eventuais partículas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Acetato de sódio": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. ATENÇÃO: se ocorrer alcalose metabólica por dose excessiva, o tratamento consiste principalmente em correção apropriada de fluido e equilíbrio eletrolítico. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Albumina humana": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Soluções de albumina a 20% apenas devem ser diluídas em soluções de glicose a 5% ou cloreto de sódio a 0,9%. • Diluição da albumina 20% com água esterilizada para injeção produz solução hipotônica que, se administrada, pode resultar em hemólise potencialmente fatal ou insuficiência renal aguda, ou ainda hiponatremia ou edema cerebral. Pode não ser adequada para administração rápida em grandes volumes (troca de plasma ou plasmaferese) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Ampicilina": {
+    "dil": "Armazenar pó para reconstituição entre 15 e 30 °C. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Soluções para infusões intravenosas são mais estáveis quando se emprega cloreto de sódio a 0,9% como diluente. • A estabilidade das soluções de ampicilina sódica decai em presença de glicose, frutose, açúcar invertido, dextranos, hetamido, bicarbonato de sódio e lactato. • Incompatível com aminoglicosídeos em solução. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Asparaginase": {
+    "dil": "A solução de asparaginase é incompatível com borracha. • Estocar frascos estéreis de asparaginase (não-reconstituída) a temperaturas entre 2 e 8 oC. Não congelar. • Solução n ão-reconstituída é estável por 48 horas sob temperatura ambiente (de 15 a 30 oC). • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Soluções reconstituídas e não utilizadas devem ser estocadas entre 2 e 8 oC e descartadas após 8 horas ou se estiverem turvas. Não congelar. • Preparo para administração intramuscular: reconstituir frasco de 10000 UI com 2 mL de solução de cloreto de sódio a 0,9%; utilizar dentro de 8 horas somente se estiver límpida; a agitação normal do frasco durante a reconstituição não inativa a enzima. • Preparo de solução para teste de hipersensibilidade: Reconstituir frasco de 10000 UI em 5 mL de diluente. Transferir 0,1 mL desta solução e misturar em outro frasco com 9,9 mL de diluente (concentração final de 20 UI/mL). (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Benzilpenicilina benzatina (Penicilina G benzatina)": {
+    "dil": "Armazenar a suspensão reconstituída sob refrigeração, entre 2 e 8 °C. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Beractanto": {
+    "dil": "O produto permanece estável fora do refrigerador, no frasco ampola fechado, por 24 horas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Atracúrio": {
+    "dil": "Pode ser inativado em soluções alcalinas, não devendo ser colocado na mesma seringa. ATENÇÃO: para evitar dose excessiva em pacientes obesos, a dose deve ser calculada com base no peso corporal ideal. Para evitar dose excessiva em crianças, a dose deve ser calculada com base no peso ideal para a altura. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Bicarbonato de sódio": {
+    "dil": "A solução a 1 mEq/mL (8,4%) é hipertônica em relação ao soro fisiológico e à secreção lacrimal. Soluções a 1,39% são isotônicas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Ciclofosfamida": {
+    "dil": "Os comprimidos de ciclofosfamida devem ser armazenados sob temperaturas de até 25 ºC. Durante o transporte e administração, os comprimidos são resistentes quando expostos a temperaturas não superiores a 30 ºC por um curto intervalo de tempo. • Armazenar os frascos com ciclofosfamida liofilizada sob temperaturas controladas (15 e 30 ºC). Não expor à luz ou congelamento. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. Para infusão intravenosa reconstituir o pó com água estéril para injeção (livre de álcool benzílico); a solução permanece estável por 24 horas sob temperaturas entre 15 e 30 ºC e por 6 dias se mantida sobre refrigeração (2 a 8 ºC). • Para injeção intravenosa, reconstituir o pó em solução injetável de cloreto de sódio 0,9%. • A mistura de ciclofosfamida e mesna é compatível, mas permanece estável por até 24 horas sob temperaturas entre 15 e 30 ºC. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Cisplatina": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O pH das soluções é o fator que mais afeta a estabilidade da cisplatina, e o seu valor não deve ultrapassar 4,3. • A cisplatina é compatível com soluções injetáveis de cloreto de sódio 0,9% e em soro glicofisiológico (5% a 0,45%). • A estabilidade da cisplatina pode se alterar em misturas contendo etoposídeo ou paclitaxel, mas isto irá depender das concentrações dos fármacos e da temperatura das soluções. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Citarabina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Citarabina reconstituída com água bacteriostática para injeção com álcool benzílico (0,945%) é estável por 48 horas se estocada sob temperatura ambiente (20 a 25 oC). • Citarabina permanece estável por 8 dias à temperatura ambiente, quando reconstituída em água para injeção, solução aquosa de glicose 5% ou solução de cloreto de sódio 0,9%. • Incompatível com soluções de fluoruracila, heparina, insulina regular, nafcilina, oxacilina de sódio, penicilina G potássica e metotrexato; incompatível com alopurinol, amiodarona, anfotericina B, daptomicina, diazepam, nitrato de gálio, ganciclovir, lansoprazol e fenitoína. • Frascos de 100 mg, 500 mg e 1g podem ser reconstituídos com 5 mL, 10 mL e 10 mL respectivamente, de água para injeção com álcool benzílico 0,945%. Entretanto, diluentes que contêm álcool benzílico não devem ser utilizados para reconstituição de citarabina para administração intratecal. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Cloreto de potássio": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução • Deve ser diluído antes da infusão. • Incompatível com: anfotericina B, diazepam, ergotamina, estreptomicina, fenitoína, metilprednisolona, nitroprusseto de sódio. Somente utilizar se a solução estiver límpida. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Bupivacaína": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Cetamina": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Para administração intravenosa a concentração de 100 mg/mL deve ser diluída antes da aplicação em igual volume de água para injeção, cloreto de sódio 0,9% ou glicose 5%. • Diazepam e cetamina são incompatíveis. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Cetamina (S-)": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Para administração intravenosa a concentração de 100 mg/mL deve ser diluída antes da aplicação em igual volume de água para injeção, cloreto de sódio 0,9% ou glicose 5%. • Diazepam e cetamina são incompatíveis. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Clindamicina (gel)": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Solução injetável compatível com solução fisiológica 0,9%, glicose 5% e Ringer + lactato por 8 semanas a 10 oC, 32 dias a 4 oC e 16 dias a 25 oC, quando acondicionada em recipiente de vidro ou PVC. • Incompatível com: ampicilina, aminofilina, barbitúricos, gliconato de cálcio, ceftriaxona, idarrubicina, sulfato de magnésio, fenitoína, filgrastim, fluconazol, alopurinol e ranitidina. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Daunorrubicina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó no frasco original com 4 mL de água para injeção (5 mg/ mL). Soluções reconstituídas são estáveis por 24 horas sob temperatura ambiente ou 48 horas entre 2 a 8 ºC. Proteger da luz. • Após reconstituição, retirar a dose desejada para uma seringa estéril contendo 10 a 15 mL de solução de cloreto de sódio 0,9%. Infundir por 2 a 3 minutos por tubo Y (ou equivalente) acoplado a um sistema de infusão rápida contendo glicose 5% ou cloreto de sódio 0,9%. • É incompatível com heparina sódica e solução de fosfato sódico de dexametasona. • Observar protocolos locais para manipulação de substâncias citotóxicas. ATENÇÃO: a solução injetável de daunorrubicina é para uso intravenoso exclusivo. A administração deve ser dentro de um sistema de infusão rápida, apropriado e já instalado. O extravasamento do fármaco provoca necrólise grave nos tecidos locais. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Dobutamina": {
+    "dil": "Antes da diluição, armazenar a temperatura ambiente (15 a 30 ºC). Não congelar, pode causar cristalização. • Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Pode ser diluída em solução glicosada a 5%, solução de cloreto de sódio 0,9% ou Ringer + lactato. • Após sua preparação, a solução para infusão intravenosa se mantém estável por 24 h a temperatura ambiente e 48 h sob refrigeração. • A solução altamente concentrada (500 mg/50 mL) se mantém estável por 24 h quando protegida da luz. • O pH da solução reconstituída é em torno de 2,5 a 5,5. • Incompatível com solução de bicarbonato de sódio 5% ou qualquer outra solução alcalina. • Recomenda-se não misturar na mesma solução contendo outros medicamentos. Possui um número elevado de incompatibilidades físicas com fármacos, como aciclovir, bumetamina, gliconato de cálcio, diazepam, digoxina, foscarnete, varfarina, insulina, fenitoína, entre outros. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Dopamina": {
+    "dil": "O pH da solução da dopamina está entre 4 e 6,4, não devendo ser adicionada a diluentes alcalinos pois pode ocorrer inativação. • Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • O fármaco é inativado em soluções com bicarbonato de sódio 5% e é incompatível com medicamentos alcalinos como furosemida, tiopental sódico, sais de ferro, insulina, ampicilina, anfotericina B, cefepima, indometacina, aciclovir e aminoglicosídeos. • Os diluentes utilizados para preparação de solução para infusão intravenosa incluem cloreto de sódio 0,9%, glicose 5%, glicose 5% em cloreto de sódio 0,45%, glicose 5% em Ringer com lactato, lactato de sódio. A diluição deve ser feita imediatamente antes da administração e é estável por até 24 horas após a diluição. • Para preparar a diluição deve-se adicionar de 400 a 800 mg de dopamina a 250 mL de uma solução diluente apropriada. A solução resultante contém de 1.600 a 3.200 microgramas de dopamina por mL. (texto completo no FTN) (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Doxorrubicina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com cloreto de sódio 0,9% injetável na proporção de 5 mL para cada 10 mg, obtendo concentração de 2 mg/mL. Agitar até dissolução. A solução reconstituida é estável por 7 dias à temperatura ambiente, entre 15 e 30 °C, e por 15 dias sob refrigeração entre 2 e 8 °C. • Após reconstituição, diluir com soro fisiológico 0,9% ou soro glicosado 5%. As soluções de doxorrubicina permanecem estáveis por 48 horas se armazenadas entre 2 e 8 °C e por 24 horas, entre 15 e 30 °C. • O uso de diluentes bacteriostáticos não é recomendado. • A administração intravenosa deve ser feita durante 3 a 5 minutos através de tubo Y (ou equivalente), acoplado a sistema de infusão rápida contendo cloreto de sódio 0,9% ou glicose 5%, para evitar eritema local ou rubor facial. • A infusão contínua deve usar linha central. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Gencitabina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir, sob agitação, com cloreto de sódio 0,9%, livre de conservantes, até uma proporção de 40 mg/mL. • Para administração, diluir em cloreto de sódio 0,9%, livre de conservantes, a uma concentração de 0,1 mg/mL. Permanece estável por 24 horas sob temperaturas entre 20 e 25 °C. Não conservar em refrigerador, pois há risco de cristalização. • Soluções injetáveis de gencitabina são incompatíveis com vários medicamentos em misturas intravenosas. Para maiores detalhes verificar a literatura adequada ou protocolo local. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Naloxona": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Estável por 24 horas em soro fisiológico 0,9% ou glicose 5% em concentração de 4 microgramas/mL. • Não misturar com soluções alcalinas. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Protamina": {
+    "dil": "Manter sob refrigeração, de 2 a 8 °C. Estável por até 2 semanas à temperatura ambiente. Não congelar. • Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • A solução injetável de protamina deve ser usada preferentemente sem diluição adicional, no entanto, se uma diluição adicional for desejada, os diluentes podem ser glicose 5% ou cloreto de sódio 0,9%. Soluções diluídas não devem ser estocadas por não conterem conservantes. • Os pacientes devem ser advertidos para não tocar ou esfregar os olhos enquanto persistir anestesia e o olho anestesiado deve ser protegido de poeira e contaminação bacteriana. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Estreptoquinase": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • A reconstituição pode ser feita com 5 mL de água para injeção, glicose 5% ou soro fisiológico 0,9% imediatamente antes de usar. • Se não for empregada imediatamente após reconstituição, armazenar a solução de 2 a 8°C. Descartá-la se não for usada no prazo de 8 h após reconstituição. • A diluição é feita com 150 mL de glicose a 5% após reconstituição. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Fator VIII": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Antes da reconstituição, deixar o frasco à temperatura ambiente. Administrar até 3 horas depois da reconstituição. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Fitomenadiona (Vitamina K1)": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Pode ser diluída com cloreto de sódio 0,9%, glicose 5% ou glicose 5% em cloreto de sódio 0,9% para injeção. Todos os diluentes devem ser livres de conservantes. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Flumazenil": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Compatível com solução de glicose 5%, solução de Ringer + lactato e cloreto de sódio a 0,9%, permanecendo estável por 24 horas. ATENÇÃO: como a meia-vida do flumazenil é menor que a dos benzodiazepínicos, pode ocorrer retorno da sedação após 1 a 2 horas, com possibilidade de depressão respiratória. Doses adicionais poderão ser necessárias. Flumazenil não deve ser utilizado até que o bloqueio neuromuscular associado à anestesia geral seja revertido. A administração deve ser feita por profissional experiente. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Ifosfamida": {
+    "dil": "Armazenar frascos sob temperaturas entre 15 e 30 ºC. Ifosfamida se liquefaz sob temperaturas acima de 35 ºC. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com água estéril para injeção (livre de álcool benzílico) para concentração final de 50 mg/mL. Manter sob refrigeração (2 a 8 ºC) a solução é estável por 24 horas. • A solução reconstituída pode ser diluída com soluções injetáveis de glicose 5%, cloreto de sódio 0,9%, Ringer + lactato ou água para concentração final de 0,6 a 20 mg/mL. • Ifosfamida é compatível quando misturada em solução com mesna e vários outros antineoplásicos. • Infundir a solução de ifosfamida lentamente (30 minutos). (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Imipenem + Cilastatina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • A reconstituição pode ser feita com cloreto de sódio 0,9%, glicose 5%, glicose 10%, glicose 5% e cloreto de sódio 0,9%, glicose 5% e cloreto de sódio 0,45%, glicose 5% e cloreto de sódio 0,225%, glicose 5% e cloreto de potássio 0,15% e manitol 5% e 10%. • Tem estabilidade de 4 horas à temperatura ambiente e de 24 horas sob refrigeração. Não congelar. • O pó estéril de imipeném para administração intramuscular deve ser reconstituído com cloridrato de lidocaína a 1% (sem epinefrina) em solução aquosa ou salina. A suspensão resultante deve ser utilizada em até uma hora. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Ocitocina": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Compatível com a maioria dos fluidos para infusão intravenosa, bem como com cefotetana, cloranfenicol, dextrano 70%, heparina, succinato sódico de hidrocortisona, insulina regular, petidina, metaraminol, morfina, netilmicina, cloreto de potássio, procaína, bicarbonato de sódio, tetraciclina, tiopental, verapamil e complexo vitamínico B. • Incompatível com: aminofilina, ácido ascórbico, fibrinolisina, norepinefrina, bissulfito de sódio, varfarina. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Oxaliplatina": {
+    "dil": "Reconstituir com água para injeção ou glicose 5% (10 a 20 mL) na proporção de 5 mg/mL. Diluir em 250 a 500 mL de glicose 5%. A solução reconstituída e a diluída permanecem estáveis por 24 horas sob refrigeração. Nunca reconstituir ou diluir oxaliplatina com cloreto de sódio. • Caso a linha de infusão tenha sido utilizada previamente com outros medicamentos, enxaguá-la com glicose 5% antes de infundir oxaliplatina. ATENÇÃO: considerar o risco de ocorrência de choque anafilático nos primeiros minutos após a administração de oxaliplatina. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Paclitaxel": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Diluir em solução de glicose a 5% ou solução de cloreto de sódio 0,9% até concentração final de 0,3 a 1,2 mg/mL. Após diluição, a solução para infusão intravenosa se mantém estável por 27 horas sob temperatura ambiente. • É compatível com Ringer + lactato. • É incompatível com anfotericina B, clorpromazina, hidroxizina, metilprednisolona, mitoxantrona, amiodarona, diazepam, digoxina, doxorrubicina, idarrubicina, indometacina, labetalol, fenitoína, propranolol. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Propofol": {
+    "dil": "Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • Não precisa ser diluído. Entretanto, caso a diluição seja necessária, utilizar glicose 5%. A concentração mínima de propofol deve ser 0,2%, na qual é estável por até 8 horas, sob temperatura ambiente. • Após abertura do frasco original, a administração deve ser realizada dentro do período de 12 horas. Se for transferido do seu frasco original, a administração deve ser realizada dentro do período de 6 horas. Desprezar as porções não utilizadas. • Incompatível com aminoglicosídeos, anfotericina B coloidal, tosilato de bretílio, cloreto de cálcio, ciprofloxacino, diazepam, cloridrato de doxorrubicina, cloridrato de verapamil, fenitoína sódica, cloridrato de mitoxantrona, cloridrato de minociclina, cloridrato de metoclopramida, succinato sódico de metilprednisolona, metotrexato sódico, cloridrato de remifentanila. • Compatível com solução fisiológica, solução de glicose a 5%, Ringer + lactato e cloridrato de lidocaína. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Metilprednisolona (succinato)": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com água para injeção. Após reconstituição, a solução permanece estável por até 24 horas sob temperaturas entre 20 a 25 ºC, e sob refrigeração (cerca de 4 ºC) por uma semana. • Soluções para infusão são preparadas preferentemente com solução injetável de cloreto de sódio 0,9%, permanecendo estável por 24 horas sob temperaturas entre 20 a 25 ºC em concentração de até 0,125 mg/mL. Acima destas concentrações, seguir a orientação do produtor. • A estabilidade do succinato sódico de metilprednisolona em soluções injetáveis de glicose 5% e Ringer + lactato é muito variável, neste caso seguir a orientação do produtor. • As soluções de succinato sódico de metilprednisolona são incompatíveis com vários medicamentos e substâncias em misturas intravenosas. Recomendase que seja realizada uma pesquisa específica sobre este aspecto quando se considerar o preparo e administração de misturas intravenosas desse medicamento. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Acetato de metilprednisolona": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir o pó com água para injeção. Após reconstituição, a solução permanece estável por até 24 horas sob temperaturas entre 20 a 25 ºC, e sob refrigeração (cerca de 4 ºC) por uma semana. • Soluções para infusão são preparadas preferentemente com solução injetável de cloreto de sódio 0,9%, permanecendo estável por 24 horas sob temperaturas entre 20 a 25 ºC em concentração de até 0,125 mg/mL. Acima destas concentrações, seguir a orientação do produtor. • A estabilidade do succinato sódico de metilprednisolona em soluções injetáveis de glicose 5% e Ringer + lactato é muito variável, neste caso seguir a orientação do produtor. • As soluções de succinato sódico de metilprednisolona são incompatíveis com vários medicamentos e substâncias em misturas intravenosas. Recomendase que seja realizada uma pesquisa específica sobre este aspecto quando se considerar o preparo e administração de misturas intravenosas desse medicamento. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Amicacina": {
+    "dil": "A solução é incolor e estável à temperatura ambiente por até 2 anos. Pode escurecer para amarelo pálido, devido à oxidação, sem afetar a atividade. • Observar orientação específica do produtor quanto a diluição, compatibilidade e estabilidade da solução. • A solução pode ser preparada por adição de 500 mg a 100 ou 200 mL de solução diluente estéril, como solução salina 0,9%, glicose 5%, Ringer + lactato ou qualquer outra solução compatível. • Incompatível com: penicilinas (ampicilina, benzilpenicilina, carbenicilina, ticarcilina), cefalosporinas (cefazolina, cefepima, cefamandol), ácido clavulânico, solução lipídica 10% e bicarbonato de sódio. Devido ao alto potencial de incompatibilidade da amicacina não se deve misturar em seringa, solução de infusão ou usar a mesma via intravenosa para administrar outros fármacos. • É estável por 60 dias estocada em geladeira a 4 oC em concentrações que variam de 250 mg/mL a 5 g/L. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Vimblastina": {
+    "dil": "Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Reconstituir vimblastina 10 mg com 10 mL de solução injetável de cloreto de sódio 0,9% (com ou sem conservante: álcool benzílico) para concentração final de 1 mg/mL. A solução com conservante permanece estável por 28 dias sob refrigeração. • Não diluir a dose em volumes grandes do diluente (100 a 250 mL). • Incompatível com: anfotericina B, pantoprazol, lansoprazol, cefipima, furosemida. • A estabilidade é variável quando misturada com cloridrato de doxorrubicina e heparina sódica. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Vincristina": {
+    "dil": "Armazenar sob refrigeração (2 a 8 ºC) e proteger da luz. Se armazenada a temperatura ambiente (15 a 30 ºC) ou fresca (8 a 15 ºC) permanece estável por 1 mês. • Observar orientação específica do produtor quanto a reconstituição, diluição, compatibilidade e estabilidade da solução. • Pode ser diluída em solução glicosada a 5%, solução de cloreto de sódio 0,9% ou Ringer + lactato. Quando diluída em solução glicosada 5% se mantém estável por 24 horas em vidro âmbar ou recipiente de PVC. Manter pH entre 3,5 e 5,5. • Deve ser diluída a uma concentração máxima de 100 microgramas/mL a um volume de pelo menos 10 mL. • Incompatível com cefepime, furosemida, idarubicina, nutrição parenteral total. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Vacina BCG": {
+    "dil": "Estas informações dependem do produtor e do tipo de fator adquirido. Observar orientação específica do produtor quanto a reconstituição, diluição e estabilidade da solução. • A reconstituição deve ser cuidadosa, para evitar formação de espuma, até obter-se completa homogeneização. • Após reconstituição, manter sob refrigeração e usar no prazo de 8 horas. Não congelar. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Vacina febre amarela": {
+    "dil": "No momento da reconstituição, o diluente deverá estar sob a mesma temperatura da vacina (entre 2 e 8 oC). • Para reconstituir: transferir o diluente com a seringa para o frasco contendo a vacina. Deixar em repouso por 1 a 2 minutos e misturar cuidadosamente até obter suspensão homogênea. Não agitar vigorosamente, pois poderá formar espuma. A vacina reconstituída deverá ser conservada sob refrigeração e usada no prazo máximo de 4 horas. O que não for utilizado neste período deverá ser esterilizado (em autoclave, durante 15 minutos, a uma temperatura de 121 ºC a 127 ºC, ou em estufa, por duas horas, a 170 ºC) e descartado. • A vacina reconstituída apresenta-se ligeiramente opalescente e amarelada. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
+  },
+  "Vacina raiva": {
+    "dil": "Estas informações dependem do produtor e do tipo de produto adquirido. Observar orientação específica do produtor quanto a reconstituição, diluição e estabilidade da solução. • Reconstituir apenas com o diluente fornecido pelo produtor e agitar fortemente. • Aplicar imediatamente após a reconstituição e destruir em seguida a agulha utilizada. (FTN 2010, MS/Rename — aspectos farmacêuticos; conferir também a bula do produto usado)"
   }
 }
